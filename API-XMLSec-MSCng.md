@@ -6,12 +6,12 @@ API reference for the xmlsec-mscng back-end (Microsoft Cryptography API: Next Ge
 
 ## Sub-groups
 
-- [MsCng Application Helpers](API-XMLSec-MSCng-App.md)
+- [MsCng Application Helpers](API-XMLSec-MSCng-App)
 
-- [MsCng Certificate Keys](API-XMLSec-MSCng-CertKeys.md)
+- [MsCng Certificate Keys](API-XMLSec-MSCng-CertKeys)
 
-- [MsCng Crypto Engine](API-XMLSec-MSCng-Crypto.md)
+- [MsCng Crypto Engine](API-XMLSec-MSCng-Crypto)
 
-- [MsCng Keys Store](API-XMLSec-MSCng-KeysStore.md)
+- [MsCng Keys Store](API-XMLSec-MSCng-KeysStore)
 
-- [MsCng X.509 Support](API-XMLSec-MSCng-X509.md)
+- [MsCng X.509 Support](API-XMLSec-MSCng-X509)

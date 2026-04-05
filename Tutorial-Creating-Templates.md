@@ -153,7 +153,7 @@ done:
     return(res);
 }
 ```
-[Full program listing](Examples-Sign2.md)
+[Full program listing](Examples-Sign2)
 
 ## Creating dynamic encryption templates
 
@@ -294,5 +294,5 @@ done:
     return(res);
 }
 ```
-[Full program listing](Examples-Encrypt2.md)
+[Full program listing](Examples-Encrypt2)
 

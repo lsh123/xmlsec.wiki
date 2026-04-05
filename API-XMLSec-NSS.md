@@ -6,12 +6,12 @@ API reference for the xmlsec-nss back-end.
 
 ## Sub-groups
 
-- [NSS Application Helpers](API-XMLSec-NSS-App.md)
+- [NSS Application Helpers](API-XMLSec-NSS-App)
 
-- [NSS Crypto Engine](API-XMLSec-NSS-Crypto.md)
+- [NSS Crypto Engine](API-XMLSec-NSS-Crypto)
 
-- [NSS Keys Store](API-XMLSec-NSS-KeysStore.md)
+- [NSS Keys Store](API-XMLSec-NSS-KeysStore)
 
-- [NSS PKI Keys](API-XMLSec-NSS-Pkikeys.md)
+- [NSS PKI Keys](API-XMLSec-NSS-Pkikeys)
 
-- [NSS X.509 Support](API-XMLSec-NSS-X509.md)
+- [NSS X.509 Support](API-XMLSec-NSS-X509)

@@ -1,12 +1,12 @@
 # Transforms and transforms chain
 
 XML Digital Signature and XML Encryption standards are very flexible and provide an XML developer many different ways to sign or encrypt any part (or even parts) of an XML document. The key for such great flexibility is the "transforms" model. Transform is defined as a method of pre-processing binary or XML data before calculating digest or signature. XML Security Library extends this definition and names "transform" any operation performed on the data: reading data from an URI, xml parsing, xml transformation, calculation digest, encrypting or decrypting. Each XML Security Library transform provides at least one of the following callbacks:
-- [push binary data](API-XMLSec-Core-Transforms.md#xmlsectransformpushbinmethod) ;
-- [push xml data](API-XMLSec-Core-Transforms.md#xmlsectransformpushxmlmethod) ;
-- [pop binary data](API-XMLSec-Core-Transforms.md#xmlsectransformpopbinmethod) ;
-- [pop xml data](API-XMLSec-Core-Transforms.md#xmlsectransformpopxmlmethod) .
+- [push binary data](API-XMLSec-Core-Transforms#xmlsectransformpushbinmethod) ;
+- [push xml data](API-XMLSec-Core-Transforms#xmlsectransformpushxmlmethod) ;
+- [pop binary data](API-XMLSec-Core-Transforms#xmlsectransformpopbinmethod) ;
+- [pop xml data](API-XMLSec-Core-Transforms#xmlsectransformpopxmlmethod) .
 
-One additional [execute](API-XMLSec-Core-Transforms.md#xmlsectransformexecutemethod) callback was added to simplify the development and reduce code size. This callback is used by default implementations of the four external callbacks from the list above. For example, most of the crypto transforms could be implemented by just implementing one "execute" callback and using default push/pop binary data callbacks. However, in some cases using push/pop callbacks directly is more efficient.
+One additional [execute](API-XMLSec-Core-Transforms#xmlsectransformexecutemethod) callback was added to simplify the development and reduce code size. This callback is used by default implementations of the four external callbacks from the list above. For example, most of the crypto transforms could be implemented by just implementing one "execute" callback and using default push/pop binary data callbacks. However, in some cases using push/pop callbacks directly is more efficient.
 
 **Figure: The XML Security Library transform**
 

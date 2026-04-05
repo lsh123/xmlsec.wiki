@@ -11,12 +11,12 @@ Signature verification and data decryption do not require template because all t
 ## Verifying a signed document
 
 The typical signature verification process includes following steps:
-- Load keys, X509 certificates, etc. in the [keys manager](API-XMLSec-Core-KeysMngr.md#xmlseckeysmngrcreate) .
-- Create signature context [xmlSecDSigCtx](API-XMLSec-Core-Xmldsig.md#xmlsecdsigctxcreate) using [xmlSecDSigCtxCreate](API-XMLSec-Core-Xmldsig.md#xmlsecdsigctxcreate) or [xmlSecDSigCtxInitialize](API-XMLSec-Core-Xmldsig.md#xmlsecdsigctxinitialize) functions.
+- Load keys, X509 certificates, etc. in the [keys manager](API-XMLSec-Core-KeysMngr#xmlseckeysmngrcreate) .
+- Create signature context [xmlSecDSigCtx](API-XMLSec-Core-Xmldsig#xmlsecdsigctxcreate) using [xmlSecDSigCtxCreate](API-XMLSec-Core-Xmldsig#xmlsecdsigctxcreate) or [xmlSecDSigCtxInitialize](API-XMLSec-Core-Xmldsig#xmlsecdsigctxinitialize) functions.
 - Select start verification [<dsig:Signature/>](http://www.w3.org/TR/xmldsig-core/#sec-Signature) node in the signed XML document.
-- Verify signature by calling [xmlSecDSigCtxVerify](API-XMLSec-Core-Xmldsig.md#xmlsecdsigctxverify) function.
-- Check returned value and verification status ( `status` member of [xmlSecDSigCtx](API-XMLSec-Core-Xmldsig.md#xmlsecdsigctxcreate) structure). If necessary, consume returned data from the [context](API-XMLSec-Core-Xmldsig.md#xmlsecdsigctxcreate) .
-- Destroy signature context [xmlSecDSigCtx](API-XMLSec-Core-Xmldsig.md#xmlsecdsigctxcreate) using [xmlSecDSigCtxDestroy](API-XMLSec-Core-Xmldsig.md#xmlsecdsigctxdestroy) or [xmlSecDSigCtxFinalize](API-XMLSec-Core-Xmldsig.md#xmlsecdsigctxfinalize) functions.
+- Verify signature by calling [xmlSecDSigCtxVerify](API-XMLSec-Core-Xmldsig#xmlsecdsigctxverify) function.
+- Check returned value and verification status ( `status` member of [xmlSecDSigCtx](API-XMLSec-Core-Xmldsig#xmlsecdsigctxcreate) structure). If necessary, consume returned data from the [context](API-XMLSec-Core-Xmldsig#xmlsecdsigctxcreate) .
+- Destroy signature context [xmlSecDSigCtx](API-XMLSec-Core-Xmldsig#xmlsecdsigctxcreate) using [xmlSecDSigCtxDestroy](API-XMLSec-Core-Xmldsig#xmlsecdsigctxdestroy) or [xmlSecDSigCtxFinalize](API-XMLSec-Core-Xmldsig#xmlsecdsigctxfinalize) functions.
 
 **Example: Verifying a document**
 
@@ -102,17 +102,17 @@ done:
     return(res);
 }
 ```
-[Full Program Listing](Examples-Verify1.md)
+[Full Program Listing](Examples-Verify1)
 
 ## Decrypting an encrypted document
 
 The typical decryption process includes following steps:
-- Load keys, X509 certificates, etc. in the [keys manager](API-XMLSec-Core-KeysMngr.md#xmlseckeysmngrcreate) .
-- Create encryption context [xmlSecEncCtx](API-XMLSec-Core-Xmlenc.md#xmlsecencctxcreate) using [xmlSecEncCtxCreate](API-XMLSec-Core-Xmlenc.md#xmlsecencctxcreate) or [xmlSecEncCtxInitialize](API-XMLSec-Core-Xmlenc.md#xmlsecencctxinitialize) functions.
+- Load keys, X509 certificates, etc. in the [keys manager](API-XMLSec-Core-KeysMngr#xmlseckeysmngrcreate) .
+- Create encryption context [xmlSecEncCtx](API-XMLSec-Core-Xmlenc#xmlsecencctxcreate) using [xmlSecEncCtxCreate](API-XMLSec-Core-Xmlenc#xmlsecencctxcreate) or [xmlSecEncCtxInitialize](API-XMLSec-Core-Xmlenc#xmlsecencctxinitialize) functions.
 - Select start decryption [<enc:EncryptedData/>](http://www.w3.org/TR/xmlenc-core/#sec-EncryptedData) node.
-- Decrypt by calling [xmlSecEncCtxDecrypt](API-XMLSec-Core-Xmlenc.md#xmlsecencctxdecrypt) function.
+- Decrypt by calling [xmlSecEncCtxDecrypt](API-XMLSec-Core-Xmlenc#xmlsecencctxdecrypt) function.
 - Check returned value and if necessary consume encrypted data.
-- Destroy encryption context [xmlSecEncCtx](API-XMLSec-Core-Xmlenc.md#xmlsecencctxcreate) using [xmlSecEncCtxDestroy](API-XMLSec-Core-Xmlenc.md#xmlsecencctxdestroy) or [xmlSecEncCtxFinalize](API-XMLSec-Core-Xmlenc.md#xmlsecencctxfinalize) functions.
+- Destroy encryption context [xmlSecEncCtx](API-XMLSec-Core-Xmlenc#xmlsecencctxcreate) using [xmlSecEncCtxDestroy](API-XMLSec-Core-Xmlenc#xmlsecencctxdestroy) or [xmlSecEncCtxFinalize](API-XMLSec-Core-Xmlenc#xmlsecencctxfinalize) functions.
 
 **Example: Decrypting a document**
 
@@ -197,5 +197,5 @@ done:
     return(res);
 }
 ```
-[Full Program Listing](Examples-Decrypt1.md)
+[Full Program Listing](Examples-Decrypt1)
 

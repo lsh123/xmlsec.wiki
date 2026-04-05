@@ -6,6 +6,6 @@ API reference for the xmlsec-gcrypt back-end.
 
 ## Sub-groups
 
-- [GCrypt Application Helpers](API-XMLSec-GCrypt-App.md)
+- [GCrypt Application Helpers](API-XMLSec-GCrypt-App)
 
-- [GCrypt Crypto Engine](API-XMLSec-GCrypt-Crypto.md)
+- [GCrypt Crypto Engine](API-XMLSec-GCrypt-Crypto)

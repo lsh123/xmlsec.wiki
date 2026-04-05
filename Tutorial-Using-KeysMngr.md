@@ -88,11 +88,11 @@ load_keys(char** files, int files_size) {
 }
 ```
 
-[Full program listing](Examples-Verify2.md)
+[Full program listing](Examples-Verify2)
 
 ## Using keys manager for signatures/encryption
 
-Instead of specifiying signature or encryption key in the corresponding context object ( `signKey` member of [xmlSecDSigCtx](API-XMLSec-Core-Xmldsig.md#xmlsecdsigctxcreate) structure or `encKey` member of [xmlSecEncCtx](API-XMLSec-Core-Xmlenc.md#xmlsecencctxcreate) structure), the application can use keys manager to select the signature or encryption key. This is especialy useful when you are encrypting or signing something with a session key which is by itself should be encrypted. The key for the session key encryption in the [<EncryptedKey/>](http://www.w3.org/TR/xmlenc-core/#sec-EncryptedKey) node could be selected using [<dsig:KeyName/>](http://www.w3.org/TR/xmldsig-core/#sec-KeyName) node in the template.
+Instead of specifiying signature or encryption key in the corresponding context object ( `signKey` member of [xmlSecDSigCtx](API-XMLSec-Core-Xmldsig#xmlsecdsigctxcreate) structure or `encKey` member of [xmlSecEncCtx](API-XMLSec-Core-Xmlenc#xmlsecencctxcreate) structure), the application can use keys manager to select the signature or encryption key. This is especialy useful when you are encrypting or signing something with a session key which is by itself should be encrypted. The key for the session key encryption in the [<EncryptedKey/>](http://www.w3.org/TR/xmlenc-core/#sec-EncryptedKey) node could be selected using [<dsig:KeyName/>](http://www.w3.org/TR/xmldsig-core/#sec-KeyName) node in the template.
 
 **Example: Encrypting file using a session key and a permanent key from keys manager**
 
@@ -287,11 +287,11 @@ done:
     return(res);
 }
 ```
-[Full program listing](Examples-Encrypt3.md)
+[Full program listing](Examples-Encrypt3)
 
 ## Using keys manager for verification/decryption
 
-If more than one key could be used for signature or encryption, then using `signKey` member of [xmlSecDSigCtx](API-XMLSec-Core-Xmldsig.md#xmlsecdsigctxcreate) structure or `encKey` member of [xmlSecEncCtx](API-XMLSec-Core-Xmlenc.md#xmlsecencctxcreate) structure is not possible. Instead, the application should load known keys in the keys manager and use [<dsig:KeyName/>](http://www.w3.org/TR/xmldsig-core/#sec-KeyName) element to specify the key name.
+If more than one key could be used for signature or encryption, then using `signKey` member of [xmlSecDSigCtx](API-XMLSec-Core-Xmldsig#xmlsecdsigctxcreate) structure or `encKey` member of [xmlSecEncCtx](API-XMLSec-Core-Xmlenc#xmlsecencctxcreate) structure is not possible. Instead, the application should load known keys in the keys manager and use [<dsig:KeyName/>](http://www.w3.org/TR/xmldsig-core/#sec-KeyName) element to specify the key name.
 
 **Example: Initializing keys manager and loading DES keys from binary files**
 
@@ -365,7 +365,7 @@ load_des_keys(char** files, int files_size) {
     return(mngr);
 }
 ```
-[Full program listing](Examples-Decrypt2.md)
+[Full program listing](Examples-Decrypt2)
 
 ## Implementing a custom keys store
 
@@ -518,5 +518,5 @@ files_keys_store_find_key(xmlSecKeyStorePtr store, const xmlChar* name, xmlSecKe
     return(key);
 }
 ```
-[Full program listing](Examples-Decrypt3.md)
+[Full program listing](Examples-Decrypt3)
 

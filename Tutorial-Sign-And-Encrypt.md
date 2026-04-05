@@ -11,11 +11,11 @@ XML Security Library performs signature or encryption by processing input xml or
 The typical signature process includes following steps:
 - Prepare data for signature.
 - Create or load signature template and select start [<dsig:Signature/>](http://www.w3.org/TR/xmldsig-core/#sec-Signature) node.
-- Create signature context [xmlSecDSigCtx](API-XMLSec-Core-Xmldsig.md#xmlsecdsigctxcreate) using [xmlSecDSigCtxCreate](API-XMLSec-Core-Xmldsig.md#xmlsecdsigctxcreate) or [xmlSecDSigCtxInitialize](API-XMLSec-Core-Xmldsig.md#xmlsecdsigctxinitialize) functions.
-- Load signature key in [keys manager](API-XMLSec-Core-KeysMngr.md#xmlseckeysmngrcreate) or generate a session key and set it in the signature context ( `signKey` member of [xmlSecDSigCtx](API-XMLSec-Core-Xmldsig.md#xmlsecdsigctxcreate) structure).
-- Sign data by calling [xmlSecDSigCtxSign](API-XMLSec-Core-Xmldsig.md#xmlsecdsigctxsign) function.
+- Create signature context [xmlSecDSigCtx](API-XMLSec-Core-Xmldsig#xmlsecdsigctxcreate) using [xmlSecDSigCtxCreate](API-XMLSec-Core-Xmldsig#xmlsecdsigctxcreate) or [xmlSecDSigCtxInitialize](API-XMLSec-Core-Xmldsig#xmlsecdsigctxinitialize) functions.
+- Load signature key in [keys manager](API-XMLSec-Core-KeysMngr#xmlseckeysmngrcreate) or generate a session key and set it in the signature context ( `signKey` member of [xmlSecDSigCtx](API-XMLSec-Core-Xmldsig#xmlsecdsigctxcreate) structure).
+- Sign data by calling [xmlSecDSigCtxSign](API-XMLSec-Core-Xmldsig#xmlsecdsigctxsign) function.
 - Check returned value and consume signed data.
-- Destroy signature context [xmlSecDSigCtx](API-XMLSec-Core-Xmldsig.md#xmlsecdsigctxcreate) using [xmlSecDSigCtxDestroy](API-XMLSec-Core-Xmldsig.md#xmlsecdsigctxdestroy) or [xmlSecDSigCtxFinalize](API-XMLSec-Core-Xmldsig.md#xmlsecdsigctxfinalize) functions.
+- Destroy signature context [xmlSecDSigCtx](API-XMLSec-Core-Xmldsig#xmlsecdsigctxcreate) using [xmlSecDSigCtxDestroy](API-XMLSec-Core-Xmldsig#xmlsecdsigctxdestroy) or [xmlSecDSigCtxFinalize](API-XMLSec-Core-Xmldsig#xmlsecdsigctxfinalize) functions.
 
 **Example: Signing a template**
 
@@ -97,22 +97,22 @@ done:
     return(res);
 }
 ```
-[Full program listing](Examples-Sign1.md)
-[Simple signature template file](Examples-Sign1.md)
+[Full program listing](Examples-Sign1)
+[Simple signature template file](Examples-Sign1)
 
 ## Encrypting data
 
 The typical encryption process includes following steps:
 - Prepare data for encryption.
 - Create or load encryption template and select start [<enc:EncryptedData/>](http://www.w3.org/TR/xmlenc-core/#sec-EncryptedData) node.
-- Create encryption context [xmlSecEncCtx](API-XMLSec-Core-Xmlenc.md#xmlsecencctxcreate) using [xmlSecEncCtxCreate](API-XMLSec-Core-Xmlenc.md#xmlsecencctxcreate) or [xmlSecEncCtxInitialize](API-XMLSec-Core-Xmlenc.md#xmlsecencctxinitialize) functions.
-- Load encryption key in [keys manager](API-XMLSec-Core-KeysMngr.md#xmlseckeysmngrcreate) or generate a session key and set it in the encryption context ( `encKey` member of [xmlSecEncCtx](API-XMLSec-Core-Xmlenc.md#xmlsecencctxcreate) structure).
+- Create encryption context [xmlSecEncCtx](API-XMLSec-Core-Xmlenc#xmlsecencctxcreate) using [xmlSecEncCtxCreate](API-XMLSec-Core-Xmlenc#xmlsecencctxcreate) or [xmlSecEncCtxInitialize](API-XMLSec-Core-Xmlenc#xmlsecencctxinitialize) functions.
+- Load encryption key in [keys manager](API-XMLSec-Core-KeysMngr#xmlseckeysmngrcreate) or generate a session key and set it in the encryption context ( `encKey` member of [xmlSecEncCtx](API-XMLSec-Core-Xmlenc#xmlsecencctxcreate) structure).
 - Encrypt data by calling one of the following functions:
-  - [xmlSecEncCtxBinaryEncrypt](API-XMLSec-Core-Xmlenc.md#xmlsecencctxbinaryencrypt)
-  - [xmlSecEncCtxXmlEncrypt](API-XMLSec-Core-Xmlenc.md#xmlsecencctxxmlencrypt)
-  - [xmlSecEncCtxUriEncrypt](API-XMLSec-Core-Xmlenc.md#xmlsecencctxuriencrypt)
+  - [xmlSecEncCtxBinaryEncrypt](API-XMLSec-Core-Xmlenc#xmlsecencctxbinaryencrypt)
+  - [xmlSecEncCtxXmlEncrypt](API-XMLSec-Core-Xmlenc#xmlsecencctxxmlencrypt)
+  - [xmlSecEncCtxUriEncrypt](API-XMLSec-Core-Xmlenc#xmlsecencctxuriencrypt)
 - Check returned value and if necessary consume encrypted data.
-- Destroy encryption context [xmlSecEncCtx](API-XMLSec-Core-Xmlenc.md#xmlsecencctxcreate) using [xmlSecEncCtxDestroy](API-XMLSec-Core-Xmlenc.md#xmlsecencctxdestroy) or [xmlSecEncCtxFinalize](API-XMLSec-Core-Xmlenc.md#xmlsecencctxfinalize) functions.
+- Destroy encryption context [xmlSecEncCtx](API-XMLSec-Core-Xmlenc#xmlsecencctxcreate) using [xmlSecEncCtxDestroy](API-XMLSec-Core-Xmlenc#xmlsecencctxdestroy) or [xmlSecEncCtxFinalize](API-XMLSec-Core-Xmlenc#xmlsecencctxfinalize) functions.
 
 **Example: Encrypting binary data with a template**
 
@@ -198,6 +198,6 @@ done:
     return(res);
 }
 ```
-[Full program listing](Examples-Encrypt1.md)
-[Simple encryption template file](Examples-Encrypt1.md)
+[Full program listing](Examples-Encrypt1)
+[Simple encryption template file](Examples-Encrypt1)
 

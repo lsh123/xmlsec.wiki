@@ -6,10 +6,10 @@ API reference for the xmlsec-openssl back-end.
 
 ## Sub-groups
 
-- [OpenSSL Application Helpers](API-XMLSec-OpenSSL-App.md)
+- [OpenSSL Application Helpers](API-XMLSec-OpenSSL-App)
 
-- [OpenSSL Crypto Engine](API-XMLSec-OpenSSL-Crypto.md)
+- [OpenSSL Crypto Engine](API-XMLSec-OpenSSL-Crypto)
 
-- [OpenSSL Keys Store](API-XMLSec-OpenSSL-KeysStore.md)
+- [OpenSSL Keys Store](API-XMLSec-OpenSSL-KeysStore)
 
-- [OpenSSL X.509 Support](API-XMLSec-OpenSSL-X509.md)
+- [OpenSSL X.509 Support](API-XMLSec-OpenSSL-X509)

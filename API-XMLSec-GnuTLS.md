@@ -6,10 +6,10 @@ API reference for the xmlsec-gnutls back-end.
 
 ## Sub-groups
 
-- [GnuTLS Application Helpers](API-XMLSec-GnuTLS-App.md)
+- [GnuTLS Application Helpers](API-XMLSec-GnuTLS-App)
 
-- [GnuTLS Crypto Engine](API-XMLSec-GnuTLS-Crypto.md)
+- [GnuTLS Crypto Engine](API-XMLSec-GnuTLS-Crypto)
 
-- [GnuTLS Keys Store](API-XMLSec-GnuTLS-KeysStore.md)
+- [GnuTLS Keys Store](API-XMLSec-GnuTLS-KeysStore)
 
-- [GnuTLS X.509 Support](API-XMLSec-GnuTLS-X509.md)
+- [GnuTLS X.509 Support](API-XMLSec-GnuTLS-X509)

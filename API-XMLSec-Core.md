@@ -6,44 +6,44 @@ API reference for the xmlsec core library.
 
 ## Sub-groups
 
-- [Application Helper Functions](API-XMLSec-Core-App.md)
+- [Application Helper Functions](API-XMLSec-Core-App)
 
-- [Base64 Encode/Decode](API-XMLSec-Core-Base64.md)
+- [Base64 Encode/Decode](API-XMLSec-Core-Base64)
 
-- [Big Numbers](API-XMLSec-Core-Bn.md)
+- [Big Numbers](API-XMLSec-Core-Bn)
 
-- [Dynamic Buffer](API-XMLSec-Core-Buffer.md)
+- [Dynamic Buffer](API-XMLSec-Core-Buffer)
 
-- [Dynamic Loading](API-XMLSec-Core-Dl.md)
+- [Dynamic Loading](API-XMLSec-Core-Dl)
 
-- [Error Reporting](API-XMLSec-Core-Errors.md)
+- [Error Reporting](API-XMLSec-Core-Errors)
 
-- [Generic List](API-XMLSec-Core-List.md)
+- [Generic List](API-XMLSec-Core-List)
 
-- [I/O](API-XMLSec-Core-Io.md)
+- [I/O](API-XMLSec-Core-Io)
 
-- [Key Data](API-XMLSec-Core-Keysdata.md)
+- [Key Data](API-XMLSec-Core-Keysdata)
 
-- [KeyInfo Processing](API-XMLSec-Core-Keyinfo.md)
+- [KeyInfo Processing](API-XMLSec-Core-Keyinfo)
 
-- [Keys](API-XMLSec-Core-Keys.md)
+- [Keys](API-XMLSec-Core-Keys)
 
-- [Keys Manager](API-XMLSec-Core-KeysMngr.md)
+- [Keys Manager](API-XMLSec-Core-KeysMngr)
 
-- [Memory Buffer Transform](API-XMLSec-Core-Membuf.md)
+- [Memory Buffer Transform](API-XMLSec-Core-Membuf)
 
-- [Transforms Engine](API-XMLSec-Core-Transforms.md)
+- [Transforms Engine](API-XMLSec-Core-Transforms)
 
-- [XML Digital Signatures](API-XMLSec-Core-Xmldsig.md)
+- [XML Digital Signatures](API-XMLSec-Core-Xmldsig)
 
-- [XML Encryption](API-XMLSec-Core-Xmlenc.md)
+- [XML Encryption](API-XMLSec-Core-Xmlenc)
 
-- [XML Node Sets](API-XMLSec-Core-Nodeset.md)
+- [XML Node Sets](API-XMLSec-Core-Nodeset)
 
-- [XML Parser](API-XMLSec-Core-Parser.md)
+- [XML Parser](API-XMLSec-Core-Parser)
 
-- [XML Security Init/Shutdown](API-XMLSec-Core-Helpers.md)
+- [XML Security Init/Shutdown](API-XMLSec-Core-Helpers)
 
-- [XML Templates](API-XMLSec-Core-Templates.md)
+- [XML Templates](API-XMLSec-Core-Templates)
 
-- [XML Tree Utilities](API-XMLSec-Core-Xmltree.md)
+- [XML Tree Utilities](API-XMLSec-Core-Xmltree)

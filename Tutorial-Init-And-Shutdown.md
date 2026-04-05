@@ -4,9 +4,9 @@ XML Security Library initialization/shutdown process includes initialization and
 - libxml library;
 - libxslt library;
 - crypto library (OpenSSL, GnuTLS, GCrypt, NSS, ...);
-- xmlsec library ( [xmlSecInit](API-XMLSec-Core-Helpers.md#xmlsecinit) and [xmlSecShutdown](API-XMLSec-Core-Helpers.md#xmlsecshutdown) functions);
-- xmlsec-crypto library ( [xmlSecCryptoDLLoadLibrary](API-XMLSec-Core-Dl.md#xmlseccryptodlloadlibrary) to load xmlsec-crypto library dynamicaly if needed, [xmlSecCryptoInit](API-XMLSec-Core-App.md#xmlseccryptoinit) and [xmlSecCryptoShutdown](API-XMLSec-Core-App.md#xmlseccryptoshutdown) functions);
-xmlsec-crypto library also provides a convinient functions [xmlSecCryptoAppInit](API-XMLSec-Core-App.md#xmlseccryptoappinit) and [xmlSecCryptoAppShutdown](API-XMLSec-Core-App.md#xmlseccryptoappshutdown) to initialize the crypto library itself but application can do it by itself.
+- xmlsec library ( [xmlSecInit](API-XMLSec-Core-Helpers#xmlsecinit) and [xmlSecShutdown](API-XMLSec-Core-Helpers#xmlsecshutdown) functions);
+- xmlsec-crypto library ( [xmlSecCryptoDLLoadLibrary](API-XMLSec-Core-Dl#xmlseccryptodlloadlibrary) to load xmlsec-crypto library dynamicaly if needed, [xmlSecCryptoInit](API-XMLSec-Core-App#xmlseccryptoinit) and [xmlSecCryptoShutdown](API-XMLSec-Core-App#xmlseccryptoshutdown) functions);
+xmlsec-crypto library also provides a convinient functions [xmlSecCryptoAppInit](API-XMLSec-Core-App#xmlseccryptoappinit) and [xmlSecCryptoAppShutdown](API-XMLSec-Core-App#xmlseccryptoappshutdown) to initialize the crypto library itself but application can do it by itself.
 
 **Example: Initializing application**
 

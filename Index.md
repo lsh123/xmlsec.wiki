@@ -1,5 +1,5 @@
 ### XMLSec Wiki Pages
-[Tutorial](Tutorial-Index.md)
-[Examples](Examples-Index.md)
-[API Reference](Api-Index.md)
+* [Tutorial](Tutorial-Index)
+* [Examples](Examples-Index)
+* [API Reference](Api-Index)
 
