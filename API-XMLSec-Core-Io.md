@@ -12,7 +12,7 @@ Input/output functions.
 
 *Defined as:* `xmlSecTransformInputURIGetKlass()`
 
-*Source:* `include/xmlsec/io.h` (line 49)
+*Source:* [include/xmlsec/io.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/io.h#L49)
 
 The Input URI transform id.
 
@@ -26,11 +26,11 @@ The Input URI transform id.
 int xmlSecIOInit(void);
 ```
 
-*Source:* `include/xmlsec/io.h` (line 32)
+*Source:* [include/xmlsec/io.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/io.h#L32)
 
 Initializes the IO subsystem.
 
-The IO initialization (called from `xmlSecInit` function). Applications should not call this function directly. 
+The IO initialization (called from `xmlSecInit` function). Applications should not call this function directly.
 
 **Returns:** 0 on success or a negative value otherwise.
 
@@ -42,7 +42,7 @@ The IO initialization (called from `xmlSecInit` function). Applications should n
 void xmlSecIOShutdown(void);
 ```
 
-*Source:* `include/xmlsec/io.h` (line 33)
+*Source:* [include/xmlsec/io.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/io.h#L33)
 
 Shuts down the IO subsystem.
 
@@ -56,7 +56,7 @@ The IO cleanup (called from `xmlSecShutdown` function). Applications should not 
 void xmlSecIOCleanupCallbacks(void);
 ```
 
-*Source:* `include/xmlsec/io.h` (line 34)
+*Source:* [include/xmlsec/io.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/io.h#L34)
 
 Clears all input callbacks.
 
@@ -70,7 +70,7 @@ Clears the entire input callback table. this includes the compiled-in I/O.
 int xmlSecIORegisterDefaultCallbacks(void);
 ```
 
-*Source:* `include/xmlsec/io.h` (line 35)
+*Source:* [include/xmlsec/io.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/io.h#L35)
 
 Registers the default compiled-in I/O handlers.
 
@@ -84,11 +84,11 @@ Registers the default compiled-in I/O handlers.
 int xmlSecIORegisterCallbacks(xmlInputMatchCallback matchFunc, xmlInputOpenCallback openFunc, xmlInputReadCallback readFunc, xmlInputCloseCallback closeFunc);
 ```
 
-*Source:* `include/xmlsec/io.h` (line 36)
+*Source:* [include/xmlsec/io.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/io.h#L36)
 
 Registers I/O callbacks for parser input.
 
-Register a new set of I/O callback for handling parser input. 
+Register a new set of I/O callback for handling parser input.
 
 **Parameters:**
 
@@ -108,11 +108,11 @@ Register a new set of I/O callback for handling parser input.
 xmlSecTransformId xmlSecTransformInputURIGetKlass(void);
 ```
 
-*Source:* `include/xmlsec/io.h` (line 51)
+*Source:* [include/xmlsec/io.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/io.h#L51)
 
 Gets the input URI transform klass.
 
-The input uri transform klass. Reads binary data from an uri. 
+The input uri transform klass. Reads binary data from an uri.
 
 **Returns:** input URI transform id.
 
@@ -124,7 +124,7 @@ The input uri transform klass. Reads binary data from an uri.
 int xmlSecTransformInputURIOpen(xmlSecTransformPtr transform, const xmlChar *uri);
 ```
 
-*Source:* `include/xmlsec/io.h` (line 52)
+*Source:* [include/xmlsec/io.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/io.h#L52)
 
 Opens the given `uri` for reading.
 
@@ -144,11 +144,11 @@ Opens the given `uri` for reading.
 int xmlSecTransformInputURIClose(xmlSecTransformPtr transform);
 ```
 
-*Source:* `include/xmlsec/io.h` (line 54)
+*Source:* [include/xmlsec/io.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/io.h#L54)
 
 Closes the given `transform`.
 
-Closes the given `transform` and frees up resources. 
+Closes the given `transform` and frees up resources.
 
 **Parameters:**
 

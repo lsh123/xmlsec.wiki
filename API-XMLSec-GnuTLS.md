@@ -1,4 +1,4 @@
-# XML Security Library for GnuTLS
+# XML Security Library for GnuTLS (1.3.10)
 
 **API Group:** `xmlsec_gnutls`
 

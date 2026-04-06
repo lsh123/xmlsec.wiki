@@ -12,7 +12,7 @@ Crypto transforms implementation for Microsoft Cryptography API: Next Generation
 
 *Defined as:* `xmlSecMSCngKeyDataConcatKdfGetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 58)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L58)
 
 The ConcatKDF key klass.
 
@@ -22,7 +22,7 @@ The ConcatKDF key klass.
 
 *Defined as:* `xmlSecMSCngTransformConcatKdfGetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 65)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L65)
 
 The ConcatKDF key derivation transform klass.
 
@@ -32,7 +32,7 @@ The ConcatKDF key derivation transform klass.
 
 *Defined as:* `xmlSecMSCngKeyDataDsaGetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 80)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L80)
 
 The DSA key klass.
 
@@ -42,7 +42,7 @@ The DSA key klass.
 
 *Defined as:* `xmlSecMSCngTransformDsaSha1GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 88)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L88)
 
 The DSA-SHA1 signature transform klass.
 
@@ -52,7 +52,7 @@ The DSA-SHA1 signature transform klass.
 
 *Defined as:* `xmlSecMSCngTransformDsaSha256GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 97)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L97)
 
 The DSA-SHA2-256 signature transform klass.
 
@@ -62,7 +62,7 @@ The DSA-SHA2-256 signature transform klass.
 
 *Defined as:* `xmlSecMSCngKeyDataRsaGetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 114)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L114)
 
 The RSA key klass.
 
@@ -72,7 +72,7 @@ The RSA key klass.
 
 *Defined as:* `xmlSecMSCngTransformRsaMd5GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 122)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L122)
 
 The RSA-MD5 signature transform klass.
 
@@ -82,7 +82,7 @@ The RSA-MD5 signature transform klass.
 
 *Defined as:* `xmlSecMSCngTransformRsaSha1GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 131)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L131)
 
 The RSA-SHA1 signature transform klass.
 
@@ -92,7 +92,7 @@ The RSA-SHA1 signature transform klass.
 
 *Defined as:* `xmlSecMSCngTransformRsaSha256GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 140)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L140)
 
 The RSA-SHA2-256 signature transform klass.
 
@@ -102,7 +102,7 @@ The RSA-SHA2-256 signature transform klass.
 
 *Defined as:* `xmlSecMSCngTransformRsaSha384GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 149)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L149)
 
 The RSA-SHA2-384 signature transform klass.
 
@@ -112,7 +112,7 @@ The RSA-SHA2-384 signature transform klass.
 
 *Defined as:* `xmlSecMSCngTransformRsaSha512GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 158)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L158)
 
 The RSA-SHA2-512 signature transform klass.
 
@@ -122,7 +122,7 @@ The RSA-SHA2-512 signature transform klass.
 
 *Defined as:* `xmlSecMSCngTransformRsaPssSha1GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 167)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L167)
 
 The RSA-PSS-SHA1 signature transform klass.
 
@@ -132,7 +132,7 @@ The RSA-PSS-SHA1 signature transform klass.
 
 *Defined as:* `xmlSecMSCngTransformRsaPssSha256GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 176)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L176)
 
 The RSA-PSS-SHA2-256 signature transform klass.
 
@@ -142,7 +142,7 @@ The RSA-PSS-SHA2-256 signature transform klass.
 
 *Defined as:* `xmlSecMSCngTransformRsaPssSha384GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 185)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L185)
 
 The RSA-PSS-SHA2-384 signature transform klass.
 
@@ -152,7 +152,7 @@ The RSA-PSS-SHA2-384 signature transform klass.
 
 *Defined as:* `xmlSecMSCngTransformRsaPssSha512GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 194)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L194)
 
 The RSA-PSS-SHA2-512 signature transform klass.
 
@@ -162,7 +162,7 @@ The RSA-PSS-SHA2-512 signature transform klass.
 
 *Defined as:* `xmlSecMSCngTransformRsaPssSha3_256GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 203)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L203)
 
 The RSA-PSS-SHA3-256 signature transform klass.
 
@@ -172,7 +172,7 @@ The RSA-PSS-SHA3-256 signature transform klass.
 
 *Defined as:* `xmlSecMSCngTransformRsaPssSha3_384GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 210)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L210)
 
 The RSA-PSS-SHA3-384 signature transform klass.
 
@@ -182,7 +182,7 @@ The RSA-PSS-SHA3-384 signature transform klass.
 
 *Defined as:* `xmlSecMSCngTransformRsaPssSha3_512GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 217)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L217)
 
 The RSA-PSS-SHA3-512 signature transform klass.
 
@@ -192,7 +192,7 @@ The RSA-PSS-SHA3-512 signature transform klass.
 
 *Defined as:* `xmlSecMSCngTransformRsaPkcs1GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 226)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L226)
 
 The RSA PKCS1 key transport transform klass.
 
@@ -202,7 +202,7 @@ The RSA PKCS1 key transport transform klass.
 
 *Defined as:* `xmlSecMSCngTransformRsaOaepGetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 236)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L236)
 
 The RSA OAEP key transport klass (XMLEnc 1.0).
 
@@ -214,7 +214,7 @@ The RSA OAEP key transport transform klass (XMLEnc 1.0).
 
 *Defined as:* `xmlSecMSCngTransformRsaOaepEnc11GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 245)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L245)
 
 The RSA OAEP key transport klass (XMLEnc 1.1).
 
@@ -226,7 +226,7 @@ The RSA OAEP key transport transform klass (XMLEnc 1.1).
 
 *Defined as:* `xmlSecMSCngKeyDataEcGetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 262)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L262)
 
 The EC key klass.
 
@@ -236,7 +236,7 @@ The EC key klass.
 
 *Defined as:* `xmlSecMSCngTransformEcdsaSha1GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 269)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L269)
 
 The ECDSA-SHA1 signature transform klass.
 
@@ -246,7 +246,7 @@ The ECDSA-SHA1 signature transform klass.
 
 *Defined as:* `xmlSecMSCngTransformEcdsaSha256GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 278)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L278)
 
 The ECDSA-SHA2-256 signature transform klass.
 
@@ -256,7 +256,7 @@ The ECDSA-SHA2-256 signature transform klass.
 
 *Defined as:* `xmlSecMSCngTransformEcdsaSha384GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 287)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L287)
 
 The ECDSA-SHA2-384 signature transform klass.
 
@@ -266,7 +266,7 @@ The ECDSA-SHA2-384 signature transform klass.
 
 *Defined as:* `xmlSecMSCngTransformEcdsaSha512GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 296)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L296)
 
 The ECDSA-SHA2-512 signature transform klass.
 
@@ -276,7 +276,7 @@ The ECDSA-SHA2-512 signature transform klass.
 
 *Defined as:* `xmlSecMSCngTransformEcdsaSha3_256GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 305)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L305)
 
 The ECDSA-SHA3-256 signature transform klass.
 
@@ -286,7 +286,7 @@ The ECDSA-SHA3-256 signature transform klass.
 
 *Defined as:* `xmlSecMSCngTransformEcdsaSha3_384GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 312)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L312)
 
 The ECDSA-SHA3-384 signature transform klass.
 
@@ -296,7 +296,7 @@ The ECDSA-SHA3-384 signature transform klass.
 
 *Defined as:* `xmlSecMSCngTransformEcdsaSha3_512GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 319)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L319)
 
 The ECDSA-SHA3-512 signature transform klass.
 
@@ -306,7 +306,7 @@ The ECDSA-SHA3-512 signature transform klass.
 
 *Defined as:* `xmlSecMSCngTransformEcdhGetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 327)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L327)
 
 The ECDH key agreement transform klass.
 
@@ -316,7 +316,7 @@ The ECDH key agreement transform klass.
 
 *Defined as:* `xmlSecMSCngKeyDataDhGetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 343)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L343)
 
 The DH key data klass.
 
@@ -326,7 +326,7 @@ The DH key data klass.
 
 *Defined as:* `xmlSecMSCngTransformDhEsGetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 350)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L350)
 
 The DH-ES key agreement transform klass.
 
@@ -336,7 +336,7 @@ The DH-ES key agreement transform klass.
 
 *Defined as:* `xmlSecMSCngKeyDataXdhGetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 366)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L366)
 
 The XDH key data klass (X25519 Diffie-Hellman).
 
@@ -346,7 +346,7 @@ The XDH key data klass (X25519 Diffie-Hellman).
 
 *Defined as:* `xmlSecMSCngTransformX25519GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 373)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L373)
 
 The X25519 key agreement transform klass.
 
@@ -356,7 +356,7 @@ The X25519 key agreement transform klass.
 
 *Defined as:* `xmlSecMSCngKeyDataDesGetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 389)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L389)
 
 The DES key data klass.
 
@@ -366,7 +366,7 @@ The DES key data klass.
 
 *Defined as:* `xmlSecMSCngTransformDes3CbcGetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 396)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L396)
 
 The DES3 CBC cipher transform klass.
 
@@ -376,7 +376,7 @@ The DES3 CBC cipher transform klass.
 
 *Defined as:* `xmlSecMSCngTransformKWDes3GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 403)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L403)
 
 The DES3 KW transform klass.
 
@@ -386,7 +386,7 @@ The DES3 KW transform klass.
 
 *Defined as:* `xmlSecMSCngKeyDataHmacGetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 419)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L419)
 
 The HMAC key klass.
 
@@ -396,7 +396,7 @@ The HMAC key klass.
 
 *Defined as:* `xmlSecMSCngTransformHmacMd5GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 427)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L427)
 
 The HMAC-MD5 signature transform klass.
 
@@ -406,7 +406,7 @@ The HMAC-MD5 signature transform klass.
 
 *Defined as:* `xmlSecMSCngTransformHmacSha1GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 436)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L436)
 
 The HMAC-SHA1 signature transform klass.
 
@@ -416,7 +416,7 @@ The HMAC-SHA1 signature transform klass.
 
 *Defined as:* `xmlSecMSCngTransformHmacSha256GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 445)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L445)
 
 The HMAC-SHA2-256 signature transform klass.
 
@@ -426,7 +426,7 @@ The HMAC-SHA2-256 signature transform klass.
 
 *Defined as:* `xmlSecMSCngTransformHmacSha384GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 454)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L454)
 
 The HMAC-SHA2-384 signature transform klass.
 
@@ -436,7 +436,7 @@ The HMAC-SHA2-384 signature transform klass.
 
 *Defined as:* `xmlSecMSCngTransformHmacSha512GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 463)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L463)
 
 The HMAC-SHA2-512 signature transform klass.
 
@@ -446,7 +446,7 @@ The HMAC-SHA2-512 signature transform klass.
 
 *Defined as:* `xmlSecMSCngTransformMd5GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 479)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L479)
 
 The MD5 digest transform klass.
 
@@ -456,7 +456,7 @@ The MD5 digest transform klass.
 
 *Defined as:* `xmlSecMSCngKeyDataPbkdf2GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 494)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L494)
 
 The PBKDF2 key klass.
 
@@ -466,7 +466,7 @@ The PBKDF2 key klass.
 
 *Defined as:* `xmlSecMSCngTransformPbkdf2GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 501)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L501)
 
 The PBDKF2 key derivation transform klass.
 
@@ -476,7 +476,7 @@ The PBDKF2 key derivation transform klass.
 
 *Defined as:* `xmlSecMSCngKeyDataHkdfGetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 516)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L516)
 
 The HKDF key klass.
 
@@ -486,7 +486,7 @@ The HKDF key klass.
 
 *Defined as:* `xmlSecMSCngTransformHkdfGetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 523)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L523)
 
 The HKDF key derivation transform klass.
 
@@ -496,7 +496,7 @@ The HKDF key derivation transform klass.
 
 *Defined as:* `xmlSecMSCngTransformSha1GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 537)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L537)
 
 The SHA1 digest transform klass.
 
@@ -506,7 +506,7 @@ The SHA1 digest transform klass.
 
 *Defined as:* `xmlSecMSCngTransformSha256GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 551)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L551)
 
 The SHA2-256 digest transform klass.
 
@@ -516,7 +516,7 @@ The SHA2-256 digest transform klass.
 
 *Defined as:* `xmlSecMSCngTransformSha384GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 565)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L565)
 
 The SHA2-384 digest transform klass.
 
@@ -526,7 +526,7 @@ The SHA2-384 digest transform klass.
 
 *Defined as:* `xmlSecMSCngTransformSha512GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 579)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L579)
 
 The SHA2-512 digest transform klass.
 
@@ -536,7 +536,7 @@ The SHA2-512 digest transform klass.
 
 *Defined as:* `xmlSecMSCngTransformSha3_256GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 594)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L594)
 
 The SHA3-256 digest transform klass.
 
@@ -546,7 +546,7 @@ The SHA3-256 digest transform klass.
 
 *Defined as:* `xmlSecMSCngTransformSha3_384GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 601)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L601)
 
 The SHA3-384 digest transform klass.
 
@@ -556,7 +556,7 @@ The SHA3-384 digest transform klass.
 
 *Defined as:* `xmlSecMSCngTransformSha3_512GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 608)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L608)
 
 The SHA3-512 digest transform klass.
 
@@ -566,7 +566,7 @@ The SHA3-512 digest transform klass.
 
 *Defined as:* `xmlSecMSCngKeyDataAesGetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 622)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L622)
 
 The AES key data klass.
 
@@ -576,7 +576,7 @@ The AES key data klass.
 
 *Defined as:* `xmlSecMSCngTransformAes128CbcGetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 629)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L629)
 
 The AES128 CBC cipher transform klass.
 
@@ -586,7 +586,7 @@ The AES128 CBC cipher transform klass.
 
 *Defined as:* `xmlSecMSCngTransformAes192CbcGetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 636)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L636)
 
 The AES192 CBC cipher transform klass.
 
@@ -596,7 +596,7 @@ The AES192 CBC cipher transform klass.
 
 *Defined as:* `xmlSecMSCngTransformAes256CbcGetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 643)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L643)
 
 The AES256 CBC cipher transform klass.
 
@@ -606,7 +606,7 @@ The AES256 CBC cipher transform klass.
 
 *Defined as:* `xmlSecMSCngTransformAes128GcmGetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 650)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L650)
 
 The AES128 GCM cipher transform klass.
 
@@ -616,7 +616,7 @@ The AES128 GCM cipher transform klass.
 
 *Defined as:* `xmlSecMSCngTransformAes192GcmGetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 657)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L657)
 
 The AES192 GCM cipher transform klass.
 
@@ -626,7 +626,7 @@ The AES192 GCM cipher transform klass.
 
 *Defined as:* `xmlSecMSCngTransformAes256GcmGetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 664)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L664)
 
 The AES256 GCM cipher transform klass.
 
@@ -636,7 +636,7 @@ The AES256 GCM cipher transform klass.
 
 *Defined as:* `xmlSecMSCngTransformKWAes128GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 671)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L671)
 
 The AES 128 key wrap transform klass.
 
@@ -646,7 +646,7 @@ The AES 128 key wrap transform klass.
 
 *Defined as:* `xmlSecMSCngTransformKWAes192GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 678)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L678)
 
 The AES 192 key wrap transform klass.
 
@@ -656,7 +656,7 @@ The AES 192 key wrap transform klass.
 
 *Defined as:* `xmlSecMSCngTransformKWAes256GetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 685)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L685)
 
 The AES 256 key wrap transform klass.
 
@@ -666,7 +666,7 @@ The AES 256 key wrap transform klass.
 
 *Defined as:* `xmlSecMSCngKeyDataDEREncodedKeyValueGetKlass()`
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 694)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L694)
 
 The MSCng DEREncodedKeyValue data klass.
 
@@ -680,7 +680,7 @@ The MSCng DEREncodedKeyValue data klass.
 xmlSecCryptoDLFunctionsPtr xmlSecCryptoGetFunctions_mscng(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 34)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L34)
 
 Gets the pointer to xmlsec-mscng functions table.
 
@@ -694,11 +694,11 @@ Gets the pointer to xmlsec-mscng functions table.
 int xmlSecMSCngGenerateRandom(xmlSecBufferPtr buffer, xmlSecSize size);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 36)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L36)
 
 Generates `size` random bytes into `buffer`.
 
-Generates `size` random bytes and puts result in `buffer`. 
+Generates `size` random bytes and puts result in `buffer`.
 
 **Parameters:**
 
@@ -716,11 +716,11 @@ Generates `size` random bytes and puts result in `buffer`.
 int xmlSecMSCngInit(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 43)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L43)
 
 Initializes the MSCng crypto engine.
 
-XMLSec library specific crypto engine initialization. 
+XMLSec library specific crypto engine initialization.
 
 **Returns:** 0 on success or a negative value otherwise.
 
@@ -732,7 +732,7 @@ XMLSec library specific crypto engine initialization.
 int xmlSecMSCngShutdown(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 44)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L44)
 
 XMLSec library specific crypto engine shutdown.
 
@@ -746,11 +746,11 @@ XMLSec library specific crypto engine shutdown.
 int xmlSecMSCngKeysMngrInit(xmlSecKeysMngrPtr mngr);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 46)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L46)
 
 Adds MSCng specific key data stores.
 
-Adds MSCng specific key data stores in keys manager. 
+Adds MSCng specific key data stores in keys manager.
 
 **Parameters:**
 
@@ -767,7 +767,7 @@ Adds MSCng specific key data stores in keys manager.
 xmlSecKeyDataId xmlSecMSCngKeyDataConcatKdfGetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 60)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L60)
 
 The ConcatKdf key data klass.
 
@@ -781,7 +781,7 @@ The ConcatKdf key data klass.
 xmlSecTransformId xmlSecMSCngTransformConcatKdfGetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 67)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L67)
 
 The CONCATKDF2 key derivation transform klass.
 
@@ -795,7 +795,7 @@ The CONCATKDF2 key derivation transform klass.
 xmlSecKeyDataId xmlSecMSCngKeyDataDsaGetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 82)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L82)
 
 The MSCng DSA CertKey data klass.
 
@@ -809,7 +809,7 @@ The MSCng DSA CertKey data klass.
 xmlSecTransformId xmlSecMSCngTransformDsaSha1GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 90)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L90)
 
 The DSA-SHA1 signature transform klass.
 
@@ -823,7 +823,7 @@ The DSA-SHA1 signature transform klass.
 xmlSecTransformId xmlSecMSCngTransformDsaSha256GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 99)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L99)
 
 The DSA-SHA2-256 signature transform klass.
 
@@ -837,7 +837,7 @@ The DSA-SHA2-256 signature transform klass.
 xmlSecKeyDataId xmlSecMSCngKeyDataRsaGetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 116)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L116)
 
 The MSCng RSA CertKey data klass.
 
@@ -851,7 +851,7 @@ The MSCng RSA CertKey data klass.
 xmlSecTransformId xmlSecMSCngTransformRsaMd5GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 124)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L124)
 
 The RSA-MD5 signature transform klass.
 
@@ -865,7 +865,7 @@ The RSA-MD5 signature transform klass.
 xmlSecTransformId xmlSecMSCngTransformRsaSha1GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 133)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L133)
 
 The RSA-SHA1 signature transform klass.
 
@@ -879,7 +879,7 @@ The RSA-SHA1 signature transform klass.
 xmlSecTransformId xmlSecMSCngTransformRsaSha256GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 142)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L142)
 
 The RSA-SHA2-256 signature transform klass.
 
@@ -893,7 +893,7 @@ The RSA-SHA2-256 signature transform klass.
 xmlSecTransformId xmlSecMSCngTransformRsaSha384GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 151)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L151)
 
 The RSA-SHA2-384 signature transform klass.
 
@@ -907,7 +907,7 @@ The RSA-SHA2-384 signature transform klass.
 xmlSecTransformId xmlSecMSCngTransformRsaSha512GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 160)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L160)
 
 The RSA-SHA2-512 signature transform klass.
 
@@ -921,7 +921,7 @@ The RSA-SHA2-512 signature transform klass.
 xmlSecTransformId xmlSecMSCngTransformRsaPssSha1GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 169)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L169)
 
 The RSA-PSS-SHA1 signature transform klass.
 
@@ -935,7 +935,7 @@ The RSA-PSS-SHA1 signature transform klass.
 xmlSecTransformId xmlSecMSCngTransformRsaPssSha256GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 178)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L178)
 
 The RSA-PSS-SHA2-256 signature transform klass.
 
@@ -949,7 +949,7 @@ The RSA-PSS-SHA2-256 signature transform klass.
 xmlSecTransformId xmlSecMSCngTransformRsaPssSha384GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 187)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L187)
 
 The RSA-PSS-SHA2-384 signature transform klass.
 
@@ -963,7 +963,7 @@ The RSA-PSS-SHA2-384 signature transform klass.
 xmlSecTransformId xmlSecMSCngTransformRsaPssSha512GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 196)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L196)
 
 The RSA-PSS-SHA2-512 signature transform klass.
 
@@ -977,7 +977,7 @@ The RSA-PSS-SHA2-512 signature transform klass.
 xmlSecTransformId xmlSecMSCngTransformRsaPssSha3_256GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 205)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L205)
 
 The RSA-PSS-SHA3-256 signature transform klass.
 
@@ -991,7 +991,7 @@ The RSA-PSS-SHA3-256 signature transform klass.
 xmlSecTransformId xmlSecMSCngTransformRsaPssSha3_384GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 212)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L212)
 
 The RSA-PSS-SHA3-384 signature transform klass.
 
@@ -1005,7 +1005,7 @@ The RSA-PSS-SHA3-384 signature transform klass.
 xmlSecTransformId xmlSecMSCngTransformRsaPssSha3_512GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 219)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L219)
 
 The RSA-PSS-SHA3-512 signature transform klass.
 
@@ -1019,7 +1019,7 @@ The RSA-PSS-SHA3-512 signature transform klass.
 xmlSecTransformId xmlSecMSCngTransformRsaPkcs1GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 228)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L228)
 
 The RSA-PKCS1 key transport transform klass.
 
@@ -1033,11 +1033,11 @@ The RSA-PKCS1 key transport transform klass.
 xmlSecTransformId xmlSecMSCngTransformRsaOaepGetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 238)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L238)
 
 RSA-OAEP key transport klass (XMLEnc 1.0).
 
-The RSA-OAEP key transport transform klass (XMLEnc 1.0). 
+The RSA-OAEP key transport transform klass (XMLEnc 1.0).
 
 **Returns:** RSA-OAEP key transport transform klass.
 
@@ -1049,11 +1049,11 @@ The RSA-OAEP key transport transform klass (XMLEnc 1.0).
 xmlSecTransformId xmlSecMSCngTransformRsaOaepEnc11GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 247)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L247)
 
 RSA-OAEP key transport klass (XMLEnc 1.1).
 
-The RSA-OAEP key transport transform klass (XMLEnc 1.1). 
+The RSA-OAEP key transport transform klass (XMLEnc 1.1).
 
 **Returns:** RSA-OAEP key transport transform klass.
 
@@ -1065,7 +1065,7 @@ The RSA-OAEP key transport transform klass (XMLEnc 1.1).
 xmlSecKeyDataId xmlSecMSCngKeyDataEcGetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 263)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L263)
 
 The MSCng EC CertKey data klass.
 
@@ -1079,7 +1079,7 @@ The MSCng EC CertKey data klass.
 xmlSecTransformId xmlSecMSCngTransformEcdsaSha1GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 271)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L271)
 
 The ECDSA-SHA1 signature transform klass.
 
@@ -1093,7 +1093,7 @@ The ECDSA-SHA1 signature transform klass.
 xmlSecTransformId xmlSecMSCngTransformEcdsaSha256GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 280)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L280)
 
 The ECDSA-SHA2-256 signature transform klass.
 
@@ -1107,7 +1107,7 @@ The ECDSA-SHA2-256 signature transform klass.
 xmlSecTransformId xmlSecMSCngTransformEcdsaSha384GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 289)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L289)
 
 The ECDSA-SHA2-384 signature transform klass.
 
@@ -1121,7 +1121,7 @@ The ECDSA-SHA2-384 signature transform klass.
 xmlSecTransformId xmlSecMSCngTransformEcdsaSha512GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 298)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L298)
 
 The ECDSA-SHA2-512 signature transform klass.
 
@@ -1135,7 +1135,7 @@ The ECDSA-SHA2-512 signature transform klass.
 xmlSecTransformId xmlSecMSCngTransformEcdsaSha3_256GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 307)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L307)
 
 The ECDSA-SHA3-256 signature transform klass.
 
@@ -1149,7 +1149,7 @@ The ECDSA-SHA3-256 signature transform klass.
 xmlSecTransformId xmlSecMSCngTransformEcdsaSha3_384GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 314)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L314)
 
 The ECDSA-SHA3-384 signature transform klass.
 
@@ -1163,7 +1163,7 @@ The ECDSA-SHA3-384 signature transform klass.
 xmlSecTransformId xmlSecMSCngTransformEcdsaSha3_512GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 321)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L321)
 
 The ECDSA-SHA3-512 signature transform klass.
 
@@ -1177,7 +1177,7 @@ The ECDSA-SHA3-512 signature transform klass.
 xmlSecTransformId xmlSecMSCngTransformEcdhGetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 329)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L329)
 
 The ECDH key agreement transform klass.
 
@@ -1191,7 +1191,7 @@ The ECDH key agreement transform klass.
 xmlSecKeyDataId xmlSecMSCngKeyDataDhGetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 345)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L345)
 
 The MSCng DH CertKey data klass.
 
@@ -1205,7 +1205,7 @@ The MSCng DH CertKey data klass.
 xmlSecTransformId xmlSecMSCngTransformDhEsGetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 352)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L352)
 
 The DH-ES key agreement transform klass.
 
@@ -1219,7 +1219,7 @@ The DH-ES key agreement transform klass.
 xmlSecKeyDataId xmlSecMSCngKeyDataXdhGetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 368)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L368)
 
 The MSCng XDH (X25519) key data klass.
 
@@ -1233,7 +1233,7 @@ The MSCng XDH (X25519) key data klass.
 xmlSecTransformId xmlSecMSCngTransformX25519GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 375)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L375)
 
 The X25519 key agreement transform klass.
 
@@ -1247,7 +1247,7 @@ The X25519 key agreement transform klass.
 xmlSecKeyDataId xmlSecMSCngKeyDataDesGetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 391)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L391)
 
 The DES key data klass.
 
@@ -1261,7 +1261,7 @@ The DES key data klass.
 xmlSecTransformId xmlSecMSCngTransformDes3CbcGetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 398)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L398)
 
 Triple DES CBC encryption transform klass.
 
@@ -1275,7 +1275,7 @@ Triple DES CBC encryption transform klass.
 xmlSecTransformId xmlSecMSCngTransformKWDes3GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 405)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L405)
 
 The Triple DES key wrapper transform klass.
 
@@ -1289,7 +1289,7 @@ The Triple DES key wrapper transform klass.
 xmlSecKeyDataId xmlSecMSCngKeyDataHmacGetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 421)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L421)
 
 The HMAC key data klass.
 
@@ -1303,7 +1303,7 @@ The HMAC key data klass.
 xmlSecTransformId xmlSecMSCngTransformHmacMd5GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 429)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L429)
 
 The HMAC-MD5 transform klass.
 
@@ -1317,7 +1317,7 @@ The HMAC-MD5 transform klass.
 xmlSecTransformId xmlSecMSCngTransformHmacSha1GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 438)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L438)
 
 The HMAC-SHA1 transform klass.
 
@@ -1331,7 +1331,7 @@ The HMAC-SHA1 transform klass.
 xmlSecTransformId xmlSecMSCngTransformHmacSha256GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 447)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L447)
 
 The HMAC-SHA256 transform klass.
 
@@ -1345,7 +1345,7 @@ The HMAC-SHA256 transform klass.
 xmlSecTransformId xmlSecMSCngTransformHmacSha384GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 456)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L456)
 
 The HMAC-SHA384 transform klass.
 
@@ -1359,7 +1359,7 @@ The HMAC-SHA384 transform klass.
 xmlSecTransformId xmlSecMSCngTransformHmacSha512GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 465)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L465)
 
 The HMAC-SHA512 transform klass.
 
@@ -1373,7 +1373,7 @@ The HMAC-SHA512 transform klass.
 xmlSecTransformId xmlSecMSCngTransformMd5GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 481)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L481)
 
 MD-5 digest transform klass.
 
@@ -1387,7 +1387,7 @@ MD-5 digest transform klass.
 xmlSecKeyDataId xmlSecMSCngKeyDataPbkdf2GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 496)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L496)
 
 The PBKDF2 key data klass.
 
@@ -1401,7 +1401,7 @@ The PBKDF2 key data klass.
 xmlSecTransformId xmlSecMSCngTransformPbkdf2GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 503)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L503)
 
 The PBKDF2 key derivation transform klass.
 
@@ -1415,7 +1415,7 @@ The PBKDF2 key derivation transform klass.
 xmlSecKeyDataId xmlSecMSCngKeyDataHkdfGetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 518)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L518)
 
 The HKDF key data klass.
 
@@ -1429,7 +1429,7 @@ The HKDF key data klass.
 xmlSecTransformId xmlSecMSCngTransformHkdfGetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 525)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L525)
 
 The HKDF key derivation transform klass.
 
@@ -1443,7 +1443,7 @@ The HKDF key derivation transform klass.
 xmlSecTransformId xmlSecMSCngTransformSha1GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 539)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L539)
 
 SHA-1 digest transform klass.
 
@@ -1457,7 +1457,7 @@ SHA-1 digest transform klass.
 xmlSecTransformId xmlSecMSCngTransformSha256GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 553)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L553)
 
 SHA-256 digest transform klass.
 
@@ -1471,7 +1471,7 @@ SHA-256 digest transform klass.
 xmlSecTransformId xmlSecMSCngTransformSha384GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 567)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L567)
 
 SHA-384 digest transform klass.
 
@@ -1485,7 +1485,7 @@ SHA-384 digest transform klass.
 xmlSecTransformId xmlSecMSCngTransformSha512GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 581)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L581)
 
 SHA-512 digest transform klass.
 
@@ -1499,7 +1499,7 @@ SHA-512 digest transform klass.
 xmlSecTransformId xmlSecMSCngTransformSha3_256GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 596)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L596)
 
 SHA3-256 digest transform klass.
 
@@ -1513,7 +1513,7 @@ SHA3-256 digest transform klass.
 xmlSecTransformId xmlSecMSCngTransformSha3_384GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 603)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L603)
 
 SHA3-384 digest transform klass.
 
@@ -1527,7 +1527,7 @@ SHA3-384 digest transform klass.
 xmlSecTransformId xmlSecMSCngTransformSha3_512GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 610)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L610)
 
 SHA3-512 digest transform klass.
 
@@ -1541,7 +1541,7 @@ SHA3-512 digest transform klass.
 xmlSecKeyDataId xmlSecMSCngKeyDataAesGetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 624)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L624)
 
 The AES key data klass.
 
@@ -1555,7 +1555,7 @@ The AES key data klass.
 xmlSecTransformId xmlSecMSCngTransformAes128CbcGetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 631)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L631)
 
 AES 128 CBC encryption transform klass.
 
@@ -1569,7 +1569,7 @@ AES 128 CBC encryption transform klass.
 xmlSecTransformId xmlSecMSCngTransformAes192CbcGetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 638)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L638)
 
 AES 192 CBC encryption transform klass.
 
@@ -1583,7 +1583,7 @@ AES 192 CBC encryption transform klass.
 xmlSecTransformId xmlSecMSCngTransformAes256CbcGetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 645)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L645)
 
 AES 256 CBC encryption transform klass.
 
@@ -1597,7 +1597,7 @@ AES 256 CBC encryption transform klass.
 xmlSecTransformId xmlSecMSCngTransformAes128GcmGetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 652)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L652)
 
 AES 128 GCM encryption transform klass.
 
@@ -1611,7 +1611,7 @@ AES 128 GCM encryption transform klass.
 xmlSecTransformId xmlSecMSCngTransformAes192GcmGetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 659)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L659)
 
 AES 192 GCM encryption transform klass.
 
@@ -1625,7 +1625,7 @@ AES 192 GCM encryption transform klass.
 xmlSecTransformId xmlSecMSCngTransformAes256GcmGetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 666)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L666)
 
 AES 256 GCM encryption transform klass.
 
@@ -1639,7 +1639,7 @@ AES 256 GCM encryption transform klass.
 xmlSecTransformId xmlSecMSCngTransformKWAes128GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 673)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L673)
 
 The AES-128 key wrapper transform klass.
 
@@ -1653,7 +1653,7 @@ The AES-128 key wrapper transform klass.
 xmlSecTransformId xmlSecMSCngTransformKWAes192GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 680)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L680)
 
 The AES-192 key wrapper transform klass.
 
@@ -1667,7 +1667,7 @@ The AES-192 key wrapper transform klass.
 xmlSecTransformId xmlSecMSCngTransformKWAes256GetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 687)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L687)
 
 The AES-256 key wrapper transform klass.
 
@@ -1681,11 +1681,11 @@ The AES-256 key wrapper transform klass.
 xmlSecKeyDataId xmlSecMSCngKeyDataDEREncodedKeyValueGetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscng/crypto.h` (line 695)
+*Source:* [include/xmlsec/mscng/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/crypto.h#L695)
 
 The public key algorithm and value are DER-encoded in accordance with the value that would be used in the Subject Public Key Info field of an X.509 certificate, per section 4.1.2.7 of [RFC5280]. The DER-encoded value is then base64-encoded.
 
-[https://www.w3.org/TR/xmldsig-core1e/#sec-DEREncodedKeyValue](https://www.w3.org/TR/xmldsig-core1e/#sec-DEREncodedKeyValue)
+[https://www.w3.org/TR/xmldsig-core1/#sec-DEREncodedKeyValue](https://www.w3.org/TR/xmldsig-core1/#sec-DEREncodedKeyValue)
 
 ```c
 <!--targetNamespace="http://www.w3.org/2009/xmldsig11#"-->

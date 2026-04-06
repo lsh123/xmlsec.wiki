@@ -20,7 +20,7 @@ Certificate keys support functions for Microsoft Cryptography API: Next Generati
 xmlSecKeyDataPtr xmlSecMSCngCertAdopt(void *pCert, xmlSecKeyDataType type);
 ```
 
-*Source:* `include/xmlsec/mscng/certkeys.h` (line 31)
+*Source:* [include/xmlsec/mscng/certkeys.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/certkeys.h#L31)
 
 Creates key data value from the cert.
 
@@ -40,7 +40,7 @@ Creates key data value from the cert.
 void * xmlSecMSCngKeyDataGetPubKey(xmlSecKeyDataPtr data);
 ```
 
-*Source:* `include/xmlsec/mscng/certkeys.h` (line 33)
+*Source:* [include/xmlsec/mscng/certkeys.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/certkeys.h#L33)
 
 Native MSCng public key retrieval from xmlsec keydata. The returned key must.
 
@@ -59,7 +59,7 @@ not be destroyed by the caller.
 void * xmlSecMSCngKeyDataGetPrivKey(xmlSecKeyDataPtr data);
 ```
 
-*Source:* `include/xmlsec/mscng/certkeys.h` (line 34)
+*Source:* [include/xmlsec/mscng/certkeys.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/certkeys.h#L34)
 
 Native MSCng private key retrieval from xmlsec keydata. The returned key.
 

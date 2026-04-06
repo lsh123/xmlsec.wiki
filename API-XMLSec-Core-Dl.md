@@ -20,11 +20,11 @@ Copyright (C) 2002-2024 Aleksey Sanin [aleksey@aleksey.com](mailto:aleksey@aleks
 int xmlSecCryptoDLFunctionsRegisterKeyDataAndTransforms(xmlSecCryptoDLFunctionsPtr functions);
 ```
 
-*Source:* `include/xmlsec/dl.h` (line 46)
+*Source:* [include/xmlsec/dl.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/dl.h#L46)
 
 Registers key data and transforms from the crypto back-end.
 
-Registers the key data and transforms provided by the crypto back-end. 
+Registers the key data and transforms provided by the crypto back-end.
 
 **Parameters:**
 
@@ -41,11 +41,11 @@ Registers the key data and transforms provided by the crypto back-end.
 int xmlSecCryptoDLInit(void);
 ```
 
-*Source:* `include/xmlsec/dl.h` (line 56)
+*Source:* [include/xmlsec/dl.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/dl.h#L56)
 
 Initializes the dynamic library loading engine.
 
-Initializes dynamic loading engine. This is an internal function and should not be called by application directly. 
+Initializes dynamic loading engine. This is an internal function and should not be called by application directly.
 
 **Returns:** 0 on success or a negative value if an error occurs.
 
@@ -57,11 +57,11 @@ Initializes dynamic loading engine. This is an internal function and should not 
 int xmlSecCryptoDLShutdown(void);
 ```
 
-*Source:* `include/xmlsec/dl.h` (line 57)
+*Source:* [include/xmlsec/dl.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/dl.h#L57)
 
 Shuts down the dynamic library loading engine.
 
-Shutdowns dynamic loading engine. This is an internal function and should not be called by application directly. 
+Shutdowns dynamic loading engine. This is an internal function and should not be called by application directly.
 
 **Returns:** 0 on success or a negative value if an error occurs.
 
@@ -73,11 +73,11 @@ Shutdowns dynamic loading engine. This is an internal function and should not be
 int xmlSecCryptoDLLoadLibrary(const xmlChar *crypto);
 ```
 
-*Source:* `include/xmlsec/dl.h` (line 59)
+*Source:* [include/xmlsec/dl.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/dl.h#L59)
 
 Loads a crypto library.
 
-Loads the xmlsec-$crypto library. This function is NOT thread safe, application MUST NOT call `xmlSecCryptoDLLoadLibrary`, `xmlSecCryptoDLGetLibraryFunctions`, and `xmlSecCryptoDLUnloadLibrary` functions from multiple threads. 
+Loads the xmlsec-$crypto library. This function is NOT thread safe, application MUST NOT call `xmlSecCryptoDLLoadLibrary`, `xmlSecCryptoDLGetLibraryFunctions`, and `xmlSecCryptoDLUnloadLibrary` functions from multiple threads.
 
 **Parameters:**
 
@@ -94,11 +94,11 @@ Loads the xmlsec-$crypto library. This function is NOT thread safe, application 
 xmlSecCryptoDLFunctionsPtr xmlSecCryptoDLGetLibraryFunctions(const xmlChar *crypto);
 ```
 
-*Source:* `include/xmlsec/dl.h` (line 60)
+*Source:* [include/xmlsec/dl.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/dl.h#L60)
 
 Loads a crypto library and returns its function table.
 
-Loads the xmlsec-$crypto library and gets global crypto functions/transforms/keys data/keys store table. This function is NOT thread safe, application MUST NOT call `xmlSecCryptoDLLoadLibrary`, `xmlSecCryptoDLGetLibraryFunctions`, and `xmlSecCryptoDLUnloadLibrary` functions from multiple threads. 
+Loads the xmlsec-$crypto library and gets global crypto functions/transforms/keys data/keys store table. This function is NOT thread safe, application MUST NOT call `xmlSecCryptoDLLoadLibrary`, `xmlSecCryptoDLGetLibraryFunctions`, and `xmlSecCryptoDLUnloadLibrary` functions from multiple threads.
 
 **Parameters:**
 
@@ -115,11 +115,11 @@ Loads the xmlsec-$crypto library and gets global crypto functions/transforms/key
 int xmlSecCryptoDLUnloadLibrary(const xmlChar *crypto);
 ```
 
-*Source:* `include/xmlsec/dl.h` (line 61)
+*Source:* [include/xmlsec/dl.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/dl.h#L61)
 
 Unloads a crypto library.
 
-Unloads the xmlsec-$crypto library. All pointers to this library functions tables became invalid. This function is NOT thread safe, application MUST NOT call `xmlSecCryptoDLLoadLibrary`, `xmlSecCryptoDLGetLibraryFunctions`, and `xmlSecCryptoDLUnloadLibrary` functions from multiple threads. 
+Unloads the xmlsec-$crypto library. All pointers to this library functions tables became invalid. This function is NOT thread safe, application MUST NOT call `xmlSecCryptoDLLoadLibrary`, `xmlSecCryptoDLGetLibraryFunctions`, and `xmlSecCryptoDLUnloadLibrary` functions from multiple threads.
 
 **Parameters:**
 
@@ -136,11 +136,11 @@ Unloads the xmlsec-$crypto library. All pointers to this library functions table
 int xmlSecCryptoDLSetFunctions(xmlSecCryptoDLFunctionsPtr functions);
 ```
 
-*Source:* `include/xmlsec/dl.h` (line 63)
+*Source:* [include/xmlsec/dl.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/dl.h#L63)
 
 Sets global crypto function table.
 
-Sets global crypto functions/transforms/keys data/keys store table. 
+Sets global crypto functions/transforms/keys data/keys store table.
 
 **Parameters:**
 
@@ -157,11 +157,11 @@ Sets global crypto functions/transforms/keys data/keys store table.
 xmlSecCryptoDLFunctionsPtr xmlSecCryptoDLGetFunctions(void);
 ```
 
-*Source:* `include/xmlsec/dl.h` (line 64)
+*Source:* [include/xmlsec/dl.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/dl.h#L64)
 
 Gets global crypto function table.
 
-Gets global crypto functions/transforms/keys data/keys store table. 
+Gets global crypto functions/transforms/keys data/keys store table.
 
 **Returns:** the table.
 

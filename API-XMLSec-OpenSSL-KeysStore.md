@@ -12,7 +12,7 @@ Keys store implementation for OPENSSL. OpenSSL keys store that uses Simple Keys 
 
 *Defined as:* `xmlSecOpenSSLKeysStoreGetKlass()`
 
-*Source:* `include/xmlsec/openssl/keysstore.h` (line 36)
+*Source:* [include/xmlsec/openssl/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/keysstore.h#L36)
 
 A OpenSSL keys store klass id.
 
@@ -26,7 +26,7 @@ A OpenSSL keys store klass id.
 xmlSecKeyStoreId xmlSecOpenSSLKeysStoreGetKlass(void);
 ```
 
-*Source:* `include/xmlsec/openssl/keysstore.h` (line 37)
+*Source:* [include/xmlsec/openssl/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/keysstore.h#L37)
 
 The OpenSSL list based keys store klass.
 
@@ -40,7 +40,7 @@ The OpenSSL list based keys store klass.
 int xmlSecOpenSSLKeysStoreAdoptKey(xmlSecKeyStorePtr store, xmlSecKeyPtr key);
 ```
 
-*Source:* `include/xmlsec/openssl/keysstore.h` (line 39)
+*Source:* [include/xmlsec/openssl/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/keysstore.h#L39)
 
 Adds `key` to the `store`.
 
@@ -60,7 +60,7 @@ Adds `key` to the `store`.
 int xmlSecOpenSSLKeysStoreLoad(xmlSecKeyStorePtr store, const char *uri, xmlSecKeysMngrPtr keysMngr);
 ```
 
-*Source:* `include/xmlsec/openssl/keysstore.h` (line 41)
+*Source:* [include/xmlsec/openssl/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/keysstore.h#L41)
 
 Reads keys from an XML file.
 
@@ -81,7 +81,7 @@ Reads keys from an XML file.
 int xmlSecOpenSSLKeysStoreSave(xmlSecKeyStorePtr store, const char *filename, xmlSecKeyDataType type);
 ```
 
-*Source:* `include/xmlsec/openssl/keysstore.h` (line 44)
+*Source:* [include/xmlsec/openssl/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/keysstore.h#L44)
 
 Writes keys from `store` to an XML file.
 

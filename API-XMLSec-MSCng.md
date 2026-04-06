@@ -1,4 +1,4 @@
-# XML Security Library for Microsoft CNG
+# XML Security Library for Microsoft CNG (1.3.10)
 
 **API Group:** `xmlsec_mscng`
 

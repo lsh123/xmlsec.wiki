@@ -1,4 +1,4 @@
-# XML Security Library – API Reference
+# XML Security Library – API Reference (1.3.10)
 
 This index lists all API groups. Each group links to a page describing its macros, types, enumerations, and functions.
 

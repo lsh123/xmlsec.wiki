@@ -12,7 +12,7 @@ Crypto key data object functions.
 
 *Defined as:* `0x00000`
 
-*Source:* `include/xmlsec/keysdata.h` (line 86)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L86)
 
 The key data usage is unknown.
 
@@ -22,7 +22,7 @@ The key data usage is unknown.
 
 *Defined as:* `0x00001`
 
-*Source:* `include/xmlsec/keysdata.h` (line 92)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L92)
 
 The key data can be read from a KeyInfo child.
 
@@ -34,7 +34,7 @@ The key data could be read from a <dsig:KeyInfo/> child.
 
 *Defined as:* `0x00002`
 
-*Source:* `include/xmlsec/keysdata.h` (line 98)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L98)
 
 The key data can be written to a KeyInfo child.
 
@@ -46,7 +46,7 @@ The key data could be written to a <dsig:KeyInfo /> child.
 
 *Defined as:* `0x00004`
 
-*Source:* `include/xmlsec/keysdata.h` (line 104)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L104)
 
 The key data can be read from a KeyValue child.
 
@@ -58,7 +58,7 @@ The key data could be read from a <dsig:KeyValue /> child.
 
 *Defined as:* `0x00008`
 
-*Source:* `include/xmlsec/keysdata.h` (line 110)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L110)
 
 The key data can be written to a KeyValue child.
 
@@ -70,7 +70,7 @@ The key data could be written to a <dsig:KeyValue /> child.
 
 *Defined as:* `0x00010`
 
-*Source:* `include/xmlsec/keysdata.h` (line 117)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L117)
 
 The key data can be retrieved via RetrievalMethod in XML format.
 
@@ -82,7 +82,7 @@ The key data could be retrieved using <dsig:RetrievalMethod /> node in XML forma
 
 *Defined as:* `0x00020`
 
-*Source:* `include/xmlsec/keysdata.h` (line 124)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L124)
 
 The key data can be retrieved via RetrievalMethod in binary format.
 
@@ -94,7 +94,7 @@ The key data could be retrieved using <dsig:RetrievalMethod /> node in binary fo
 
 *Defined as:* `0x00040`
 
-*Source:* `include/xmlsec/keysdata.h` (line 129)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L129)
 
 The key data could be read from a file.
 
@@ -104,7 +104,7 @@ The key data could be read from a file.
 
 *Defined as:* `0xFFFFF`
 
-*Source:* `include/xmlsec/keysdata.h` (line 134)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L134)
 
 Any key data usage.
 
@@ -114,7 +114,7 @@ Any key data usage.
 
 *Defined as:* `(xmlSecKeyDataUsageKeyInfoNodeRead | xmlSecKeyDataUsageKeyInfoNodeWrite)`
 
-*Source:* `include/xmlsec/keysdata.h` (line 140)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L140)
 
 The key data can be read and written from/to a KeyInfo child.
 
@@ -126,7 +126,7 @@ The key data could be read and written from/to a <dsig:KeyInfo /> child.
 
 *Defined as:* `(xmlSecKeyDataUsageKeyValueNodeRead | xmlSecKeyDataUsageKeyValueNodeWrite)`
 
-*Source:* `include/xmlsec/keysdata.h` (line 147)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L147)
 
 The key data can be read and written from/to a KeyValue child.
 
@@ -138,7 +138,7 @@ The key data could be read and written from/to a <dsig:KeyValue /> child.
 
 *Defined as:* `(xmlSecKeyDataUsageRetrievalMethodNodeXml | xmlSecKeyDataUsageRetrievalMethodNodeBin)`
 
-*Source:* `include/xmlsec/keysdata.h` (line 155)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L155)
 
 The key data can be retrieved via RetrievalMethod in any format.
 
@@ -150,7 +150,7 @@ The key data could be retrieved using <dsig:RetrievalMethod /> node in any forma
 
 *Defined as:* `0x0000`
 
-*Source:* `include/xmlsec/keysdata.h` (line 173)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L173)
 
 The key data type is unknown (same as none).
 
@@ -162,7 +162,7 @@ The key data type is unknown (same as `xmlSecKeyDataTypeNone`).
 
 *Defined as:* `xmlSecKeyDataTypeUnknown`
 
-*Source:* `include/xmlsec/keysdata.h` (line 179)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L179)
 
 The key data type is unknown (same as unknown).
 
@@ -174,7 +174,7 @@ The key data type is unknown (same as `xmlSecKeyDataTypeUnknown`).
 
 *Defined as:* `0x0001`
 
-*Source:* `include/xmlsec/keysdata.h` (line 184)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L184)
 
 The key data contain a public key.
 
@@ -184,7 +184,7 @@ The key data contain a public key.
 
 *Defined as:* `0x0002`
 
-*Source:* `include/xmlsec/keysdata.h` (line 189)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L189)
 
 The key data contain a private key.
 
@@ -194,7 +194,7 @@ The key data contain a private key.
 
 *Defined as:* `0x0004`
 
-*Source:* `include/xmlsec/keysdata.h` (line 194)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L194)
 
 The key data contain a symmetric key.
 
@@ -204,7 +204,7 @@ The key data contain a symmetric key.
 
 *Defined as:* `0x0008`
 
-*Source:* `include/xmlsec/keysdata.h` (line 200)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L200)
 
 The key data contains a session (one-time) key.
 
@@ -216,7 +216,7 @@ The key data contain session key (one time key, not stored in keys manager).
 
 *Defined as:* `0x0010`
 
-*Source:* `include/xmlsec/keysdata.h` (line 206)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L206)
 
 The key data contains a permanent key.
 
@@ -228,7 +228,7 @@ The key data contain permanent key (stored in keys manager).
 
 *Defined as:* `0x0100`
 
-*Source:* `include/xmlsec/keysdata.h` (line 211)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L211)
 
 The key data is trusted.
 
@@ -238,7 +238,7 @@ The key data is trusted.
 
 *Defined as:* `0xFFFF`
 
-*Source:* `include/xmlsec/keysdata.h` (line 216)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L216)
 
 Any key data.
 
@@ -249,7 +249,7 @@ Any key data.
 *Defined as:* `((xmlSecKeyDataIsValid((data))) ? \
           xmlSecKeyDataKlassGetName((data)->id) : NULL)`
 
-*Source:* `include/xmlsec/keysdata.h` (line 307)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L307)
 
 Macro. Returns the key data name.
 
@@ -267,11 +267,11 @@ Macro. Returns the key data name.
          (( data )->id->objSize >= sizeof(xmlSecKeyData)) && \
          (( data )->id->name != NULL))`
 
-*Source:* `include/xmlsec/keysdata.h` (line 317)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L317)
 
 Macro. Returns 1 if `data` is valid.
 
-Macro. Returns 1 if `data` is not NULL and `data->id` is not NULL or 0 otherwise. 
+Macro. Returns 1 if `data` is not NULL and `data->id` is not NULL or 0 otherwise.
 
 **Parameters:**
 
@@ -284,11 +284,11 @@ Macro. Returns 1 if `data` is not NULL and `data->id` is not NULL or 0 otherwise
 *Defined as:* `(xmlSecKeyDataIsValid(( data )) && \
         ((( data )->id) == ( dataId )))`
 
-*Source:* `include/xmlsec/keysdata.h` (line 330)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L330)
 
 Macro. Returns 1 if `data's` id equals `dataId`.
 
-Macro. Returns 1 if `data` is valid and `data's` id is equal to `dataId`. 
+Macro. Returns 1 if `data` is valid and `data's` id is equal to `dataId`.
 
 **Parameters:**
 
@@ -302,11 +302,11 @@ Macro. Returns 1 if `data` is valid and `data's` id is equal to `dataId`.
 *Defined as:* `(xmlSecKeyDataIsValid(( data )) && \
         (((( data )->id->usage) & ( usg )) != 0))`
 
-*Source:* `include/xmlsec/keysdata.h` (line 340)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L340)
 
 Macro. Returns 1 if `data` can be used for `usg`.
 
-Macro. Returns 1 if `data` is valid and could be used for `usg`. 
+Macro. Returns 1 if `data` is valid and could be used for `usg`.
 
 **Parameters:**
 
@@ -320,11 +320,11 @@ Macro. Returns 1 if `data` is valid and could be used for `usg`.
 *Defined as:* `(xmlSecKeyDataIsValid(( data )) && \
          (( data )->id->objSize >= size))`
 
-*Source:* `include/xmlsec/keysdata.h` (line 350)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L350)
 
 Macro. Returns 1 if `data's` object has at least `size` bytes.
 
-Macro. Returns 1 if `data` is valid and `data's` object has at least `size` bytes. 
+Macro. Returns 1 if `data` is valid and `data's` object has at least `size` bytes.
 
 **Parameters:**
 
@@ -337,7 +337,7 @@ Macro. Returns 1 if `data` is valid and `data's` object has at least `size` byte
 
 *Defined as:* `((xmlSecKeyDataId)NULL)`
 
-*Source:* `include/xmlsec/keysdata.h` (line 362)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L362)
 
 The "unknown" id.
 
@@ -347,7 +347,7 @@ The "unknown" id.
 
 *Defined as:* `(((klass)) ? ((klass)->name) : NULL)`
 
-*Source:* `include/xmlsec/keysdata.h` (line 521)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L521)
 
 Macro. Returns data klass name.
 
@@ -361,7 +361,7 @@ Macro. Returns data klass name.
 
 *Defined as:* `xmlSecKeyDataListGetKlass()`
 
-*Source:* `include/xmlsec/keysdata.h` (line 545)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L545)
 
 The key data klasses list klass id.
 
@@ -371,7 +371,7 @@ The key data klasses list klass id.
 
 *Defined as:* `xmlSecKeyDataIdListGetKlass()`
 
-*Source:* `include/xmlsec/keysdata.h` (line 556)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L556)
 
 The key data list klass id.
 
@@ -382,7 +382,7 @@ The key data list klass id.
 *Defined as:* `((xmlSecKeyDataStoreIsValid((store))) ? \
       xmlSecKeyDataStoreKlassGetName((store)->id) : NULL)`
 
-*Source:* `include/xmlsec/keysdata.h` (line 602)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L602)
 
 Macro. Returns key data store name.
 
@@ -396,11 +396,11 @@ Macro. Returns key data store name.
 
 *Defined as:* `((( store ) != NULL) && ((( store )->id) != NULL))`
 
-*Source:* `include/xmlsec/keysdata.h` (line 612)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L612)
 
 Macro. Returns 1 if `store` is valid.
 
-Macro. Returns 1 if `store` is not NULL and `store->id` is not NULL or 0 otherwise. 
+Macro. Returns 1 if `store` is not NULL and `store->id` is not NULL or 0 otherwise.
 
 **Parameters:**
 
@@ -413,11 +413,11 @@ Macro. Returns 1 if `store` is not NULL and `store->id` is not NULL or 0 otherwi
 *Defined as:* `(xmlSecKeyDataStoreIsValid(( store )) && \
         ((( store )->id) == ( storeId )))`
 
-*Source:* `include/xmlsec/keysdata.h` (line 620)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L620)
 
 Macro. Returns 1 if `store's` id equals `storeId`.
 
-Macro. Returns 1 if `store` is valid and `store's` id is equal to `storeId`. 
+Macro. Returns 1 if `store` is valid and `store's` id is equal to `storeId`.
 
 **Parameters:**
 
@@ -431,11 +431,11 @@ Macro. Returns 1 if `store` is valid and `store's` id is equal to `storeId`.
 *Defined as:* `(xmlSecKeyDataStoreIsValid(( store )) && \
          (( store )->id->objSize >= size))`
 
-*Source:* `include/xmlsec/keysdata.h` (line 630)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L630)
 
 Macro. Returns 1 if `store's` object has at least `size` bytes.
 
-Macro. Returns 1 if `data` is valid and `stores's` object has at least `size` bytes. 
+Macro. Returns 1 if `data` is valid and `stores's` object has at least `size` bytes.
 
 **Parameters:**
 
@@ -448,7 +448,7 @@ Macro. Returns 1 if `data` is valid and `stores's` object has at least `size` by
 
 *Defined as:* `NULL`
 
-*Source:* `include/xmlsec/keysdata.h` (line 643)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L643)
 
 The "unknown" id.
 
@@ -458,7 +458,7 @@ The "unknown" id.
 
 *Defined as:* `(((klass)) ? ((klass)->name) : NULL)`
 
-*Source:* `include/xmlsec/keysdata.h` (line 682)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L682)
 
 Macro. Returns store klass name.
 
@@ -472,7 +472,7 @@ Macro. Returns store klass name.
 
 *Defined as:* `xmlSecKeyDataStorePtrListGetKlass()`
 
-*Source:* `include/xmlsec/keysdata.h` (line 693)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L693)
 
 The data store list id (klass).
 
@@ -486,7 +486,7 @@ The data store list id (klass).
 typedef const struct _xmlSecKeyDataKlass xmlSecKeyDataKlass;
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 40)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L40)
 
 The key data klass.
 
@@ -498,7 +498,7 @@ The key data klass.
 typedef const struct _xmlSecKeyDataKlass* xmlSecKeyDataId;
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 44)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L44)
 
 Pointer to `xmlSecKeyDataKlass`.
 
@@ -510,7 +510,7 @@ Pointer to `xmlSecKeyDataKlass`.
 typedef const struct _xmlSecKeyDataStoreKlass xmlSecKeyDataStoreKlass;
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 48)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L48)
 
 The key data store klass.
 
@@ -522,7 +522,7 @@ The key data store klass.
 typedef const struct _xmlSecKeyDataStoreKlass* xmlSecKeyDataStoreId;
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 52)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L52)
 
 Pointer to `xmlSecKeyDataStoreKlass`.
 
@@ -534,7 +534,7 @@ Pointer to `xmlSecKeyDataStoreKlass`.
 typedef struct _xmlSecKeyDataList xmlSecKeyDataList;
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 56)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L56)
 
 The key data list.
 
@@ -546,7 +546,7 @@ The key data list.
 typedef struct _xmlSecKeyDataList* xmlSecKeyDataListPtr;
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 60)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L60)
 
 Pointer to `xmlSecKeyDataList`.
 
@@ -558,7 +558,7 @@ Pointer to `xmlSecKeyDataList`.
 typedef unsigned int xmlSecKeyDataUsage;
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 81)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L81)
 
 The key data usage bitmask.
 
@@ -572,7 +572,7 @@ The bits mask that determines possible keys data usage.
 typedef unsigned int xmlSecKeyDataType;
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 167)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L167)
 
 The key data type.
 
@@ -586,7 +586,7 @@ The key data type (public/private, session/permanent, etc.).
 typedef int(* xmlSecKeyDataInitMethod) (xmlSecKeyDataPtr data))(xmlSecKeyDataPtr data);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 369)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L369)
 
 Key data specific initialization method.
 
@@ -605,7 +605,7 @@ Key data specific initialization method.
 typedef int(* xmlSecKeyDataDuplicateMethod) (xmlSecKeyDataPtr dst, xmlSecKeyDataPtr src))(xmlSecKeyDataPtr dst, xmlSecKeyDataPtr src);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 377)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L377)
 
 Key data specific duplication (copy) method.
 
@@ -625,11 +625,11 @@ Key data specific duplication (copy) method.
 typedef void(* xmlSecKeyDataFinalizeMethod) (xmlSecKeyDataPtr data))(xmlSecKeyDataPtr data);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 386)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L386)
 
 Key data specific finalization method.
 
-Key data specific finalization method. All the objects and resources allocated by the key data object must be freed inside this method. 
+Key data specific finalization method. All the objects and resources allocated by the key data object must be freed inside this method.
 
 **Parameters:**
 
@@ -643,7 +643,7 @@ Key data specific finalization method. All the objects and resources allocated b
 typedef int(* xmlSecKeyDataXmlReadMethod) (xmlSecKeyDataId id, xmlSecKeyPtr key, xmlNodePtr node, xmlSecKeyInfoCtxPtr keyInfoCtx))(xmlSecKeyDataId id, xmlSecKeyPtr key, xmlNodePtr node, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 396)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L396)
 
 Key data specific method for reading XML node.
 
@@ -665,7 +665,7 @@ Key data specific method for reading XML node.
 typedef int(* xmlSecKeyDataXmlWriteMethod) (xmlSecKeyDataId id, xmlSecKeyPtr key, xmlNodePtr node, xmlSecKeyInfoCtxPtr keyInfoCtx))(xmlSecKeyDataId id, xmlSecKeyPtr key, xmlNodePtr node, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 408)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L408)
 
 Key data specific method for writing XML node.
 
@@ -687,11 +687,11 @@ Key data specific method for writing XML node.
 typedef int(* xmlSecKeyDataBinReadMethod) (xmlSecKeyDataId id, xmlSecKeyPtr key, const xmlSecByte *buf, xmlSecSize bufSize, xmlSecKeyInfoCtxPtr keyInfoCtx))(xmlSecKeyDataId id, xmlSecKeyPtr key, const xmlSecByte *buf, xmlSecSize bufSize, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 422)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L422)
 
 Key data specific method to read a binary buffer.
 
-Key data specific method for reading binary buffer. 
+Key data specific method for reading binary buffer.
 
 **Parameters:**
 
@@ -712,11 +712,11 @@ Key data specific method for reading binary buffer.
 typedef int(* xmlSecKeyDataBinWriteMethod) (xmlSecKeyDataId id, xmlSecKeyPtr key, xmlSecByte **buf, xmlSecSize *bufSize, xmlSecKeyInfoCtxPtr keyInfoCtx))(xmlSecKeyDataId id, xmlSecKeyPtr key, xmlSecByte **buf, xmlSecSize *bufSize, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 437)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L437)
 
 Key data specific method to write a binary buffer.
 
-Key data specific method for reading binary buffer. 
+Key data specific method for reading binary buffer.
 
 **Parameters:**
 
@@ -737,11 +737,11 @@ Key data specific method for reading binary buffer.
 typedef int(* xmlSecKeyDataGenerateMethod) (xmlSecKeyDataPtr data, xmlSecSize sizeBits, xmlSecKeyDataType type))(xmlSecKeyDataPtr data, xmlSecSize sizeBits, xmlSecKeyDataType type);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 451)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L451)
 
 Key data specific key generation method.
 
-Key data specific method for generating new key data. 
+Key data specific method for generating new key data.
 
 **Parameters:**
 
@@ -760,7 +760,7 @@ Key data specific method for generating new key data.
 typedef xmlSecKeyDataType(* xmlSecKeyDataGetTypeMethod) (xmlSecKeyDataPtr data))(xmlSecKeyDataPtr data);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 460)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L460)
 
 Key data specific method to get the key type.
 
@@ -779,7 +779,7 @@ Key data specific method to get the key type.
 typedef xmlSecSize(* xmlSecKeyDataGetSizeMethod) (xmlSecKeyDataPtr data))(xmlSecKeyDataPtr data);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 467)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L467)
 
 Key data specific method to get the key size.
 
@@ -798,7 +798,7 @@ Key data specific method to get the key size.
 typedef void(* xmlSecKeyDataDebugDumpMethod) (xmlSecKeyDataPtr data, FILE *output))(xmlSecKeyDataPtr data, FILE *output);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 474)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L474)
 
 Key data specific method for printing debug info.
 
@@ -815,7 +815,7 @@ Key data specific method for printing debug info.
 typedef int(* xmlSecKeyDataStoreInitializeMethod) (xmlSecKeyDataStorePtr store))(xmlSecKeyDataStorePtr store);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 650)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L650)
 
 Key data store specific initialization method.
 
@@ -834,11 +834,11 @@ Key data store specific initialization method.
 typedef void(* xmlSecKeyDataStoreFinalizeMethod) (xmlSecKeyDataStorePtr store))(xmlSecKeyDataStorePtr store);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 657)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L657)
 
 Key data store specific finalization method.
 
-Key data store specific finalization (destroy) method. 
+Key data store specific finalization (destroy) method.
 
 **Parameters:**
 
@@ -850,7 +850,7 @@ Key data store specific finalization (destroy) method.
 
 ### `xmlSecKeyDataFormat`
 
-*Source:* `include/xmlsec/keysdata.h` (line 226)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L226)
 
 The key data format (binary, der, pem, etc.).
 
@@ -878,7 +878,7 @@ The key data format (binary, der, pem, etc.).
 xmlSecPtrListPtr xmlSecKeyDataIdsGet(void);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 245)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L245)
 
 Gets global registered key data klasses list.
 
@@ -892,7 +892,7 @@ Gets global registered key data klasses list.
 xmlSecPtrListPtr xmlSecKeyDataIdsGetEnabled(void);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 246)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L246)
 
 Gets global enabled key data klasses list.
 
@@ -906,7 +906,7 @@ Gets global enabled key data klasses list.
 int xmlSecKeyDataIdsInit(void);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 247)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L247)
 
 Initializes the key data klasses.
 
@@ -922,7 +922,7 @@ Initializes the key data klasses. This function is called from the `xmlSecInit` 
 void xmlSecKeyDataIdsShutdown(void);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 248)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L248)
 
 Shuts down the key data klasses.
 
@@ -936,7 +936,7 @@ Shuts down the keys data klasses. This function is called from the `xmlSecShutdo
 int xmlSecKeyDataIdsRegisterDefault(void);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 249)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L249)
 
 Registers default key data klasses.
 
@@ -952,11 +952,11 @@ Registers default (implemented by XML Security Library) key data klasses: <dsig:
 int xmlSecKeyDataIdsRegister(xmlSecKeyDataId id);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 250)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L250)
 
 Registers a key data klass in the global list (enabled).
 
-Registers `id` in the global list of key data klasses and enable this key data. 
+Registers `id` in the global list of key data klasses and enable this key data.
 
 **Parameters:**
 
@@ -973,11 +973,11 @@ Registers `id` in the global list of key data klasses and enable this key data.
 int xmlSecKeyDataIdsRegisterDisabled(xmlSecKeyDataId id);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 251)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L251)
 
 Registers a key data klass in the global list (disabled).
 
-Registers `id` in the global list of key data klasses and but DO NOT enable this key data. 
+Registers `id` in the global list of key data klasses and but DO NOT enable this key data.
 
 **Parameters:**
 
@@ -994,11 +994,11 @@ Registers `id` in the global list of key data klasses and but DO NOT enable this
 xmlSecKeyDataPtr xmlSecKeyDataCreate(xmlSecKeyDataId id);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 268)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L268)
 
 Allocates and initializes new key data of the specified type.
 
-Allocates and initializes new key data of the specified type `id`. Caller is responsible for destroying returned object with `xmlSecKeyDataDestroy` function. 
+Allocates and initializes new key data of the specified type `id`. Caller is responsible for destroying returned object with `xmlSecKeyDataDestroy` function.
 
 **Parameters:**
 
@@ -1015,11 +1015,11 @@ Allocates and initializes new key data of the specified type `id`. Caller is res
 xmlSecKeyDataPtr xmlSecKeyDataDuplicate(xmlSecKeyDataPtr data);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 269)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L269)
 
 Creates a duplicate of the given key data.
 
-Creates a duplicate of the given `data`. Caller is responsible for destroying returned object with `xmlSecKeyDataDestroy` function. 
+Creates a duplicate of the given `data`. Caller is responsible for destroying returned object with `xmlSecKeyDataDestroy` function.
 
 **Parameters:**
 
@@ -1036,7 +1036,7 @@ Creates a duplicate of the given `data`. Caller is responsible for destroying re
 void xmlSecKeyDataDestroy(xmlSecKeyDataPtr data);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 270)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L270)
 
 Destroys the data and frees all allocated memory.
 
@@ -1052,7 +1052,7 @@ Destroys the data and frees all allocated memory.
 int xmlSecKeyDataGenerate(xmlSecKeyDataPtr data, xmlSecSize sizeBits, xmlSecKeyDataType type);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 271)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L271)
 
 Generates new key data of given size and type.
 
@@ -1073,7 +1073,7 @@ Generates new key data of given size and type.
 xmlSecKeyDataType xmlSecKeyDataGetType(xmlSecKeyDataPtr data);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 274)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L274)
 
 Gets key data type.
 
@@ -1092,7 +1092,7 @@ Gets key data type.
 xmlSecSize xmlSecKeyDataGetSize(xmlSecKeyDataPtr data);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 275)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L275)
 
 Gets key data size (in bits).
 
@@ -1111,7 +1111,7 @@ Gets key data size (in bits).
 void xmlSecKeyDataDebugDump(xmlSecKeyDataPtr data, FILE *output);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 277)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L277)
 
 Prints key data debug info.
 
@@ -1128,7 +1128,7 @@ Prints key data debug info.
 void xmlSecKeyDataDebugXmlDump(xmlSecKeyDataPtr data, FILE *output);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 279)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L279)
 
 Prints key data debug info in XML format.
 
@@ -1145,11 +1145,11 @@ Prints key data debug info in XML format.
 int xmlSecKeyDataXmlRead(xmlSecKeyDataId id, xmlSecKeyPtr key, xmlNodePtr node, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 282)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L282)
 
 Reads key data from an XML node into a key.
 
-Reads the key data of klass `id` from XML `node` and adds them to `key`. 
+Reads the key data of klass `id` from XML `node` and adds them to `key`.
 
 **Parameters:**
 
@@ -1169,11 +1169,11 @@ Reads the key data of klass `id` from XML `node` and adds them to `key`.
 int xmlSecKeyDataXmlWrite(xmlSecKeyDataId id, xmlSecKeyPtr key, xmlNodePtr node, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 286)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L286)
 
 Writes key data from a key into an XML node.
 
-Writes the key data of klass `id` from `key` to an XML `node`. 
+Writes the key data of klass `id` from `key` to an XML `node`.
 
 **Parameters:**
 
@@ -1193,11 +1193,11 @@ Writes the key data of klass `id` from `key` to an XML `node`.
 int xmlSecKeyDataBinRead(xmlSecKeyDataId id, xmlSecKeyPtr key, const xmlSecByte *buf, xmlSecSize bufSize, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 291)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L291)
 
 Reads key data from a binary buffer into a key.
 
-Reads the key data of klass `id` from binary buffer `buf` to `key`. 
+Reads the key data of klass `id` from binary buffer `buf` to `key`.
 
 **Parameters:**
 
@@ -1218,11 +1218,11 @@ Reads the key data of klass `id` from binary buffer `buf` to `key`.
 int xmlSecKeyDataBinWrite(xmlSecKeyDataId id, xmlSecKeyPtr key, xmlSecByte **buf, xmlSecSize *bufSize, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 296)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L296)
 
 Writes key data from a key into a binary buffer.
 
-Writes the key data of klass `id` from the `key` to a binary buffer `buf`. 
+Writes the key data of klass `id` from the `key` to a binary buffer `buf`.
 
 **Parameters:**
 
@@ -1243,7 +1243,7 @@ Writes the key data of klass `id` from the `key` to a binary buffer `buf`.
 xmlSecSize xmlSecKeyDataBinaryValueGetSize(xmlSecKeyDataPtr data);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 531)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L531)
 
 Gets the binary key data size.
 
@@ -1262,7 +1262,7 @@ Gets the binary key data size.
 xmlSecBufferPtr xmlSecKeyDataBinaryValueGetBuffer(xmlSecKeyDataPtr data);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 532)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L532)
 
 Gets the binary key data buffer.
 
@@ -1281,7 +1281,7 @@ Gets the binary key data buffer.
 int xmlSecKeyDataBinaryValueSetBuffer(xmlSecKeyDataPtr data, const xmlSecByte *buf, xmlSecSize bufSize);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 533)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L533)
 
 Sets the value of `data` to `buf`.
 
@@ -1302,7 +1302,7 @@ Sets the value of `data` to `buf`.
 xmlSecPtrListId xmlSecKeyDataListGetKlass(void);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 546)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L546)
 
 The key data list klass.
 
@@ -1316,7 +1316,7 @@ The key data list klass.
 xmlSecPtrListId xmlSecKeyDataIdListGetKlass(void);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 557)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L557)
 
 The key data id list klass.
 
@@ -1330,7 +1330,7 @@ The key data id list klass.
 int xmlSecKeyDataIdListFind(xmlSecPtrListPtr list, xmlSecKeyDataId dataId);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 558)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L558)
 
 Lookups `dataId` in `list`.
 
@@ -1350,11 +1350,11 @@ Lookups `dataId` in `list`.
 xmlSecKeyDataId xmlSecKeyDataIdListFindByNode(xmlSecPtrListPtr list, const xmlChar *nodeName, const xmlChar *nodeNs, xmlSecKeyDataUsage usage);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 560)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L560)
 
 Looks up a key data klass by XML node name, namespace, and usage.
 
-Lookups data klass in the list with given `nodeName`, `nodeNs` and `usage` in the `list`. 
+Lookups data klass in the list with given `nodeName`, `nodeNs` and `usage` in the `list`.
 
 **Parameters:**
 
@@ -1374,11 +1374,11 @@ Lookups data klass in the list with given `nodeName`, `nodeNs` and `usage` in th
 xmlSecKeyDataId xmlSecKeyDataIdListFindByHref(xmlSecPtrListPtr list, const xmlChar *href, xmlSecKeyDataUsage usage);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 564)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L564)
 
 Looks up a key data klass by href and usage.
 
-Lookups data klass in the list with given `href` and `usage` in `list`. 
+Lookups data klass in the list with given `href` and `usage` in `list`.
 
 **Parameters:**
 
@@ -1397,11 +1397,11 @@ Lookups data klass in the list with given `href` and `usage` in `list`.
 xmlSecKeyDataId xmlSecKeyDataIdListFindByName(xmlSecPtrListPtr list, const xmlChar *name, xmlSecKeyDataUsage usage);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 567)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L567)
 
 Looks up a key data klass by name and usage.
 
-Lookups data klass in the list with given `name` and `usage` in `list`. 
+Lookups data klass in the list with given `name` and `usage` in `list`.
 
 **Parameters:**
 
@@ -1420,11 +1420,11 @@ Lookups data klass in the list with given `name` and `usage` in `list`.
 void xmlSecKeyDataIdListDebugDump(xmlSecPtrListPtr list, FILE *output);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 570)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L570)
 
 Prints key data ID list debug information.
 
-Prints binary key data debug information to `output`. 
+Prints binary key data debug information to `output`.
 
 **Parameters:**
 
@@ -1439,11 +1439,11 @@ Prints binary key data debug information to `output`.
 void xmlSecKeyDataIdListDebugXmlDump(xmlSecPtrListPtr list, FILE *output);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 572)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L572)
 
 Prints key data ID list debug information in XML format.
 
-Prints binary key data debug information to `output` in XML format. 
+Prints binary key data debug information to `output` in XML format.
 
 **Parameters:**
 
@@ -1458,11 +1458,11 @@ Prints binary key data debug information to `output` in XML format.
 xmlSecKeyDataStorePtr xmlSecKeyDataStoreCreate(xmlSecKeyDataStoreId id);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 595)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L595)
 
 Creates a new key data store of the specified klass.
 
-Creates new key data store of the specified klass `id`. Caller is responsible for freeing returned object with `xmlSecKeyDataStoreDestroy` function. 
+Creates new key data store of the specified klass `id`. Caller is responsible for freeing returned object with `xmlSecKeyDataStoreDestroy` function.
 
 **Parameters:**
 
@@ -1479,11 +1479,11 @@ Creates new key data store of the specified klass `id`. Caller is responsible fo
 void xmlSecKeyDataStoreDestroy(xmlSecKeyDataStorePtr store);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 596)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L596)
 
 Destroys a key data store.
 
-Destroys the key data store created with `xmlSecKeyDataStoreCreate` function. 
+Destroys the key data store created with `xmlSecKeyDataStoreCreate` function.
 
 **Parameters:**
 
@@ -1497,7 +1497,7 @@ Destroys the key data store created with `xmlSecKeyDataStoreCreate` function.
 xmlSecPtrListId xmlSecKeyDataStorePtrListGetKlass(void);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 694)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L694)
 
 Key data stores list.
 
@@ -1511,7 +1511,7 @@ Key data stores list.
 void xmlSecImportSetPersistKey(void);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 696)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L696)
 
 Sets global flag to import keys to persistent storage.
 
@@ -1525,7 +1525,7 @@ Sets global flag to import keys to persistent storage (MSCrypto and MSCNG). Also
 int xmlSecImportGetPersistKey(void);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 697)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L697)
 
 Gets global flag for importing keys to persistent storage.
 
@@ -1541,7 +1541,7 @@ Gets global flag to import keys to persistent storage (MSCrypto and MSCNG). Also
 const xmlChar * xmlSecKeyDataGetIdentifier(xmlSecKeyDataPtr data);
 ```
 
-*Source:* `include/xmlsec/keysdata.h` (line 705)
+*Source:* [include/xmlsec/keysdata.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/keysdata.h#L705)
 
 DEPRECATED. Gets key data identifier string.
 

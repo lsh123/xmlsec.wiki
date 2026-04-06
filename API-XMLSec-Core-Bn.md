@@ -14,7 +14,7 @@ Big numbers support functions.
 typedef xmlSecBuffer xmlSecBn;
 ```
 
-*Source:* `include/xmlsec/bn.h` (line 34)
+*Source:* [include/xmlsec/bn.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/bn.h#L34)
 
 Big Number (arbitrary-precision integer).
 
@@ -26,7 +26,7 @@ Big Number (arbitrary-precision integer).
 typedef xmlSecBn* xmlSecBnPtr;
 ```
 
-*Source:* `include/xmlsec/bn.h` (line 38)
+*Source:* [include/xmlsec/bn.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/bn.h#L38)
 
 Pointer to `xmlSecBn`.
 
@@ -36,7 +36,7 @@ Pointer to `xmlSecBn`.
 
 ### `xmlSecBnFormat`
 
-*Source:* `include/xmlsec/bn.h` (line 43)
+*Source:* [include/xmlsec/bn.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/bn.h#L43)
 
 The big numbers formats.
 
@@ -56,11 +56,11 @@ The big numbers formats.
 xmlSecBnPtr xmlSecBnCreate(xmlSecSize size);
 ```
 
-*Source:* `include/xmlsec/bn.h` (line 49)
+*Source:* [include/xmlsec/bn.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/bn.h#L49)
 
 Creates a new BN object.
 
-Creates a new BN object. Caller is responsible for destroying it by calling `xmlSecBnDestroy` function. 
+Creates a new BN object. Caller is responsible for destroying it by calling `xmlSecBnDestroy` function.
 
 **Parameters:**
 
@@ -77,11 +77,11 @@ Creates a new BN object. Caller is responsible for destroying it by calling `xml
 void xmlSecBnDestroy(xmlSecBnPtr bn);
 ```
 
-*Source:* `include/xmlsec/bn.h` (line 50)
+*Source:* [include/xmlsec/bn.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/bn.h#L50)
 
 Destroys `bn` object.
 
-Destroys `bn` object created with `xmlSecBnCreate` function. 
+Destroys `bn` object created with `xmlSecBnCreate` function.
 
 **Parameters:**
 
@@ -95,11 +95,11 @@ Destroys `bn` object created with `xmlSecBnCreate` function.
 int xmlSecBnInitialize(xmlSecBnPtr bn, xmlSecSize size);
 ```
 
-*Source:* `include/xmlsec/bn.h` (line 51)
+*Source:* [include/xmlsec/bn.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/bn.h#L51)
 
 Initializes a BN object.
 
-Initializes a BN object. Caller is responsible for destroying it by calling `xmlSecBnFinalize` function. 
+Initializes a BN object. Caller is responsible for destroying it by calling `xmlSecBnFinalize` function.
 
 **Parameters:**
 
@@ -117,11 +117,11 @@ Initializes a BN object. Caller is responsible for destroying it by calling `xml
 void xmlSecBnFinalize(xmlSecBnPtr bn);
 ```
 
-*Source:* `include/xmlsec/bn.h` (line 53)
+*Source:* [include/xmlsec/bn.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/bn.h#L53)
 
 Destroys `bn` object.
 
-Destroys `bn` object created with `xmlSecBnInitialize` function. 
+Destroys `bn` object created with `xmlSecBnInitialize` function.
 
 **Parameters:**
 
@@ -135,7 +135,7 @@ Destroys `bn` object created with `xmlSecBnInitialize` function.
 xmlSecByte * xmlSecBnGetData(xmlSecBnPtr bn);
 ```
 
-*Source:* `include/xmlsec/bn.h` (line 54)
+*Source:* [include/xmlsec/bn.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/bn.h#L54)
 
 Gets pointer to the binary `bn` representation.
 
@@ -154,7 +154,7 @@ Gets pointer to the binary `bn` representation.
 int xmlSecBnSetData(xmlSecBnPtr bn, const xmlSecByte *data, xmlSecSize size);
 ```
 
-*Source:* `include/xmlsec/bn.h` (line 55)
+*Source:* [include/xmlsec/bn.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/bn.h#L55)
 
 Sets the value of `bn` to `data`.
 
@@ -175,7 +175,7 @@ Sets the value of `bn` to `data`.
 xmlSecSize xmlSecBnGetSize(xmlSecBnPtr bn);
 ```
 
-*Source:* `include/xmlsec/bn.h` (line 58)
+*Source:* [include/xmlsec/bn.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/bn.h#L58)
 
 Gets the size of binary data in `bn`.
 
@@ -194,7 +194,7 @@ Gets the size of binary data in `bn`.
 void xmlSecBnZero(xmlSecBnPtr bn);
 ```
 
-*Source:* `include/xmlsec/bn.h` (line 59)
+*Source:* [include/xmlsec/bn.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/bn.h#L59)
 
 Sets the value of `bn` to zero.
 
@@ -210,11 +210,11 @@ Sets the value of `bn` to zero.
 int xmlSecBnFromString(xmlSecBnPtr bn, const xmlChar *str, xmlSecSize base);
 ```
 
-*Source:* `include/xmlsec/bn.h` (line 61)
+*Source:* [include/xmlsec/bn.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/bn.h#L61)
 
 Reads `bn` from string `str` in given base.
 
-Reads `bn` from string `str` assuming it has base `base`. 
+Reads `bn` from string `str` assuming it has base `base`.
 
 **Parameters:**
 
@@ -233,11 +233,11 @@ Reads `bn` from string `str` assuming it has base `base`.
 xmlChar * xmlSecBnToString(xmlSecBnPtr bn, xmlSecSize base);
 ```
 
-*Source:* `include/xmlsec/bn.h` (line 64)
+*Source:* [include/xmlsec/bn.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/bn.h#L64)
 
 Writes `bn` to string with given base.
 
-Writes `bn` to string with base `base`. Caller is responsible for freeing returned string with xmlFree. 
+Writes `bn` to string with base `base`. Caller is responsible for freeing returned string with xmlFree.
 
 **Parameters:**
 
@@ -255,7 +255,7 @@ Writes `bn` to string with base `base`. Caller is responsible for freeing return
 int xmlSecBnFromHexString(xmlSecBnPtr bn, const xmlChar *str);
 ```
 
-*Source:* `include/xmlsec/bn.h` (line 66)
+*Source:* [include/xmlsec/bn.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/bn.h#L66)
 
 Reads `bn` from hex string `str`.
 
@@ -275,11 +275,11 @@ Reads `bn` from hex string `str`.
 xmlChar * xmlSecBnToHexString(xmlSecBnPtr bn);
 ```
 
-*Source:* `include/xmlsec/bn.h` (line 68)
+*Source:* [include/xmlsec/bn.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/bn.h#L68)
 
 Writes `bn` to hex string.
 
-Writes `bn` to hex string. Caller is responsible for freeing returned string with xmlFree. 
+Writes `bn` to hex string. Caller is responsible for freeing returned string with xmlFree.
 
 **Parameters:**
 
@@ -296,7 +296,7 @@ Writes `bn` to hex string. Caller is responsible for freeing returned string wit
 int xmlSecBnFromDecString(xmlSecBnPtr bn, const xmlChar *str);
 ```
 
-*Source:* `include/xmlsec/bn.h` (line 70)
+*Source:* [include/xmlsec/bn.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/bn.h#L70)
 
 Reads `bn` from decimal string `str`.
 
@@ -316,11 +316,11 @@ Reads `bn` from decimal string `str`.
 xmlChar * xmlSecBnToDecString(xmlSecBnPtr bn);
 ```
 
-*Source:* `include/xmlsec/bn.h` (line 72)
+*Source:* [include/xmlsec/bn.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/bn.h#L72)
 
 Writes `bn` to decimal string.
 
-Writes `bn` to decimal string. Caller is responsible for freeing returned string with xmlFree. 
+Writes `bn` to decimal string. Caller is responsible for freeing returned string with xmlFree.
 
 **Parameters:**
 
@@ -337,7 +337,7 @@ Writes `bn` to decimal string. Caller is responsible for freeing returned string
 int xmlSecBnMul(xmlSecBnPtr bn, int multiplier);
 ```
 
-*Source:* `include/xmlsec/bn.h` (line 74)
+*Source:* [include/xmlsec/bn.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/bn.h#L74)
 
 Multiplies `bn` with `multiplier`.
 
@@ -357,11 +357,11 @@ Multiplies `bn` with `multiplier`.
 int xmlSecBnDiv(xmlSecBnPtr bn, int divider, int *mod);
 ```
 
-*Source:* `include/xmlsec/bn.h` (line 76)
+*Source:* [include/xmlsec/bn.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/bn.h#L76)
 
 Divides `bn` by `divider`.
 
-Divides `bn` by `divider` and places modulus into `mod`. 
+Divides `bn` by `divider` and places modulus into `mod`.
 
 **Parameters:**
 
@@ -380,7 +380,7 @@ Divides `bn` by `divider` and places modulus into `mod`.
 int xmlSecBnAdd(xmlSecBnPtr bn, int delta);
 ```
 
-*Source:* `include/xmlsec/bn.h` (line 79)
+*Source:* [include/xmlsec/bn.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/bn.h#L79)
 
 Adds `delta` to `bn`.
 
@@ -400,7 +400,7 @@ Adds `delta` to `bn`.
 int xmlSecBnReverse(xmlSecBnPtr bn);
 ```
 
-*Source:* `include/xmlsec/bn.h` (line 81)
+*Source:* [include/xmlsec/bn.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/bn.h#L81)
 
 Reverses bytes order in `bn`.
 
@@ -419,7 +419,7 @@ Reverses bytes order in `bn`.
 int xmlSecBnCompare(xmlSecBnPtr bn, const xmlSecByte *data, xmlSecSize dataSize);
 ```
 
-*Source:* `include/xmlsec/bn.h` (line 82)
+*Source:* [include/xmlsec/bn.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/bn.h#L82)
 
 Compares the `bn` with `data`.
 
@@ -440,7 +440,7 @@ Compares the `bn` with `data`.
 int xmlSecBnCompareReverse(xmlSecBnPtr bn, const xmlSecByte *data, xmlSecSize dataSize);
 ```
 
-*Source:* `include/xmlsec/bn.h` (line 85)
+*Source:* [include/xmlsec/bn.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/bn.h#L85)
 
 Compares the `bn` with reverse `data`.
 
@@ -461,11 +461,11 @@ Compares the `bn` with reverse `data`.
 int xmlSecBnGetNodeValue(xmlSecBnPtr bn, xmlNodePtr cur, xmlSecBnFormat format, int reverse);
 ```
 
-*Source:* `include/xmlsec/bn.h` (line 88)
+*Source:* [include/xmlsec/bn.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/bn.h#L88)
 
 Converts node content to BN value.
 
-Converts the node content from `format` to `bn`. 
+Converts the node content from `format` to `bn`.
 
 **Parameters:**
 
@@ -485,7 +485,7 @@ Converts the node content from `format` to `bn`.
 int xmlSecBnSetNodeValue(xmlSecBnPtr bn, xmlNodePtr cur, xmlSecBnFormat format, int reverse, int addLineBreaks);
 ```
 
-*Source:* `include/xmlsec/bn.h` (line 92)
+*Source:* [include/xmlsec/bn.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/bn.h#L92)
 
 Converts the `bn` and sets it to node content.
 
@@ -508,7 +508,7 @@ Converts the `bn` and sets it to node content.
 int xmlSecBnBlobSetNodeValue(const xmlSecByte *data, xmlSecSize dataSize, xmlNodePtr cur, xmlSecBnFormat format, int reverse, int addLineBreaks);
 ```
 
-*Source:* `include/xmlsec/bn.h` (line 97)
+*Source:* [include/xmlsec/bn.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/bn.h#L97)
 
 Converts the `blob` and sets it to node content.
 

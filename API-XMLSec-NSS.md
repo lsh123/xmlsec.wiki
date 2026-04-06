@@ -1,4 +1,4 @@
-# XML Security Library for NSS
+# XML Security Library for NSS (1.3.10)
 
 **API Group:** `xmlsec_nss`
 

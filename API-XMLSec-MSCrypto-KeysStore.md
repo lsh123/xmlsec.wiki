@@ -12,7 +12,7 @@ Keys store implementation for Microsoft Crypto API. MSCrypto keys store that use
 
 *Defined as:* `xmlSecMSCryptoKeysStoreGetKlass()`
 
-*Source:* `include/xmlsec/mscrypto/keysstore.h` (line 36)
+*Source:* [include/xmlsec/mscrypto/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscrypto/keysstore.h#L36)
 
 A MSCrypto keys store klass id.
 
@@ -26,7 +26,7 @@ A MSCrypto keys store klass id.
 xmlSecKeyStoreId xmlSecMSCryptoKeysStoreGetKlass(void);
 ```
 
-*Source:* `include/xmlsec/mscrypto/keysstore.h` (line 37)
+*Source:* [include/xmlsec/mscrypto/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscrypto/keysstore.h#L37)
 
 The MSCrypto list based keys store klass.
 
@@ -40,7 +40,7 @@ The MSCrypto list based keys store klass.
 int xmlSecMSCryptoKeysStoreAdoptKey(xmlSecKeyStorePtr store, xmlSecKeyPtr key);
 ```
 
-*Source:* `include/xmlsec/mscrypto/keysstore.h` (line 38)
+*Source:* [include/xmlsec/mscrypto/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscrypto/keysstore.h#L38)
 
 Adds `key` to the `store`.
 
@@ -60,7 +60,7 @@ Adds `key` to the `store`.
 int xmlSecMSCryptoKeysStoreLoad(xmlSecKeyStorePtr store, const char *uri, xmlSecKeysMngrPtr keysMngr);
 ```
 
-*Source:* `include/xmlsec/mscrypto/keysstore.h` (line 40)
+*Source:* [include/xmlsec/mscrypto/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscrypto/keysstore.h#L40)
 
 Reads keys from an XML file.
 
@@ -81,7 +81,7 @@ Reads keys from an XML file.
 int xmlSecMSCryptoKeysStoreSave(xmlSecKeyStorePtr store, const char *filename, xmlSecKeyDataType type);
 ```
 
-*Source:* `include/xmlsec/mscrypto/keysstore.h` (line 43)
+*Source:* [include/xmlsec/mscrypto/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscrypto/keysstore.h#L43)
 
 Writes keys from `store` to an XML file.
 

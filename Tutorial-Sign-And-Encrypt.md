@@ -98,7 +98,6 @@ done:
 }
 ```
 [Full program listing](Examples-Sign1)
-[Simple signature template file](Examples-Sign1)
 
 ## Encrypting data
 
@@ -199,5 +198,4 @@ done:
 }
 ```
 [Full program listing](Examples-Encrypt1)
-[Simple encryption template file](Examples-Encrypt1)
 

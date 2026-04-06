@@ -10,7 +10,7 @@ Base64 encoding/decoding functions and transform implementation.
 
 *Defined as:* `64`
 
-*Source:* `include/xmlsec/base64.h` (line 34)
+*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/base64.h#L34)
 
 The default maximum base64 encoded line size.
 
@@ -24,7 +24,7 @@ The default maximum base64 encoded line size.
 int xmlSecBase64GetDefaultLineSize(void);
 ```
 
-*Source:* `include/xmlsec/base64.h` (line 36)
+*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/base64.h#L36)
 
 Gets the current default line size.
 
@@ -38,7 +38,7 @@ Gets the current default line size.
 void xmlSecBase64SetDefaultLineSize(int columns);
 ```
 
-*Source:* `include/xmlsec/base64.h` (line 37)
+*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/base64.h#L37)
 
 Sets the current default line size.
 
@@ -54,7 +54,7 @@ Sets the current default line size.
 xmlSecBase64CtxPtr xmlSecBase64CtxCreate(int encode, int columns);
 ```
 
-*Source:* `include/xmlsec/base64.h` (line 45)
+*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/base64.h#L45)
 
 Allocates and initializes new base64 context.
 
@@ -74,7 +74,7 @@ Allocates and initializes new base64 context.
 void xmlSecBase64CtxDestroy(xmlSecBase64CtxPtr ctx);
 ```
 
-*Source:* `include/xmlsec/base64.h` (line 47)
+*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/base64.h#L47)
 
 Destroys base64 context.
 
@@ -90,7 +90,7 @@ Destroys base64 context.
 int xmlSecBase64CtxInitialize(xmlSecBase64CtxPtr ctx, int encode, int columns);
 ```
 
-*Source:* `include/xmlsec/base64.h` (line 48)
+*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/base64.h#L48)
 
 Initializes new base64 context.
 
@@ -111,7 +111,7 @@ Initializes new base64 context.
 void xmlSecBase64CtxFinalize(xmlSecBase64CtxPtr ctx);
 ```
 
-*Source:* `include/xmlsec/base64.h` (line 51)
+*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/base64.h#L51)
 
 Frees all the resources allocated by `ctx`.
 
@@ -127,11 +127,11 @@ Frees all the resources allocated by `ctx`.
 int xmlSecBase64CtxUpdate_ex(xmlSecBase64CtxPtr ctx, const xmlSecByte *in, xmlSecSize inSize, xmlSecByte *out, xmlSecSize outSize, xmlSecSize *outWritten);
 ```
 
-*Source:* `include/xmlsec/base64.h` (line 52)
+*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/base64.h#L52)
 
 Encodes or decodes the next piece of data from input buffer.
 
-Encodes or decodes the next piece of data from input buffer. 
+Encodes or decodes the next piece of data from input buffer.
 
 **Parameters:**
 
@@ -153,11 +153,11 @@ Encodes or decodes the next piece of data from input buffer.
 int xmlSecBase64CtxFinal_ex(xmlSecBase64CtxPtr ctx, xmlSecByte *out, xmlSecSize outSize, xmlSecSize *outWritten);
 ```
 
-*Source:* `include/xmlsec/base64.h` (line 58)
+*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/base64.h#L58)
 
 Finishes encoding or decoding and returns the result.
 
-Encodes or decodes the last piece of data stored in the context and finalizes the result. 
+Encodes or decodes the last piece of data stored in the context and finalizes the result.
 
 **Parameters:**
 
@@ -177,11 +177,11 @@ Encodes or decodes the last piece of data stored in the context and finalizes th
 xmlChar * xmlSecBase64Encode(const xmlSecByte *in, xmlSecSize inSize, int columns);
 ```
 
-*Source:* `include/xmlsec/base64.h` (line 64)
+*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/base64.h#L64)
 
 Encodes data to a base64 string.
 
-Encodes the data from input buffer and allocates the string for the result. The caller is responsible for freeing returned buffer using xmlFree() function. 
+Encodes the data from input buffer and allocates the string for the result. The caller is responsible for freeing returned buffer using xmlFree() function.
 
 **Parameters:**
 
@@ -200,11 +200,11 @@ Encodes the data from input buffer and allocates the string for the result. The 
 int xmlSecBase64Decode_ex(const xmlChar *str, xmlSecByte *out, xmlSecSize outSize, xmlSecSize *outWritten);
 ```
 
-*Source:* `include/xmlsec/base64.h` (line 67)
+*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/base64.h#L67)
 
 Decodes a base64 encoded string into the output buffer.
 
-Decodes input base64 encoded string and puts result into the output buffer. 
+Decodes input base64 encoded string and puts result into the output buffer.
 
 **Parameters:**
 
@@ -224,11 +224,11 @@ Decodes input base64 encoded string and puts result into the output buffer.
 int xmlSecBase64DecodeInPlace(xmlChar *str, xmlSecSize *outWritten);
 ```
 
-*Source:* `include/xmlsec/base64.h` (line 71)
+*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/base64.h#L71)
 
 Decodes a base64 encoded string in-place.
 
-Decodes input base64 encoded string from `str` "in-place" (i.e. puts results into `str` buffer). 
+Decodes input base64 encoded string from `str` "in-place" (i.e. puts results into `str` buffer).
 
 **Parameters:**
 

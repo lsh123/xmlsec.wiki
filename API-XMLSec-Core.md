@@ -1,4 +1,4 @@
-# XML Security Core Library
+# XML Security Core Library (1.3.10)
 
 **API Group:** `xmlsec_core`
 

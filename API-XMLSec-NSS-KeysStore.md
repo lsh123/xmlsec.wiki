@@ -12,7 +12,7 @@ Keys store implementation for NSS. Nss keys store that uses Simple Keys Store un
 
 *Defined as:* `xmlSecNssKeysStoreGetKlass()`
 
-*Source:* `include/xmlsec/nss/keysstore.h` (line 36)
+*Source:* [include/xmlsec/nss/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/nss/keysstore.h#L36)
 
 A Nss keys store klass id.
 
@@ -26,7 +26,7 @@ A Nss keys store klass id.
 xmlSecKeyStoreId xmlSecNssKeysStoreGetKlass(void);
 ```
 
-*Source:* `include/xmlsec/nss/keysstore.h` (line 37)
+*Source:* [include/xmlsec/nss/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/nss/keysstore.h#L37)
 
 The Nss list based keys store klass.
 
@@ -40,7 +40,7 @@ The Nss list based keys store klass.
 int xmlSecNssKeysStoreAdoptKey(xmlSecKeyStorePtr store, xmlSecKeyPtr key);
 ```
 
-*Source:* `include/xmlsec/nss/keysstore.h` (line 38)
+*Source:* [include/xmlsec/nss/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/nss/keysstore.h#L38)
 
 Adds `key` to the `store`.
 
@@ -60,7 +60,7 @@ Adds `key` to the `store`.
 int xmlSecNssKeysStoreLoad(xmlSecKeyStorePtr store, const char *uri, xmlSecKeysMngrPtr keysMngr);
 ```
 
-*Source:* `include/xmlsec/nss/keysstore.h` (line 40)
+*Source:* [include/xmlsec/nss/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/nss/keysstore.h#L40)
 
 Reads keys from an XML file.
 
@@ -81,7 +81,7 @@ Reads keys from an XML file.
 int xmlSecNssKeysStoreSave(xmlSecKeyStorePtr store, const char *filename, xmlSecKeyDataType type);
 ```
 
-*Source:* `include/xmlsec/nss/keysstore.h` (line 43)
+*Source:* [include/xmlsec/nss/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/nss/keysstore.h#L43)
 
 Writes keys from `store` to an XML file.
 

@@ -16,7 +16,7 @@ Common functions for the xmlsec1 command-line utility for NSS.
 int xmlSecNssAppInit(const char *config);
 ```
 
-*Source:* `include/xmlsec/nss/app.h` (line 38)
+*Source:* [include/xmlsec/nss/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/nss/app.h#L38)
 
 Initializes the NSS crypto engine.
 
@@ -37,7 +37,7 @@ General crypto engine initialization. This function is used by the XMLSec comman
 int xmlSecNssAppShutdown(void);
 ```
 
-*Source:* `include/xmlsec/nss/app.h` (line 39)
+*Source:* [include/xmlsec/nss/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/nss/app.h#L39)
 
 Shuts down the NSS crypto engine.
 
@@ -53,7 +53,7 @@ General crypto engine shutdown. This function is used by the XMLSec command-line
 int xmlSecNssAppDefaultKeysMngrInit(xmlSecKeysMngrPtr mngr);
 ```
 
-*Source:* `include/xmlsec/nss/app.h` (line 46)
+*Source:* [include/xmlsec/nss/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/nss/app.h#L46)
 
 Initializes the default key manager for NSS.
 
@@ -74,7 +74,7 @@ Initializes `mngr` with NSS keys store `xmlSecNssKeysStoreId` and a default NSS 
 int xmlSecNssAppDefaultKeysMngrAdoptKey(xmlSecKeysMngrPtr mngr, xmlSecKeyPtr key);
 ```
 
-*Source:* `include/xmlsec/nss/app.h` (line 47)
+*Source:* [include/xmlsec/nss/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/nss/app.h#L47)
 
 Adds `key` to the keys manager.
 
@@ -96,7 +96,7 @@ Adds `key` to the keys manager `mngr` created with `xmlSecNssAppDefaultKeysMngrI
 int xmlSecNssAppDefaultKeysMngrVerifyKey(xmlSecKeysMngrPtr mngr, xmlSecKeyPtr key, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* `include/xmlsec/nss/app.h` (line 49)
+*Source:* [include/xmlsec/nss/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/nss/app.h#L49)
 
 Verifies `key` using the keys manager.
 
@@ -124,7 +124,7 @@ Adds `key` to the keys manager `mngr` created with `xmlSecCryptoAppDefaultKeysMn
 int xmlSecNssAppDefaultKeysMngrLoad(xmlSecKeysMngrPtr mngr, const char *uri);
 ```
 
-*Source:* `include/xmlsec/nss/app.h` (line 52)
+*Source:* [include/xmlsec/nss/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/nss/app.h#L52)
 
 Loads the XML keys file into the keys manager.
 
@@ -146,7 +146,7 @@ Loads XML keys file from `uri` to the keys manager `mngr` created with `xmlSecNs
 int xmlSecNssAppDefaultKeysMngrSave(xmlSecKeysMngrPtr mngr, const char *filename, xmlSecKeyDataType type);
 ```
 
-*Source:* `include/xmlsec/nss/app.h` (line 54)
+*Source:* [include/xmlsec/nss/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/nss/app.h#L54)
 
 Saves keys from `mngr` to XML keys file.
 
@@ -167,7 +167,7 @@ Saves keys from `mngr` to XML keys file.
 int xmlSecNssAppKeysMngrCertLoad(xmlSecKeysMngrPtr mngr, const char *filename, xmlSecKeyDataFormat format, xmlSecKeyDataType type);
 ```
 
-*Source:* `include/xmlsec/nss/app.h` (line 58)
+*Source:* [include/xmlsec/nss/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/nss/app.h#L58)
 
 Reads a cert from a file and adds to the key store.
 
@@ -191,7 +191,7 @@ Reads cert from `filename` and adds to the list of trusted or known untrusted ce
 int xmlSecNssAppKeysMngrCertLoadMemory(xmlSecKeysMngrPtr mngr, const xmlSecByte *data, xmlSecSize dataSize, xmlSecKeyDataFormat format, xmlSecKeyDataType type);
 ```
 
-*Source:* `include/xmlsec/nss/app.h` (line 62)
+*Source:* [include/xmlsec/nss/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/nss/app.h#L62)
 
 Reads cert from buffer and adds to the key store.
 
@@ -216,7 +216,7 @@ Reads cert from `data` and adds to the list of trusted or known untrusted certs 
 int xmlSecNssAppKeysMngrCertLoadSECItem(xmlSecKeysMngrPtr mngr, SECItem *secItem, xmlSecKeyDataFormat format, xmlSecKeyDataType type);
 ```
 
-*Source:* `include/xmlsec/nss/app.h` (line 67)
+*Source:* [include/xmlsec/nss/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/nss/app.h#L67)
 
 Reads cert from SECItem and adds to the key store.
 
@@ -240,7 +240,7 @@ Reads cert from `secItem` and adds to the list of trusted or known untrusted cer
 int xmlSecNssAppKeysMngrCrlLoad(xmlSecKeysMngrPtr mngr, const char *filename, xmlSecKeyDataFormat format);
 ```
 
-*Source:* `include/xmlsec/nss/app.h` (line 72)
+*Source:* [include/xmlsec/nss/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/nss/app.h#L72)
 
 Reads CRLs from a file and adds to the store.
 
@@ -263,7 +263,7 @@ Reads crl from `filename` and adds to the list of crls in `store`.
 int xmlSecNssAppKeysMngrCrlLoadMemory(xmlSecKeysMngrPtr mngr, const xmlSecByte *data, xmlSecSize dataSize, xmlSecKeyDataFormat format);
 ```
 
-*Source:* `include/xmlsec/nss/app.h` (line 75)
+*Source:* [include/xmlsec/nss/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/nss/app.h#L75)
 
 Reads CRLs from memory and adds to the store.
 
@@ -287,7 +287,7 @@ Reads crl from `data` and adds to the list of crls in `store`.
 int xmlSecNssAppKeysMngrCrlLoadAndVerify(xmlSecKeysMngrPtr mngr, const char *filename, xmlSecKeyDataFormat format, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* `include/xmlsec/nss/app.h` (line 79)
+*Source:* [include/xmlsec/nss/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/nss/app.h#L79)
 
 Loads and verifies a CRL from a file.
 
@@ -311,7 +311,7 @@ Atomically loads and verifies a CRL from `filename`.
 xmlSecKeyPtr xmlSecNssAppKeyLoadEx(const char *filename, xmlSecKeyDataType type, xmlSecKeyDataFormat format, const char *pwd, void *pwdCallback, void *pwdCallbackCtx);
 ```
 
-*Source:* `include/xmlsec/nss/app.h` (line 91)
+*Source:* [include/xmlsec/nss/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/nss/app.h#L91)
 
 Reads a key from a file.
 
@@ -335,7 +335,7 @@ Reads a key from a file.
 xmlSecKeyPtr xmlSecNssAppKeyLoadMemory(const xmlSecByte *data, xmlSecSize dataSize, xmlSecKeyDataFormat format, const char *pwd, void *pwdCallback, void *pwdCallbackCtx);
 ```
 
-*Source:* `include/xmlsec/nss/app.h` (line 97)
+*Source:* [include/xmlsec/nss/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/nss/app.h#L97)
 
 Reads a key from the binary `data`.
 
@@ -359,7 +359,7 @@ Reads a key from the binary `data`.
 xmlSecKeyPtr xmlSecNssAppKeyLoadSECItem(SECItem *secItem, xmlSecKeyDataFormat format, const char *pwd, void *pwdCallback, void *pwdCallbackCtx);
 ```
 
-*Source:* `include/xmlsec/nss/app.h` (line 103)
+*Source:* [include/xmlsec/nss/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/nss/app.h#L103)
 
 Reads a key from a SECItem.
 
@@ -382,7 +382,7 @@ Reads a key from a SECItem.
 xmlSecKeyPtr xmlSecNssAppPkcs12Load(const char *filename, const char *pwd, void *pwdCallback, void *pwdCallbackCtx);
 ```
 
-*Source:* `include/xmlsec/nss/app.h` (line 109)
+*Source:* [include/xmlsec/nss/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/nss/app.h#L109)
 
 Reads key and certificates from PKCS12 file.
 
@@ -406,7 +406,7 @@ Reads a key and all associated certificates from the PKCS12 file. For uniformity
 xmlSecKeyPtr xmlSecNssAppPkcs12LoadMemory(const xmlSecByte *data, xmlSecSize dataSize, const char *pwd, void *pwdCallback, void *pwdCallbackCtx);
 ```
 
-*Source:* `include/xmlsec/nss/app.h` (line 113)
+*Source:* [include/xmlsec/nss/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/nss/app.h#L113)
 
 Reads key and certs from PKCS12 binary data.
 
@@ -431,7 +431,7 @@ Reads a key and all associated certificates from the PKCS12 binary data. For uni
 xmlSecKeyPtr xmlSecNssAppPkcs12LoadSECItem(SECItem *secItem, const char *pwd, void *pwdCallback, void *pwdCallbackCtx);
 ```
 
-*Source:* `include/xmlsec/nss/app.h` (line 118)
+*Source:* [include/xmlsec/nss/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/nss/app.h#L118)
 
 Reads key and certs from PKCS12 SECItem.
 
@@ -455,7 +455,7 @@ Reads a key and all associated certificates from the PKCS12 SECItem. For uniform
 int xmlSecNssAppKeyCertLoad(xmlSecKeyPtr key, const char *filename, xmlSecKeyDataFormat format);
 ```
 
-*Source:* `include/xmlsec/nss/app.h` (line 122)
+*Source:* [include/xmlsec/nss/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/nss/app.h#L122)
 
 Reads the certificate from a file and adds to key.
 
@@ -478,7 +478,7 @@ Reads the certificate from `filename` and adds it to key.
 int xmlSecNssAppKeyCertLoadMemory(xmlSecKeyPtr key, const xmlSecByte *data, xmlSecSize dataSize, xmlSecKeyDataFormat format);
 ```
 
-*Source:* `include/xmlsec/nss/app.h` (line 125)
+*Source:* [include/xmlsec/nss/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/nss/app.h#L125)
 
 Reads the certificate from memory and adds to key.
 
@@ -502,7 +502,7 @@ Reads the certificate from `data` and adds it to key.
 int xmlSecNssAppKeyCertLoadSECItem(xmlSecKeyPtr key, SECItem *secItem, xmlSecKeyDataFormat format);
 ```
 
-*Source:* `include/xmlsec/nss/app.h` (line 129)
+*Source:* [include/xmlsec/nss/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/nss/app.h#L129)
 
 Reads a certificate from SECItem and adds to key.
 
@@ -525,7 +525,7 @@ Reads the certificate from `secItem` and adds it to key.
 xmlSecKeyPtr xmlSecNssAppKeyFromCertLoadSECItem(SECItem *secItem, xmlSecKeyDataFormat format);
 ```
 
-*Source:* `include/xmlsec/nss/app.h` (line 132)
+*Source:* [include/xmlsec/nss/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/nss/app.h#L132)
 
 Loads public key from cert.
 
@@ -545,7 +545,7 @@ Loads public key from cert.
 void * xmlSecNssAppGetDefaultPwdCallback(void);
 ```
 
-*Source:* `include/xmlsec/nss/app.h` (line 135)
+*Source:* [include/xmlsec/nss/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/nss/app.h#L135)
 
 Gets default password callback.
 

@@ -10,7 +10,7 @@ Binary memory buffer functions.
 
 ### `xmlSecAllocMode`
 
-*Source:* `include/xmlsec/buffer.h` (line 38)
+*Source:* [include/xmlsec/buffer.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/buffer.h#L38)
 
 The memory allocation mode.
 
@@ -31,11 +31,11 @@ The memory allocation mode (used by xmlSecBuffer and xmlSecList).
 void xmlSecBufferSetDefaultAllocMode(xmlSecAllocMode defAllocMode, xmlSecSize defInitialSize);
 ```
 
-*Source:* `include/xmlsec/buffer.h` (line 59)
+*Source:* [include/xmlsec/buffer.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/buffer.h#L59)
 
 Sets the default buffer allocation mode.
 
-Sets new global default allocation mode and minimal intial size. 
+Sets new global default allocation mode and minimal intial size.
 
 **Parameters:**
 
@@ -50,11 +50,11 @@ Sets new global default allocation mode and minimal intial size.
 xmlSecBufferPtr xmlSecBufferCreate(xmlSecSize size);
 ```
 
-*Source:* `include/xmlsec/buffer.h` (line 62)
+*Source:* [include/xmlsec/buffer.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/buffer.h#L62)
 
 Allocates and initializes a new memory buffer.
 
-Allocates and initializes new memory buffer with given size. Caller is responsible for calling `xmlSecBufferDestroy` function to free the buffer. 
+Allocates and initializes new memory buffer with given size. Caller is responsible for calling `xmlSecBufferDestroy` function to free the buffer.
 
 **Parameters:**
 
@@ -71,11 +71,11 @@ Allocates and initializes new memory buffer with given size. Caller is responsib
 void xmlSecBufferDestroy(xmlSecBufferPtr buf);
 ```
 
-*Source:* `include/xmlsec/buffer.h` (line 63)
+*Source:* [include/xmlsec/buffer.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/buffer.h#L63)
 
 Destroys a buffer object.
 
-Destroys buffer object created with `xmlSecBufferCreate` function. 
+Destroys buffer object created with `xmlSecBufferCreate` function.
 
 **Parameters:**
 
@@ -89,11 +89,11 @@ Destroys buffer object created with `xmlSecBufferCreate` function.
 int xmlSecBufferInitialize(xmlSecBufferPtr buf, xmlSecSize size);
 ```
 
-*Source:* `include/xmlsec/buffer.h` (line 64)
+*Source:* [include/xmlsec/buffer.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/buffer.h#L64)
 
 Initializes a buffer object.
 
-Initializes buffer object `buf`. Caller is responsible for calling `xmlSecBufferFinalize` function to free allocated resources. 
+Initializes buffer object `buf`. Caller is responsible for calling `xmlSecBufferFinalize` function to free allocated resources.
 
 **Parameters:**
 
@@ -111,11 +111,11 @@ Initializes buffer object `buf`. Caller is responsible for calling `xmlSecBuffer
 void xmlSecBufferFinalize(xmlSecBufferPtr buf);
 ```
 
-*Source:* `include/xmlsec/buffer.h` (line 66)
+*Source:* [include/xmlsec/buffer.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/buffer.h#L66)
 
 Frees resources for an initialized buffer.
 
-Frees allocated resource for a buffer initialized with `xmlSecBufferInitialize` function. 
+Frees allocated resource for a buffer initialized with `xmlSecBufferInitialize` function.
 
 **Parameters:**
 
@@ -129,11 +129,11 @@ Frees allocated resource for a buffer initialized with `xmlSecBufferInitialize` 
 int xmlSecBufferIsEmpty(xmlSecBufferPtr buf);
 ```
 
-*Source:* `include/xmlsec/buffer.h` (line 67)
+*Source:* [include/xmlsec/buffer.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/buffer.h#L67)
 
 Checks if the buffer is empty.
 
-Checks if the `buf` is empty (`buf` is null or `buf's` data is null or `buf's` size is zero). 
+Checks if the `buf` is empty (`buf` is null or `buf's` data is null or `buf's` size is zero).
 
 **Parameters:**
 
@@ -150,7 +150,7 @@ Checks if the `buf` is empty (`buf` is null or `buf's` data is null or `buf's` s
 xmlSecByte * xmlSecBufferGetData(xmlSecBufferPtr buf);
 ```
 
-*Source:* `include/xmlsec/buffer.h` (line 68)
+*Source:* [include/xmlsec/buffer.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/buffer.h#L68)
 
 Gets pointer to buffer's data.
 
@@ -169,7 +169,7 @@ Gets pointer to buffer's data.
 int xmlSecBufferSetData(xmlSecBufferPtr buf, const xmlSecByte *data, xmlSecSize size);
 ```
 
-*Source:* `include/xmlsec/buffer.h` (line 69)
+*Source:* [include/xmlsec/buffer.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/buffer.h#L69)
 
 Sets the value of the buffer to `data`.
 
@@ -190,7 +190,7 @@ Sets the value of the buffer to `data`.
 xmlSecSize xmlSecBufferGetSize(xmlSecBufferPtr buf);
 ```
 
-*Source:* `include/xmlsec/buffer.h` (line 72)
+*Source:* [include/xmlsec/buffer.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/buffer.h#L72)
 
 Gets the current buffer data size.
 
@@ -209,11 +209,11 @@ Gets the current buffer data size.
 int xmlSecBufferSetSize(xmlSecBufferPtr buf, xmlSecSize size);
 ```
 
-*Source:* `include/xmlsec/buffer.h` (line 73)
+*Source:* [include/xmlsec/buffer.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/buffer.h#L73)
 
 Sets new buffer data size.
 
-Sets new buffer data size. If necessary, buffer grows to have at least `size` bytes. 
+Sets new buffer data size. If necessary, buffer grows to have at least `size` bytes.
 
 **Parameters:**
 
@@ -231,7 +231,7 @@ Sets new buffer data size. If necessary, buffer grows to have at least `size` by
 xmlSecSize xmlSecBufferGetMaxSize(xmlSecBufferPtr buf);
 ```
 
-*Source:* `include/xmlsec/buffer.h` (line 75)
+*Source:* [include/xmlsec/buffer.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/buffer.h#L75)
 
 Gets the maximum (allocated) buffer size.
 
@@ -250,11 +250,11 @@ Gets the maximum (allocated) buffer size.
 int xmlSecBufferSetMaxSize(xmlSecBufferPtr buf, xmlSecSize size);
 ```
 
-*Source:* `include/xmlsec/buffer.h` (line 76)
+*Source:* [include/xmlsec/buffer.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/buffer.h#L76)
 
 Sets new buffer maximum size.
 
-Sets new buffer maximum size. If necessary, buffer grows to have at least `size` bytes. 
+Sets new buffer maximum size. If necessary, buffer grows to have at least `size` bytes.
 
 **Parameters:**
 
@@ -272,7 +272,7 @@ Sets new buffer maximum size. If necessary, buffer grows to have at least `size`
 void xmlSecBufferEmpty(xmlSecBufferPtr buf);
 ```
 
-*Source:* `include/xmlsec/buffer.h` (line 78)
+*Source:* [include/xmlsec/buffer.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/buffer.h#L78)
 
 Empties the buffer.
 
@@ -288,7 +288,7 @@ Empties the buffer.
 void xmlSecBufferSwap(xmlSecBufferPtr buf1, xmlSecBufferPtr buf2);
 ```
 
-*Source:* `include/xmlsec/buffer.h` (line 79)
+*Source:* [include/xmlsec/buffer.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/buffer.h#L79)
 
 Swaps the content of the two buffers.
 
@@ -305,11 +305,11 @@ Swaps the content of the two buffers.
 int xmlSecBufferAppend(xmlSecBufferPtr buf, const xmlSecByte *data, xmlSecSize size);
 ```
 
-*Source:* `include/xmlsec/buffer.h` (line 81)
+*Source:* [include/xmlsec/buffer.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/buffer.h#L81)
 
 Appends data to the end of the buffer.
 
-Appends the `data` after the current data stored in the buffer. 
+Appends the `data` after the current data stored in the buffer.
 
 **Parameters:**
 
@@ -328,11 +328,11 @@ Appends the `data` after the current data stored in the buffer.
 int xmlSecBufferPrepend(xmlSecBufferPtr buf, const xmlSecByte *data, xmlSecSize size);
 ```
 
-*Source:* `include/xmlsec/buffer.h` (line 84)
+*Source:* [include/xmlsec/buffer.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/buffer.h#L84)
 
 Prepends data to the beginning of the buffer.
 
-Prepends the `data` before the current data stored in the buffer. 
+Prepends the `data` before the current data stored in the buffer.
 
 **Parameters:**
 
@@ -351,11 +351,11 @@ Prepends the `data` before the current data stored in the buffer.
 int xmlSecBufferRemoveHead(xmlSecBufferPtr buf, xmlSecSize size);
 ```
 
-*Source:* `include/xmlsec/buffer.h` (line 87)
+*Source:* [include/xmlsec/buffer.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/buffer.h#L87)
 
 Removes bytes from the beginning of the buffer.
 
-Removes `size` bytes from the beginning of the current buffer. 
+Removes `size` bytes from the beginning of the current buffer.
 
 **Parameters:**
 
@@ -373,11 +373,11 @@ Removes `size` bytes from the beginning of the current buffer.
 int xmlSecBufferRemoveTail(xmlSecBufferPtr buf, xmlSecSize size);
 ```
 
-*Source:* `include/xmlsec/buffer.h` (line 89)
+*Source:* [include/xmlsec/buffer.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/buffer.h#L89)
 
 Removes bytes from the end of the buffer.
 
-Removes `size` bytes from the end of current buffer. 
+Removes `size` bytes from the end of current buffer.
 
 **Parameters:**
 
@@ -395,7 +395,7 @@ Removes `size` bytes from the end of current buffer.
 int xmlSecBufferReverse(xmlSecBufferPtr buf);
 ```
 
-*Source:* `include/xmlsec/buffer.h` (line 91)
+*Source:* [include/xmlsec/buffer.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/buffer.h#L91)
 
 Reverses order of bytes in the buffer `buf`.
 
@@ -414,11 +414,11 @@ Reverses order of bytes in the buffer `buf`.
 int xmlSecBufferReadFile(xmlSecBufferPtr buf, const char *filename);
 ```
 
-*Source:* `include/xmlsec/buffer.h` (line 92)
+*Source:* [include/xmlsec/buffer.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/buffer.h#L92)
 
 Reads the content of a file into the buffer.
 
-Reads the content of the file `filename` in the buffer. 
+Reads the content of the file `filename` in the buffer.
 
 **Parameters:**
 
@@ -436,11 +436,11 @@ Reads the content of the file `filename` in the buffer.
 int xmlSecBufferBase64NodeContentRead(xmlSecBufferPtr buf, xmlNodePtr node);
 ```
 
-*Source:* `include/xmlsec/buffer.h` (line 94)
+*Source:* [include/xmlsec/buffer.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/buffer.h#L94)
 
 Reads and base64-decodes a node's content into the buffer.
 
-Reads the content of the `node`, base64 decodes it and stores the result in the buffer. 
+Reads the content of the `node`, base64 decodes it and stores the result in the buffer.
 
 **Parameters:**
 
@@ -458,11 +458,11 @@ Reads the content of the `node`, base64 decodes it and stores the result in the 
 int xmlSecBufferBase64NodeContentWrite(xmlSecBufferPtr buf, xmlNodePtr node, int columns);
 ```
 
-*Source:* `include/xmlsec/buffer.h` (line 96)
+*Source:* [include/xmlsec/buffer.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/buffer.h#L96)
 
 Sets node content to the base64-encoded buffer data.
 
-Sets the content of the `node` to the base64 encoded buffer data. 
+Sets the content of the `node` to the base64 encoded buffer data.
 
 **Parameters:**
 
@@ -481,11 +481,11 @@ Sets the content of the `node` to the base64 encoded buffer data.
 int xmlSecBufferHexRead(xmlSecBufferPtr buf, const xmlChar *hexStr);
 ```
 
-*Source:* `include/xmlsec/buffer.h` (line 99)
+*Source:* [include/xmlsec/buffer.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/buffer.h#L99)
 
 Reads hex-encoded string into the buffer.
 
-Reads content of hex encoded `hexStr` into `buf`. 
+Reads content of hex encoded `hexStr` into `buf`.
 
 **Parameters:**
 
@@ -503,11 +503,11 @@ Reads content of hex encoded `hexStr` into `buf`.
 xmlOutputBufferPtr xmlSecBufferCreateOutputBuffer(xmlSecBufferPtr buf);
 ```
 
-*Source:* `include/xmlsec/buffer.h` (line 102)
+*Source:* [include/xmlsec/buffer.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/buffer.h#L102)
 
 Creates a LibXML output buffer to store data in `buf`.
 
-Creates new LibXML output buffer to store data in the `buf`. Caller is responsible for destroying `buf` when processing is done. 
+Creates new LibXML output buffer to store data in the `buf`. Caller is responsible for destroying `buf` when processing is done.
 
 **Parameters:**
 

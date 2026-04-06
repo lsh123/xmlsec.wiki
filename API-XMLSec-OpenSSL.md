@@ -1,4 +1,4 @@
-# XML Security Library for OpenSSL
+# XML Security Library for OpenSSL (1.3.10)
 
 **API Group:** `xmlsec_openssl`
 
