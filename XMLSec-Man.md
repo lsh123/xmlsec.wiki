@@ -1,3 +1,5 @@
+# XML Security Library: Command Line Utility
+
 # NAME
 
 xmlsec1 - sign, verify, encrypt and decrypt XML documents
@@ -424,6 +426,6 @@ Report bugs to http://www.aleksey.com/xmlsec/bugs.html
 
 # COPYRIGHT
 
-Copyright © 2002-2024 Aleksey Sanin \<aleksey@aleksey.com\>. All Rights
+Copyright © 2002-2026 Aleksey Sanin \<aleksey@aleksey.com\>. All Rights
 Reserved.\
 This is free software: see the source for copying information.

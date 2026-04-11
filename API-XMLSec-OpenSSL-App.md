@@ -6,6 +6,18 @@ High-level application helpers for the OpenSSL back-end.
 
 Application support functions for OpenSSL.
 
+XML Security Library ([http://www.aleksey.com/xmlsec](http://www.aleksey.com/xmlsec)).
+
+This is free software; see the Copyright file in the source distribution for precise wording.
+
+Copyright (C) 2002-2026 Aleksey Sanin [aleksey@aleksey.com](mailto:aleksey@aleksey.com). All Rights Reserved.
+
+XML Security Library ([http://www.aleksey.com/xmlsec](http://www.aleksey.com/xmlsec)).
+
+This is free software; see the Copyright file in the source distribution for precise wording.
+
+Copyright (C) 2002-2026 Aleksey Sanin [aleksey@aleksey.com](mailto:aleksey@aleksey.com). All Rights Reserved.
+
 Common functions for the xmlsec1 command-line utility for OpenSSL.
 
 ## Functions
@@ -16,7 +28,7 @@ Common functions for the xmlsec1 command-line utility for OpenSSL.
 int xmlSecOpenSSLAppInit(const char *config);
 ```
 
-*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/app.h#L37)
+*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/app.h#L36)
 
 Initializes the OpenSSL crypto engine.
 
@@ -37,7 +49,7 @@ General crypto engine initialization. This function is used by the XMLSec comman
 int xmlSecOpenSSLAppShutdown(void);
 ```
 
-*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/app.h#L38)
+*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/app.h#L37)
 
 Shuts down the OpenSSL crypto engine.
 
@@ -53,7 +65,7 @@ General crypto engine shutdown. This function is used by the XMLSec command-line
 int xmlSecOpenSSLAppDefaultKeysMngrInit(xmlSecKeysMngrPtr mngr);
 ```
 
-*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/app.h#L46)
+*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/app.h#L45)
 
 Initializes the default key manager for OpenSSL.
 
@@ -74,7 +86,7 @@ Initializes `mngr` with openssl keys store `xmlSecOpenSSLKeysStoreId` and a defa
 int xmlSecOpenSSLAppDefaultKeysMngrAdoptKey(xmlSecKeysMngrPtr mngr, xmlSecKeyPtr key);
 ```
 
-*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/app.h#L47)
+*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/app.h#L46)
 
 Adds `key` to the keys manager.
 
@@ -96,7 +108,7 @@ Adds `key` to the keys manager `mngr` created with `xmlSecOpenSSLAppDefaultKeysM
 int xmlSecOpenSSLAppDefaultKeysMngrVerifyKey(xmlSecKeysMngrPtr mngr, xmlSecKeyPtr key, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/app.h#L49)
+*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/app.h#L48)
 
 Verifies `key` using the keys manager.
 
@@ -124,7 +136,7 @@ Adds `key` to the keys manager `mngr` created with `xmlSecCryptoAppDefaultKeysMn
 int xmlSecOpenSSLAppDefaultKeysMngrLoad(xmlSecKeysMngrPtr mngr, const char *uri);
 ```
 
-*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/app.h#L52)
+*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/app.h#L51)
 
 Loads the XML keys file into the keys manager.
 
@@ -146,7 +158,7 @@ Loads XML keys file from `uri` to the keys manager `mngr` created with `xmlSecOp
 int xmlSecOpenSSLAppDefaultKeysMngrSave(xmlSecKeysMngrPtr mngr, const char *filename, xmlSecKeyDataType type);
 ```
 
-*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/app.h#L54)
+*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/app.h#L53)
 
 Saves keys from `mngr` to XML keys file.
 
@@ -167,7 +179,7 @@ Saves keys from `mngr` to XML keys file.
 int xmlSecOpenSSLAppKeysMngrCertLoad(xmlSecKeysMngrPtr mngr, const char *filename, xmlSecKeyDataFormat format, xmlSecKeyDataType type);
 ```
 
-*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/app.h#L58)
+*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/app.h#L57)
 
 Reads a cert from a file and adds to the key store.
 
@@ -191,7 +203,7 @@ Reads cert from `filename` and adds to the list of trusted or known untrusted ce
 int xmlSecOpenSSLAppKeysMngrCertLoadMemory(xmlSecKeysMngrPtr mngr, const xmlSecByte *data, xmlSecSize dataSize, xmlSecKeyDataFormat format, xmlSecKeyDataType type);
 ```
 
-*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/app.h#L62)
+*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/app.h#L61)
 
 Reads cert from buffer and adds to the key store.
 
@@ -216,7 +228,7 @@ Reads cert from binary buffer `data` and adds to the list of trusted or known un
 int xmlSecOpenSSLAppKeysMngrCertLoadBIO(xmlSecKeysMngrPtr mngr, BIO *bio, xmlSecKeyDataFormat format, xmlSecKeyDataType type);
 ```
 
-*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/app.h#L67)
+*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/app.h#L66)
 
 Reads cert from BIO and adds to the key store.
 
@@ -240,7 +252,7 @@ Reads cert from an OpenSSL BIO object and adds to the list of trusted or known u
 int xmlSecOpenSSLAppKeysMngrCrlLoad(xmlSecKeysMngrPtr mngr, const char *filename, xmlSecKeyDataFormat format);
 ```
 
-*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/app.h#L72)
+*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/app.h#L71)
 
 Reads CRLs from a file and adds to the store.
 
@@ -263,7 +275,7 @@ Reads crl from `filename` and adds to the list of crls in `store`.
 int xmlSecOpenSSLAppKeysMngrCrlLoadMemory(xmlSecKeysMngrPtr mngr, const xmlSecByte *data, xmlSecSize dataSize, xmlSecKeyDataFormat format);
 ```
 
-*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/app.h#L75)
+*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/app.h#L74)
 
 Reads CRLs from memory and adds to the store.
 
@@ -287,7 +299,7 @@ Reads crl from binary buffer `data` and adds to the list of crls in `store`.
 int xmlSecOpenSSLAppKeysMngrCrlLoadBIO(xmlSecKeysMngrPtr mngr, BIO *bio, xmlSecKeyDataFormat format);
 ```
 
-*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/app.h#L79)
+*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/app.h#L78)
 
 Reads CRLs from BIO and adds to the store.
 
@@ -310,7 +322,7 @@ Reads crl from an OpenSSL BIO object and adds to the list of crls in `store`.
 int xmlSecOpenSSLAppKeysMngrCrlLoadAndVerify(xmlSecKeysMngrPtr mngr, const char *filename, xmlSecKeyDataFormat format, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/app.h#L82)
+*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/app.h#L81)
 
 Loads and verifies a CRL from a file.
 
@@ -339,7 +351,7 @@ The CRL is verified by:
 int xmlSecOpenSSLAppKeysMngrAddCertsPath(xmlSecKeysMngrPtr mngr, const char *path);
 ```
 
-*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/app.h#L87)
+*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/app.h#L86)
 
 Reads certs from a path and adds to the store.
 
@@ -361,7 +373,7 @@ Reads cert from `path` and adds to the list of trusted certificates.
 int xmlSecOpenSSLAppKeysMngrAddCertsFile(xmlSecKeysMngrPtr mngr, const char *filename);
 ```
 
-*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/app.h#L89)
+*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/app.h#L88)
 
 Reads certs from file and adds to the store.
 
@@ -383,7 +395,7 @@ Reads certs from the file and adds to the list of trusted certificates. It is po
 xmlSecKeyPtr xmlSecOpenSSLAppKeyLoadEx(const char *filename, xmlSecKeyDataType type, xmlSecKeyDataFormat format, const char *pwd, void *pwdCallback, void *pwdCallbackCtx);
 ```
 
-*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/app.h#L100)
+*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/app.h#L99)
 
 Reads a key from a file.
 
@@ -407,7 +419,7 @@ Reads a key from a file.
 xmlSecKeyPtr xmlSecOpenSSLAppKeyLoadMemory(const xmlSecByte *data, xmlSecSize dataSize, xmlSecKeyDataFormat format, const char *pwd, void *pwdCallback, void *pwdCallbackCtx);
 ```
 
-*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/app.h#L106)
+*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/app.h#L105)
 
 Reads a key from the memory buffer.
 
@@ -431,7 +443,7 @@ Reads a key from the memory buffer.
 xmlSecKeyPtr xmlSecOpenSSLAppKeyLoadBIO(BIO *bio, xmlSecKeyDataFormat format, const char *pwd, void *pwdCallback, void *pwdCallbackCtx);
 ```
 
-*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/app.h#L112)
+*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/app.h#L111)
 
 Reads a key from an OpenSSL BIO object.
 
@@ -454,7 +466,7 @@ Reads a key from an OpenSSL BIO object.
 xmlSecKeyPtr xmlSecOpenSSLAppPkcs12Load(const char *filename, const char *pwd, void *pwdCallback, void *pwdCallbackCtx);
 ```
 
-*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/app.h#L119)
+*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/app.h#L118)
 
 Reads key and certificates from PKCS12 file.
 
@@ -478,7 +490,7 @@ Reads a key and all associated certificates from the PKCS12 file. For uniformity
 xmlSecKeyPtr xmlSecOpenSSLAppPkcs12LoadMemory(const xmlSecByte *data, xmlSecSize dataSize, const char *pwd, void *pwdCallback, void *pwdCallbackCtx);
 ```
 
-*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/app.h#L123)
+*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/app.h#L122)
 
 Reads key and certs from PKCS12 memory buffer.
 
@@ -503,7 +515,7 @@ Reads a key and all associated certificates from the PKCS12 data in the memory b
 xmlSecKeyPtr xmlSecOpenSSLAppPkcs12LoadBIO(BIO *bio, const char *pwd, void *pwdCallback, void *pwdCallbackCtx);
 ```
 
-*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/app.h#L128)
+*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/app.h#L127)
 
 Reads key and certs from PKCS12 BIO object.
 
@@ -527,7 +539,7 @@ Reads a key and all associated certificates from the PKCS12 data in an OpenSSL B
 int xmlSecOpenSSLAppKeyCertLoad(xmlSecKeyPtr key, const char *filename, xmlSecKeyDataFormat format);
 ```
 
-*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/app.h#L133)
+*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/app.h#L132)
 
 Reads the certificate from a file and adds to key.
 
@@ -550,7 +562,7 @@ Reads the certificate from `filename` and adds it to key.
 int xmlSecOpenSSLAppKeyCertLoadMemory(xmlSecKeyPtr key, const xmlSecByte *data, xmlSecSize dataSize, xmlSecKeyDataFormat format);
 ```
 
-*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/app.h#L136)
+*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/app.h#L135)
 
 Reads the certificate from memory and adds to key.
 
@@ -574,7 +586,7 @@ Reads the certificate from memory buffer and adds it to key.
 int xmlSecOpenSSLAppKeyCertLoadBIO(xmlSecKeyPtr key, BIO *bio, xmlSecKeyDataFormat format);
 ```
 
-*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/app.h#L140)
+*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/app.h#L139)
 
 Reads the certificate from a BIO and adds to key.
 
@@ -597,7 +609,7 @@ Reads the certificate from a BIO object and adds it to key.
 xmlSecKeyPtr xmlSecOpenSSLAppKeyFromCertLoadBIO(BIO *bio, xmlSecKeyDataFormat format);
 ```
 
-*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/app.h#L143)
+*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/app.h#L142)
 
 Loads public key from cert.
 
@@ -617,7 +629,7 @@ Loads public key from cert.
 void * xmlSecOpenSSLAppGetDefaultPwdCallback(void);
 ```
 
-*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/app.h#L147)
+*Source:* [include/xmlsec/openssl/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/app.h#L146)
 
 Gets default password callback.
 

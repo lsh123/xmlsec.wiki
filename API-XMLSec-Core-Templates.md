@@ -6,6 +6,12 @@ Functions for creating XMLDSig and XMLEnc XML template documents.
 
 XML signature and encryption template functions.
 
+XML Security Library ([http://www.aleksey.com/xmlsec](http://www.aleksey.com/xmlsec)).
+
+This is free software; see the Copyright file in the source distribution for precise wording.
+
+Copyright (C) 2002-2026 Aleksey Sanin [aleksey@aleksey.com](mailto:aleksey@aleksey.com). All Rights Reserved.
+
 ## Functions
 
 ### `xmlSecTmplSignatureCreate`
@@ -14,7 +20,7 @@ XML signature and encryption template functions.
 xmlNodePtr xmlSecTmplSignatureCreate(xmlDocPtr doc, xmlSecTransformId c14nMethodId, xmlSecTransformId signMethodId, const xmlChar *id);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L36)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L33)
 
 Creates a new <dsig:Signature/> node with required children.
 
@@ -38,7 +44,7 @@ Creates new <dsig:Signature/> node with the mandatory <dsig:SignedInfo/>, <dsig:
 xmlNodePtr xmlSecTmplSignatureCreateNsPref(xmlDocPtr doc, xmlSecTransformId c14nMethodId, xmlSecTransformId signMethodId, const xmlChar *id, const xmlChar *nsPrefix);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L40)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L37)
 
 Creates a new <dsig:Signature/> node with a custom namespace prefix.
 
@@ -63,7 +69,7 @@ Creates new <dsig:Signature/> node with the mandatory <dsig:SignedInfo/>, <dsig:
 xmlNodePtr xmlSecTmplSignatureEnsureKeyInfo(xmlNodePtr signNode, const xmlChar *id);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L45)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L42)
 
 Ensures a <dsig:KeyInfo/> child node in the <dsig:Signature/> node.
 
@@ -85,7 +91,7 @@ Adds (if necessary) <dsig:KeyInfo/> node to the <dsig:Signature/> node `signNode
 xmlNodePtr xmlSecTmplSignatureAddReference(xmlNodePtr signNode, xmlSecTransformId digestMethodId, const xmlChar *id, const xmlChar *uri, const xmlChar *type);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L47)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L44)
 
 Adds a <dsig:Reference/> node to the <dsig:SignedInfo/> child.
 
@@ -110,7 +116,7 @@ Adds <dsig:Reference/> node with given URI (`uri`), Id (`id`) and Type (`type`) 
 xmlNodePtr xmlSecTmplSignatureAddObject(xmlNodePtr signNode, const xmlChar *id, const xmlChar *mimeType, const xmlChar *encoding);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L52)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L49)
 
 Adds a <dsig:Object/> node to the <dsig:Signature/> node.
 
@@ -134,7 +140,7 @@ Adds <dsig:Object/> node to the <dsig:Signature/> node `signNode`.
 xmlNodePtr xmlSecTmplSignatureGetSignMethodNode(xmlNodePtr signNode);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L56)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L53)
 
 Gets the <dsig:SignatureMethod/> child of <dsig:KeyInfo/> node.
 
@@ -155,7 +161,7 @@ Gets pointer to <dsig:SignatureMethod/> child of <dsig:KeyInfo/> node.
 xmlNodePtr xmlSecTmplSignatureGetC14NMethodNode(xmlNodePtr signNode);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L57)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L54)
 
 Gets the <dsig:CanonicalizationMethod/> child of <dsig:KeyInfo/> node.
 
@@ -176,7 +182,7 @@ Gets pointer to <dsig:CanonicalizationMethod/> child of <dsig:KeyInfo/> node.
 xmlNodePtr xmlSecTmplReferenceAddTransform(xmlNodePtr referenceNode, xmlSecTransformId transformId);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L59)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L56)
 
 Adds a <dsig:Transform/> node to the <dsig:Reference/> node.
 
@@ -198,7 +204,7 @@ Adds <dsig:Transform/> node to the <dsig:Reference/> node `referenceNode`.
 xmlNodePtr xmlSecTmplObjectAddSignProperties(xmlNodePtr objectNode, const xmlChar *id, const xmlChar *target);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L61)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L58)
 
 Adds a <dsig:SignatureProperties/> node to the <dsig:Object/> node.
 
@@ -221,7 +227,7 @@ Adds <dsig:SignatureProperties/> node to the <dsig:Object/> node `objectNode`.
 xmlNodePtr xmlSecTmplObjectAddManifest(xmlNodePtr objectNode, const xmlChar *id);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L64)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L61)
 
 Adds a <dsig:Manifest/> node to the <dsig:Object/> node.
 
@@ -243,7 +249,7 @@ Adds <dsig:Manifest/> node to the <dsig:Object/> node `objectNode`.
 xmlNodePtr xmlSecTmplManifestAddReference(xmlNodePtr manifestNode, xmlSecTransformId digestMethodId, const xmlChar *id, const xmlChar *uri, const xmlChar *type);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L66)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L63)
 
 Adds a <dsig:Reference/> node to the <dsig:Manifest/> node.
 
@@ -268,7 +274,7 @@ Adds <dsig:Reference/> node with specified URI (`uri`), Id (`id`) and Type (`typ
 xmlNodePtr xmlSecTmplEncDataCreate(xmlDocPtr doc, xmlSecTransformId encMethodId, const xmlChar *id, const xmlChar *type, const xmlChar *mimeType, const xmlChar *encoding);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L77)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L74)
 
 Creates a new <enc:EncryptedData/> node for encryption template.
 
@@ -294,7 +300,7 @@ Creates new <enc:EncryptedData /> node for encryption template.
 xmlNodePtr xmlSecTmplEncDataEnsureKeyInfo(xmlNodePtr encNode, const xmlChar *id);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L83)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L80)
 
 Ensures a <dsig:KeyInfo/> child in the <enc:EncryptedData/> node.
 
@@ -316,7 +322,7 @@ Adds <dsig:KeyInfo/> to the <enc:EncryptedData/> node `encNode`.
 xmlNodePtr xmlSecTmplEncDataEnsureEncProperties(xmlNodePtr encNode, const xmlChar *id);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L85)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L82)
 
 Ensures a <enc:EncryptionProperties/> child in the <enc:EncryptedData/> node.
 
@@ -338,7 +344,7 @@ Adds <enc:EncryptionProperties/> node to the <enc:EncryptedData/> node `encNode`
 xmlNodePtr xmlSecTmplEncDataAddEncProperty(xmlNodePtr encNode, const xmlChar *id, const xmlChar *target);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L87)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L84)
 
 Adds a <enc:EncryptionProperty/> node to the <enc:EncryptedData/> node.
 
@@ -361,7 +367,7 @@ Adds <enc:EncryptionProperty/> node (and the parent <enc:EncryptionProperties/> 
 xmlNodePtr xmlSecTmplEncDataEnsureCipherValue(xmlNodePtr encNode);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L90)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L87)
 
 Ensures a <enc:CipherValue/> child in the <enc:EncryptedData/> node.
 
@@ -382,7 +388,7 @@ Adds <enc:CipherValue/> to the <enc:EncryptedData/> node `encNode`.
 xmlNodePtr xmlSecTmplEncDataEnsureCipherReference(xmlNodePtr encNode, const xmlChar *uri);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L91)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L88)
 
 Ensures a <enc:CipherReference/> child in the <enc:EncryptedData/> node.
 
@@ -404,7 +410,7 @@ Adds <enc:CipherReference/> node with specified URI attribute `uri` to the <enc:
 xmlNodePtr xmlSecTmplEncDataGetEncMethodNode(xmlNodePtr encNode);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L93)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L90)
 
 Gets pointer to <enc:EncryptionMethod/> node.
 
@@ -423,7 +429,7 @@ Gets pointer to <enc:EncryptionMethod/> node.
 xmlNodePtr xmlSecTmplCipherReferenceAddTransform(xmlNodePtr cipherReferenceNode, xmlSecTransformId transformId);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L94)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L91)
 
 Adds a <dsig:Transform/> node to the <enc:CipherReference/> node.
 
@@ -445,7 +451,7 @@ Adds <dsig:Transform/> node (and the parent <dsig:Transforms/> node) with specif
 xmlNodePtr xmlSecTmplReferenceListAddDataReference(xmlNodePtr encNode, const xmlChar *uri);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L102)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L99)
 
 Adds a <enc:DataReference/> node to the <enc:EncryptedKey/> node.
 
@@ -467,7 +473,7 @@ Adds <enc:DataReference/> and the parent <enc:ReferenceList/> node (if needed).
 xmlNodePtr xmlSecTmplReferenceListAddKeyReference(xmlNodePtr encNode, const xmlChar *uri);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L104)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L101)
 
 Adds a <enc:KeyReference/> node to the <enc:EncryptedKey/> node.
 
@@ -489,7 +495,7 @@ Adds <enc:KeyReference/> and the parent <enc:ReferenceList/> node (if needed).
 xmlNodePtr xmlSecTmplKeyInfoAddKeyName(xmlNodePtr keyInfoNode, const xmlChar *name);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L112)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L109)
 
 Adds a <dsig:KeyName/> node to the <dsig:KeyInfo/> node.
 
@@ -511,7 +517,7 @@ Adds <dsig:KeyName/> node to the <dsig:KeyInfo/> node `keyInfoNode`.
 xmlNodePtr xmlSecTmplKeyInfoAddKeyValue(xmlNodePtr keyInfoNode);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L114)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L111)
 
 Adds a <dsig:KeyValue/> node to the <dsig:KeyInfo/> node.
 
@@ -532,7 +538,7 @@ Adds <dsig:KeyValue/> node to the <dsig:KeyInfo/> node `keyInfoNode`.
 xmlNodePtr xmlSecTmplKeyInfoAddX509Data(xmlNodePtr keyInfoNode);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L115)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L112)
 
 Adds a <dsig:X509Data/> node to the <dsig:KeyInfo/> node.
 
@@ -553,7 +559,7 @@ Adds <dsig:X509Data/> node to the <dsig:KeyInfo/> node `keyInfoNode`.
 xmlNodePtr xmlSecTmplKeyInfoAddRetrievalMethod(xmlNodePtr keyInfoNode, const xmlChar *uri, const xmlChar *type);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L116)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L113)
 
 Adds a <dsig:RetrievalMethod/> node to the <dsig:KeyInfo/> node.
 
@@ -576,7 +582,7 @@ Adds <dsig:RetrievalMethod/> node to the <dsig:KeyInfo/> node `keyInfoNode`.
 xmlNodePtr xmlSecTmplRetrievalMethodAddTransform(xmlNodePtr retrMethodNode, xmlSecTransformId transformId);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L119)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L116)
 
 Adds a <dsig:Transform/> node to the <dsig:RetrievalMethod/> node.
 
@@ -598,7 +604,7 @@ Adds <dsig:Transform/> node (and the parent <dsig:Transforms/> node if required)
 xmlNodePtr xmlSecTmplKeyInfoAddEncryptedKey(xmlNodePtr keyInfoNode, xmlSecTransformId encMethodId, const xmlChar *id, const xmlChar *type, const xmlChar *recipient);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L121)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L118)
 
 Adds a <enc:EncryptedKey/> node to the <dsig:KeyInfo/> node.
 
@@ -623,7 +629,7 @@ Adds <enc:EncryptedKey/> node with given attributes to the <dsig:KeyInfo/> node 
 xmlNodePtr xmlSecTmplX509DataAddIssuerSerial(xmlNodePtr x509DataNode);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L132)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L129)
 
 Adds a <dsig:X509IssuerSerial/> node to the <dsig:X509Data/> node.
 
@@ -644,7 +650,7 @@ Adds <dsig:X509IssuerSerial/> node to the given <dsig:X509Data/> node.
 xmlNodePtr xmlSecTmplX509IssuerSerialAddIssuerName(xmlNodePtr x509IssuerSerialNode, const xmlChar *issuerName);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L133)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L130)
 
 Adds a <dsig:X509IssuerName/> node to the <dsig:X509IssuerSerial/> node.
 
@@ -666,7 +672,7 @@ Adds <dsig:X509IssuerName/> node to the <dsig:X509IssuerSerial/> node `x509Issue
 xmlNodePtr xmlSecTmplX509IssuerSerialAddSerialNumber(xmlNodePtr x509IssuerSerialNode, const xmlChar *serial);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L134)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L131)
 
 Adds a <dsig:X509SerialNumber/> node to the <dsig:X509IssuerSerial/> node.
 
@@ -688,7 +694,7 @@ Adds <dsig:X509SerialNumber/> node to the <dsig:X509IssuerSerial/> node `x509Iss
 xmlNodePtr xmlSecTmplX509DataAddSubjectName(xmlNodePtr x509DataNode);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L135)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L132)
 
 Adds a <dsig:X509SubjectName/> node to the <dsig:X509Data/> node.
 
@@ -709,7 +715,7 @@ Adds <dsig:X509SubjectName/> node to the given <dsig:X509Data/> node.
 xmlNodePtr xmlSecTmplX509DataAddSKI(xmlNodePtr x509DataNode);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L136)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L133)
 
 Adds a <dsig:X509SKI/> node to the <dsig:X509Data/> node.
 
@@ -730,7 +736,7 @@ Adds <dsig:X509SKI/> node to the given <dsig:X509Data/> node.
 xmlNodePtr xmlSecTmplX509DataAddDigest(xmlNodePtr x509DataNode, const xmlChar *digestAlgorithm);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L137)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L134)
 
 Adds a <dsig11:X509Digest/> node to the <dsig:X509Data/> node.
 
@@ -752,7 +758,7 @@ Adds <dsig11:X509Digest/> node to the given <dsig:X509Data/> node.
 xmlNodePtr xmlSecTmplX509DataAddCertificate(xmlNodePtr x509DataNode);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L138)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L135)
 
 Adds a <dsig:X509Certificate/> node to the <dsig:X509Data/> node.
 
@@ -773,7 +779,7 @@ Adds <dsig:X509Certificate/> node to the given <dsig:X509Data/> node.
 xmlNodePtr xmlSecTmplX509DataAddCRL(xmlNodePtr x509DataNode);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L139)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L136)
 
 Adds a <dsig:X509CRL/> node to the <dsig:X509Data/> node.
 
@@ -794,7 +800,7 @@ Adds <dsig:X509CRL/> node to the given <dsig:X509Data/> node.
 int xmlSecTmplTransformAddHmacOutputLength(xmlNodePtr transformNode, xmlSecSize bitsLen);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L146)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L143)
 
 Creates a <dsig:HMACOutputLength/> child for the HMAC transform node.
 
@@ -816,7 +822,7 @@ Creates <dsig:HMACOutputLength/> child for the HMAC transform node `node`.
 int xmlSecTmplTransformAddRsaOaepParam(xmlNodePtr transformNode, const xmlSecByte *buf, xmlSecSize size);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L148)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L145)
 
 Creates a <enc:OAEPParam/> child node in the `node`.
 
@@ -839,7 +845,7 @@ Creates <enc:OAEPParam/> child node in the `node`.
 int xmlSecTmplTransformAddRsaMgf(xmlNodePtr transformNode, const xmlChar *algorithm);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L151)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L148)
 
 Creates <enc:MGF/> child node in the `node`.
 
@@ -859,7 +865,7 @@ Creates <enc:MGF/> child node in the `node`.
 int xmlSecTmplTransformAddRsaDigest(xmlNodePtr transformNode, const xmlChar *algorithm);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L153)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L150)
 
 Creates a <dsig:DigestMethod/> child node in the `node`.
 
@@ -881,7 +887,7 @@ Creates <dsig:DigestMethod/> child node in the `node`.
 int xmlSecTmplTransformAddXsltStylesheet(xmlNodePtr transformNode, const xmlChar *xslt);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L155)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L152)
 
 Writes an XSLT transform expression to the <dsig:Transform/> node.
 
@@ -903,7 +909,7 @@ Writes the XSLT transform expression to the `node`.
 int xmlSecTmplTransformAddC14NInclNamespaces(xmlNodePtr transformNode, const xmlChar *prefixList);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L157)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L154)
 
 Adds inclusive namespaces to the ExcC14N transform node.
 
@@ -925,7 +931,7 @@ Adds "inclusive" namespaces to the ExcC14N transform node `node`.
 int xmlSecTmplTransformAddXPath(xmlNodePtr transformNode, const xmlChar *expression, const xmlChar **nsList);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L159)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L156)
 
 Writes XPath transform information to the <dsig:Transform/> node.
 
@@ -948,7 +954,7 @@ Writes XPath transform information to the <dsig:Transform/> node `node`.
 int xmlSecTmplTransformAddXPath2(xmlNodePtr transformNode, const xmlChar *type, const xmlChar *expression, const xmlChar **nsList);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L162)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L159)
 
 Writes XPath2 transform information to the <dsig:Transform/> node.
 
@@ -972,7 +978,7 @@ Writes XPath2 transform information to the <dsig:Transform/> node `node`.
 int xmlSecTmplTransformAddXPointer(xmlNodePtr transformNode, const xmlChar *expression, const xmlChar **nsList);
 ```
 
-*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/templates.h#L166)
+*Source:* [include/xmlsec/templates.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/templates.h#L163)
 
 Writes XPointer transform information to the <dsig:Transform/> node.
 

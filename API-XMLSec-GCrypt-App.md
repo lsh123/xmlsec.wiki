@@ -6,6 +6,12 @@ High-level application helpers for the GCrypt back-end.
 
 Application support functions for GCrypt.
 
+XML Security Library ([http://www.aleksey.com/xmlsec](http://www.aleksey.com/xmlsec)).
+
+This is free software; see the Copyright file in the source distribution for precise wording.
+
+Copyright (C) 2002-2026 Aleksey Sanin [aleksey@aleksey.com](mailto:aleksey@aleksey.com). All Rights Reserved.
+
 ## Functions
 
 ### `xmlSecGCryptAppInit`
@@ -14,7 +20,7 @@ Application support functions for GCrypt.
 int xmlSecGCryptAppInit(const char *config);
 ```
 
-*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gcrypt/app.h#L34)
+*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gcrypt/app.h#L33)
 
 Initializes the GCrypt crypto engine.
 
@@ -35,7 +41,7 @@ General crypto engine initialization. This function is used by the XMLSec comman
 int xmlSecGCryptAppShutdown(void);
 ```
 
-*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gcrypt/app.h#L35)
+*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gcrypt/app.h#L34)
 
 Shuts down the GCrypt crypto engine.
 
@@ -51,7 +57,7 @@ General crypto engine shutdown. This function is used by the XMLSec command-line
 int xmlSecGCryptAppDefaultKeysMngrInit(xmlSecKeysMngrPtr mngr);
 ```
 
-*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gcrypt/app.h#L42)
+*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gcrypt/app.h#L41)
 
 Initializes the default key manager for GCrypt.
 
@@ -72,7 +78,7 @@ Initializes `mngr` with simple keys store `xmlSecSimpleKeysStoreId` and a defaul
 int xmlSecGCryptAppDefaultKeysMngrAdoptKey(xmlSecKeysMngrPtr mngr, xmlSecKeyPtr key);
 ```
 
-*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gcrypt/app.h#L43)
+*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gcrypt/app.h#L42)
 
 Adds `key` to the keys manager.
 
@@ -94,7 +100,7 @@ Adds `key` to the keys manager `mngr` created with `xmlSecGCryptAppDefaultKeysMn
 int xmlSecGCryptAppDefaultKeysMngrVerifyKey(xmlSecKeysMngrPtr mngr, xmlSecKeyPtr key, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gcrypt/app.h#L45)
+*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gcrypt/app.h#L44)
 
 Verifies `key` using the keys manager.
 
@@ -122,7 +128,7 @@ Adds `key` to the keys manager `mngr` created with `xmlSecCryptoAppDefaultKeysMn
 int xmlSecGCryptAppDefaultKeysMngrLoad(xmlSecKeysMngrPtr mngr, const char *uri);
 ```
 
-*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gcrypt/app.h#L48)
+*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gcrypt/app.h#L47)
 
 Loads the XML keys file into the keys manager.
 
@@ -144,7 +150,7 @@ Loads XML keys file from `uri` to the keys manager `mngr` created with `xmlSecGC
 int xmlSecGCryptAppDefaultKeysMngrSave(xmlSecKeysMngrPtr mngr, const char *filename, xmlSecKeyDataType type);
 ```
 
-*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gcrypt/app.h#L50)
+*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gcrypt/app.h#L49)
 
 Saves keys from `mngr` to XML keys file.
 
@@ -165,7 +171,7 @@ Saves keys from `mngr` to XML keys file.
 int xmlSecGCryptAppKeysMngrCertLoad(xmlSecKeysMngrPtr mngr, const char *filename, xmlSecKeyDataFormat format, xmlSecKeyDataType type);
 ```
 
-*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gcrypt/app.h#L54)
+*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gcrypt/app.h#L53)
 
 GCrypt does not support X509 certificates.
 
@@ -189,7 +195,7 @@ Reads cert from `filename` and adds to the list of trusted or known untrusted ce
 int xmlSecGCryptAppKeysMngrCrlLoad(xmlSecKeysMngrPtr mngr, const char *filename, xmlSecKeyDataFormat format);
 ```
 
-*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gcrypt/app.h#L58)
+*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gcrypt/app.h#L57)
 
 GCrypt does not support X509 certificates.
 
@@ -212,7 +218,7 @@ Reads crls from `filename` and adds to the list of crls in `store`.
 int xmlSecGCryptAppKeysMngrCrlLoadAndVerify(xmlSecKeysMngrPtr mngr, const char *filename, xmlSecKeyDataFormat format, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gcrypt/app.h#L61)
+*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gcrypt/app.h#L60)
 
 GCrypt does not support X509 certificates.
 
@@ -236,7 +242,7 @@ Atomically loads and verifies a CRL from `filename`.
 int xmlSecGCryptAppKeysMngrCertLoadMemory(xmlSecKeysMngrPtr mngr, const xmlSecByte *data, xmlSecSize dataSize, xmlSecKeyDataFormat format, xmlSecKeyDataType type);
 ```
 
-*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gcrypt/app.h#L65)
+*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gcrypt/app.h#L64)
 
 GCrypt does not support X509 certificates.
 
@@ -261,7 +267,7 @@ Reads cert from binary buffer `data` and adds to the list of trusted or known un
 xmlSecKeyPtr xmlSecGCryptAppKeyLoadEx(const char *filename, xmlSecKeyDataType type, xmlSecKeyDataFormat format, const char *pwd, void *pwdCallback, void *pwdCallbackCtx);
 ```
 
-*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gcrypt/app.h#L78)
+*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gcrypt/app.h#L77)
 
 Reads a key from a file.
 
@@ -285,7 +291,7 @@ Reads a key from a file.
 xmlSecKeyPtr xmlSecGCryptAppKeyLoadMemory(const xmlSecByte *data, xmlSecSize dataSize, xmlSecKeyDataFormat format, const char *pwd, void *pwdCallback, void *pwdCallbackCtx);
 ```
 
-*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gcrypt/app.h#L84)
+*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gcrypt/app.h#L83)
 
 Reads a key from the memory buffer.
 
@@ -309,7 +315,7 @@ Reads a key from the memory buffer.
 xmlSecKeyPtr xmlSecGCryptAppPkcs12Load(const char *filename, const char *pwd, void *pwdCallback, void *pwdCallbackCtx);
 ```
 
-*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gcrypt/app.h#L91)
+*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gcrypt/app.h#L90)
 
 GCrypt does not support X509 certificates.
 
@@ -333,7 +339,7 @@ Reads a key and all associated certificates from the PKCS12 file. For uniformity
 xmlSecKeyPtr xmlSecGCryptAppPkcs12LoadMemory(const xmlSecByte *data, xmlSecSize dataSize, const char *pwd, void *pwdCallback, void *pwdCallbackCtx);
 ```
 
-*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gcrypt/app.h#L95)
+*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gcrypt/app.h#L94)
 
 GCrypt does not support X509 certificates.
 
@@ -358,7 +364,7 @@ Reads a key and all associated certificates from the PKCS12 data in the memory b
 int xmlSecGCryptAppKeyCertLoad(xmlSecKeyPtr key, const char *filename, xmlSecKeyDataFormat format);
 ```
 
-*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gcrypt/app.h#L100)
+*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gcrypt/app.h#L99)
 
 GCrypt does not support X509 certificates.
 
@@ -381,7 +387,7 @@ Reads the certificate from `filename` and adds it to key.
 int xmlSecGCryptAppKeyCertLoadMemory(xmlSecKeyPtr key, const xmlSecByte *data, xmlSecSize dataSize, xmlSecKeyDataFormat format);
 ```
 
-*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gcrypt/app.h#L103)
+*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gcrypt/app.h#L102)
 
 GCrypt does not support X509 certificates.
 
@@ -405,7 +411,7 @@ Reads the certificate from memory buffer and adds it to key.
 void * xmlSecGCryptAppGetDefaultPwdCallback(void);
 ```
 
-*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gcrypt/app.h#L108)
+*Source:* [include/xmlsec/gcrypt/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gcrypt/app.h#L107)
 
 Gets default password callback.
 

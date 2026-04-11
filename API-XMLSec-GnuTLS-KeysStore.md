@@ -6,13 +6,25 @@ GnuTLS-specific key store implementation.
 
 Keys store implementation for GNUTLS. GnuTLS keys store that uses Simple Keys Store under the hood.
 
+XML Security Library ([http://www.aleksey.com/xmlsec](http://www.aleksey.com/xmlsec)).
+
+This is free software; see the Copyright file in the source distribution for precise wording.
+
+Copyright (C) 2003-2026 Aleksey Sanin [aleksey@aleksey.com](mailto:aleksey@aleksey.com). All Rights Reserved.
+
+XML Security Library ([http://www.aleksey.com/xmlsec](http://www.aleksey.com/xmlsec)).
+
+This is free software; see the Copyright file in the source distribution for precise wording.
+
+Copyright (C) 2002-2026 Aleksey Sanin [aleksey@aleksey.com](mailto:aleksey@aleksey.com). All Rights Reserved.
+
 ## Macros
 
 ### `xmlSecGnuTLSKeysStoreId`
 
 *Defined as:* `xmlSecGnuTLSKeysStoreGetKlass()`
 
-*Source:* [include/xmlsec/gnutls/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gnutls/keysstore.h#L36)
+*Source:* [include/xmlsec/gnutls/keysstore.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/keysstore.h#L33)
 
 A GnuTLS keys store klass id.
 
@@ -26,7 +38,7 @@ A GnuTLS keys store klass id.
 xmlSecKeyStoreId xmlSecGnuTLSKeysStoreGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gnutls/keysstore.h#L37)
+*Source:* [include/xmlsec/gnutls/keysstore.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/keysstore.h#L34)
 
 The GnuTLS list based keys store klass.
 
@@ -40,7 +52,7 @@ The GnuTLS list based keys store klass.
 int xmlSecGnuTLSKeysStoreAdoptKey(xmlSecKeyStorePtr store, xmlSecKeyPtr key);
 ```
 
-*Source:* [include/xmlsec/gnutls/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gnutls/keysstore.h#L39)
+*Source:* [include/xmlsec/gnutls/keysstore.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/keysstore.h#L36)
 
 Adds `key` to the `store`.
 
@@ -60,7 +72,7 @@ Adds `key` to the `store`.
 int xmlSecGnuTLSKeysStoreLoad(xmlSecKeyStorePtr store, const char *uri, xmlSecKeysMngrPtr keysMngr);
 ```
 
-*Source:* [include/xmlsec/gnutls/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gnutls/keysstore.h#L41)
+*Source:* [include/xmlsec/gnutls/keysstore.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/keysstore.h#L38)
 
 Reads keys from an XML file.
 
@@ -81,7 +93,7 @@ Reads keys from an XML file.
 int xmlSecGnuTLSKeysStoreSave(xmlSecKeyStorePtr store, const char *filename, xmlSecKeyDataType type);
 ```
 
-*Source:* [include/xmlsec/gnutls/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gnutls/keysstore.h#L44)
+*Source:* [include/xmlsec/gnutls/keysstore.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/keysstore.h#L41)
 
 Writes keys from `store` to an XML file.
 

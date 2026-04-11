@@ -6,6 +6,18 @@ High-level application helpers for the GnuTLS back-end.
 
 Application support functions for GnuTLS.
 
+XML Security Library ([http://www.aleksey.com/xmlsec](http://www.aleksey.com/xmlsec)).
+
+This is free software; see the Copyright file in the source distribution for precise wording.
+
+Copyright (C) 2002-2026 Aleksey Sanin [aleksey@aleksey.com](mailto:aleksey@aleksey.com). All Rights Reserved.
+
+XML Security Library ([http://www.aleksey.com/xmlsec](http://www.aleksey.com/xmlsec)).
+
+This is free software; see the Copyright file in the source distribution for precise wording.
+
+Copyright (C) 2002-2026 Aleksey Sanin [aleksey@aleksey.com](mailto:aleksey@aleksey.com). All Rights Reserved.
+
 Common functions for the xmlsec1 command-line utility for GnuTLS.
 
 ## Functions
@@ -16,7 +28,7 @@ Common functions for the xmlsec1 command-line utility for GnuTLS.
 int xmlSecGnuTLSAppInit(const char *config);
 ```
 
-*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gnutls/app.h#L37)
+*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/app.h#L36)
 
 Initializes the GnuTLS crypto engine.
 
@@ -37,7 +49,7 @@ General crypto engine initialization. This function is used by the XMLSec comman
 int xmlSecGnuTLSAppShutdown(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gnutls/app.h#L38)
+*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/app.h#L37)
 
 Shuts down the GnuTLS crypto engine.
 
@@ -53,7 +65,7 @@ General crypto engine shutdown. This function is used by the XMLSec command-line
 int xmlSecGnuTLSAppDefaultKeysMngrInit(xmlSecKeysMngrPtr mngr);
 ```
 
-*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gnutls/app.h#L45)
+*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/app.h#L44)
 
 Initializes the default key manager for GnuTLS.
 
@@ -74,7 +86,7 @@ Initializes `mngr` with simple keys store `xmlSecGnuTLSKeysStoreId` and a defaul
 int xmlSecGnuTLSAppDefaultKeysMngrAdoptKey(xmlSecKeysMngrPtr mngr, xmlSecKeyPtr key);
 ```
 
-*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gnutls/app.h#L46)
+*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/app.h#L45)
 
 Adds `key` to the keys manager.
 
@@ -96,7 +108,7 @@ Adds `key` to the keys manager `mngr` created with `xmlSecGnuTLSAppDefaultKeysMn
 int xmlSecGnuTLSAppDefaultKeysMngrVerifyKey(xmlSecKeysMngrPtr mngr, xmlSecKeyPtr key, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gnutls/app.h#L48)
+*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/app.h#L47)
 
 Verifies `key` using the keys manager.
 
@@ -124,7 +136,7 @@ Adds `key` to the keys manager `mngr` created with `xmlSecCryptoAppDefaultKeysMn
 int xmlSecGnuTLSAppDefaultKeysMngrLoad(xmlSecKeysMngrPtr mngr, const char *uri);
 ```
 
-*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gnutls/app.h#L51)
+*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/app.h#L50)
 
 Loads the XML keys file into the keys manager.
 
@@ -146,7 +158,7 @@ Loads XML keys file from `uri` to the keys manager `mngr` created with `xmlSecGn
 int xmlSecGnuTLSAppDefaultKeysMngrSave(xmlSecKeysMngrPtr mngr, const char *filename, xmlSecKeyDataType type);
 ```
 
-*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gnutls/app.h#L53)
+*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/app.h#L52)
 
 Saves keys from `mngr` to XML keys file.
 
@@ -167,7 +179,7 @@ Saves keys from `mngr` to XML keys file.
 int xmlSecGnuTLSAppKeysMngrCertLoad(xmlSecKeysMngrPtr mngr, const char *filename, xmlSecKeyDataFormat format, xmlSecKeyDataType type);
 ```
 
-*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gnutls/app.h#L57)
+*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/app.h#L56)
 
 Reads a cert from a file and adds to the key store.
 
@@ -191,7 +203,7 @@ Reads cert from `filename` and adds to the list of trusted or known untrusted ce
 int xmlSecGnuTLSAppKeysMngrCertLoadMemory(xmlSecKeysMngrPtr mngr, const xmlSecByte *data, xmlSecSize dataSize, xmlSecKeyDataFormat format, xmlSecKeyDataType type);
 ```
 
-*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gnutls/app.h#L61)
+*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/app.h#L60)
 
 Reads cert from buffer and adds to the key store.
 
@@ -216,7 +228,7 @@ Reads cert from binary buffer `data` and adds to the list of trusted or known un
 int xmlSecGnuTLSAppKeysMngrCrlLoad(xmlSecKeysMngrPtr mngr, const char *filename, xmlSecKeyDataFormat format);
 ```
 
-*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gnutls/app.h#L66)
+*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/app.h#L65)
 
 Reads CRLs from a file and adds to the store.
 
@@ -239,7 +251,7 @@ Reads crls from `filename` and adds to the list of crls in `store`.
 int xmlSecGnuTLSAppKeysMngrCrlLoadMemory(xmlSecKeysMngrPtr mngr, const xmlSecByte *data, xmlSecSize dataSize, xmlSecKeyDataFormat format);
 ```
 
-*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gnutls/app.h#L69)
+*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/app.h#L68)
 
 Reads CRL from buffer and adds to the key store.
 
@@ -263,7 +275,7 @@ Reads CRL from binary buffer `data` and adds to the list of trusted or known unt
 int xmlSecGnuTLSAppKeysMngrCrlLoadAndVerify(xmlSecKeysMngrPtr mngr, const char *filename, xmlSecKeyDataFormat format, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gnutls/app.h#L73)
+*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/app.h#L72)
 
 Loads and verifies a CRL from a file.
 
@@ -287,7 +299,7 @@ Atomically loads and verifies a CRL from `filename`.
 xmlSecKeyPtr xmlSecGnuTLSAppKeyLoadEx(const char *filename, xmlSecKeyDataType type, xmlSecKeyDataFormat format, const char *pwd, void *pwdCallback, void *pwdCallbackCtx);
 ```
 
-*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gnutls/app.h#L86)
+*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/app.h#L85)
 
 Reads a key from a file.
 
@@ -311,7 +323,7 @@ Reads a key from a file.
 xmlSecKeyPtr xmlSecGnuTLSAppKeyLoadMemory(const xmlSecByte *data, xmlSecSize dataSize, xmlSecKeyDataFormat format, const char *pwd, void *pwdCallback, void *pwdCallbackCtx);
 ```
 
-*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gnutls/app.h#L92)
+*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/app.h#L91)
 
 Reads a key from the memory buffer.
 
@@ -335,7 +347,7 @@ Reads a key from the memory buffer.
 xmlSecKeyPtr xmlSecGnuTLSAppPkcs12Load(const char *filename, const char *pwd, void *pwdCallback, void *pwdCallbackCtx);
 ```
 
-*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gnutls/app.h#L99)
+*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/app.h#L98)
 
 Reads key and certificates from PKCS12 file.
 
@@ -359,7 +371,7 @@ Reads a key and all associated certificates from the PKCS12 file. For uniformity
 xmlSecKeyPtr xmlSecGnuTLSAppPkcs12LoadMemory(const xmlSecByte *data, xmlSecSize dataSize, const char *pwd, void *pwdCallback, void *pwdCallbackCtx);
 ```
 
-*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gnutls/app.h#L103)
+*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/app.h#L102)
 
 Reads key and certs from PKCS12 memory buffer.
 
@@ -384,7 +396,7 @@ Reads a key and all associated certificates from the PKCS12 data in the memory b
 int xmlSecGnuTLSAppKeyCertLoad(xmlSecKeyPtr key, const char *filename, xmlSecKeyDataFormat format);
 ```
 
-*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gnutls/app.h#L108)
+*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/app.h#L107)
 
 Reads a certificate from a file and adds to key.
 
@@ -407,7 +419,7 @@ Reads the certificate from `filename` and adds it to key.
 int xmlSecGnuTLSAppKeyCertLoadMemory(xmlSecKeyPtr key, const xmlSecByte *data, xmlSecSize dataSize, xmlSecKeyDataFormat format);
 ```
 
-*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gnutls/app.h#L111)
+*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/app.h#L110)
 
 Reads a certificate from memory and adds to key.
 
@@ -431,7 +443,7 @@ Reads the certificate from memory buffer and adds it to key.
 void * xmlSecGnuTLSAppGetDefaultPwdCallback(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/gnutls/app.h#L116)
+*Source:* [include/xmlsec/gnutls/app.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/app.h#L115)
 
 Gets default password callback.
 

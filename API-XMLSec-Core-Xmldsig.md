@@ -6,13 +6,19 @@ XML Digital Signature (XMLDSig) implementation.
 
 XML Digital Signature functions. [XML Digital Signature](http://www.w3.org/TR/xmldsig-core/) implementation.
 
+XML Security Library ([http://www.aleksey.com/xmlsec](http://www.aleksey.com/xmlsec)).
+
+This is free software; see the Copyright file in the source distribution for precise wording.
+
+Copyright (C) 2002-2026 Aleksey Sanin [aleksey@aleksey.com](mailto:aleksey@aleksey.com). All Rights Reserved.
+
 ## Macros
 
 ### `XMLSEC_DSIG_FLAGS_IGNORE_MANIFESTS`
 
 *Defined as:* `0x00000001`
 
-*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/xmldsig.h#L76)
+*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmldsig.h#L71)
 
 If set, dsig:Manifests nodes will not be processed.
 
@@ -24,7 +30,7 @@ If this flag is set then <dsig:Manifests/> nodes will not be processed.
 
 *Defined as:* `0x00000002`
 
-*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/xmldsig.h#L83)
+*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmldsig.h#L78)
 
 If set, pre-digest buffer for SignedInfo References is stored in xmlSecDSigCtx.
 
@@ -36,7 +42,7 @@ If this flag is set then pre-digest buffer for <dsig:Reference/> child of <dsig:
 
 *Defined as:* `0x00000004`
 
-*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/xmldsig.h#L90)
+*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmldsig.h#L85)
 
 If set, pre-digest buffer for Manifest References is stored in xmlSecDSigCtx.
 
@@ -48,7 +54,7 @@ If this flag is set then pre-digest buffer for <dsig:Reference/> child of <dsig:
 
 *Defined as:* `0x00000008`
 
-*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/xmldsig.h#L97)
+*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmldsig.h#L92)
 
 If set, pre-signature buffer for SignedInfo is stored in xmlSecDSigCtx.
 
@@ -60,7 +66,7 @@ If this flag is set then pre-signature buffer for <dsig:SignedInfo/> element pro
 
 *Defined as:* `0x00000010`
 
-*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/xmldsig.h#L105)
+*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmldsig.h#L100)
 
 If set, resolve URI ID references without XPointers (Visa3D hack).
 
@@ -72,7 +78,7 @@ If this flag is set then URI ID references are resolved directly without using X
 
 *Defined as:* `0x00000020`
 
-*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/xmldsig.h#L113)
+*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmldsig.h#L108)
 
 If set, use ASN1 encoded ECDSA signature values.
 
@@ -84,7 +90,7 @@ If this flag is set then ASN1 encoded ECDSA signature values will be used (see [
 
 *Defined as:* `xmlSecDSigReferenceCtxListGetKlass()`
 
-*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/xmldsig.h#L238)
+*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmldsig.h#L233)
 
 The references list klass.
 
@@ -94,7 +100,7 @@ The references list klass.
 
 ### `xmlSecDSigStatus`
 
-*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/xmldsig.h#L47)
+*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmldsig.h#L42)
 
 XML Digital signature processing status.
 
@@ -108,7 +114,7 @@ XML Digital signature processing status.
 
 ### `xmlSecDSigFailureReason`
 
-*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/xmldsig.h#L58)
+*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmldsig.h#L53)
 
 XML Digital signature processing failure reason.
 
@@ -125,7 +131,7 @@ XML Digital signature processing failure reason. The application should use `xml
 
 ### `xmlSecDSigReferenceOrigin`
 
-*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/xmldsig.h#L187)
+*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmldsig.h#L182)
 
 The possible dsig:Reference node locations (SignedInfo or Manifest).
 
@@ -146,7 +152,7 @@ The possible <dsig:Reference/> node locations: in the <dsig:SignedInfo/> node or
 xmlSecDSigCtxPtr xmlSecDSigCtxCreate(xmlSecKeysMngrPtr keysMngr);
 ```
 
-*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/xmldsig.h#L153)
+*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmldsig.h#L148)
 
 Creates a dsig:Signature processing context.
 
@@ -167,7 +173,7 @@ Creates <dsig:Signature/> element processing context. The caller is responsible 
 void xmlSecDSigCtxDestroy(xmlSecDSigCtxPtr dsigCtx);
 ```
 
-*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/xmldsig.h#L154)
+*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmldsig.h#L149)
 
 Destroys a dsig:Signature processing context.
 
@@ -185,7 +191,7 @@ Destroy context object created with `xmlSecDSigCtxCreate` function.
 int xmlSecDSigCtxInitialize(xmlSecDSigCtxPtr dsigCtx, xmlSecKeysMngrPtr keysMngr);
 ```
 
-*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/xmldsig.h#L155)
+*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmldsig.h#L150)
 
 Initializes a dsig:Signature processing context.
 
@@ -207,7 +213,7 @@ Initializes <dsig:Signature/> element processing context. The caller is responsi
 void xmlSecDSigCtxFinalize(xmlSecDSigCtxPtr dsigCtx);
 ```
 
-*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/xmldsig.h#L157)
+*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmldsig.h#L152)
 
 Cleans up a dsig:Signature processing context.
 
@@ -225,7 +231,7 @@ Cleans up `dsigCtx` object initialized with `xmlSecDSigCtxInitialize` function.
 int xmlSecDSigCtxSign(xmlSecDSigCtxPtr dsigCtx, xmlNodePtr tmpl);
 ```
 
-*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/xmldsig.h#L158)
+*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmldsig.h#L153)
 
 Signs the data as described in `tmpl` node.
 
@@ -245,7 +251,7 @@ Signs the data as described in `tmpl` node.
 int xmlSecDSigCtxVerify(xmlSecDSigCtxPtr dsigCtx, xmlNodePtr node);
 ```
 
-*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/xmldsig.h#L160)
+*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmldsig.h#L155)
 
 Validates the dsig:Signature in the node.
 
@@ -267,7 +273,7 @@ Validates signature in the `node`. The verification result is returned in `statu
 int xmlSecDSigCtxEnableReferenceTransform(xmlSecDSigCtxPtr dsigCtx, xmlSecTransformId transformId);
 ```
 
-*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/xmldsig.h#L162)
+*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmldsig.h#L157)
 
 Enables a transform for dsig:Reference processing.
 
@@ -289,7 +295,7 @@ Enables `transformId` for <dsig:Reference/> elements processing.
 int xmlSecDSigCtxEnableSignatureTransform(xmlSecDSigCtxPtr dsigCtx, xmlSecTransformId transformId);
 ```
 
-*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/xmldsig.h#L164)
+*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmldsig.h#L159)
 
 Enables a transform for dsig:SignedInfo processing.
 
@@ -311,7 +317,7 @@ Enables `transformId` for <dsig:SignedInfo/> element processing.
 xmlSecBufferPtr xmlSecDSigCtxGetPreSignBuffer(xmlSecDSigCtxPtr dsigCtx);
 ```
 
-*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/xmldsig.h#L166)
+*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmldsig.h#L161)
 
 Gets the pre-signature buffer for the SignedInfo element.
 
@@ -332,7 +338,7 @@ Gets pointer to the buffer with serialized <dsig:SignedInfo/> element just befor
 void xmlSecDSigCtxDebugDump(xmlSecDSigCtxPtr dsigCtx, FILE *output);
 ```
 
-*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/xmldsig.h#L167)
+*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmldsig.h#L162)
 
 Prints debug information about the context.
 
@@ -351,7 +357,7 @@ Prints the debug information about `dsigCtx` to `output`.
 void xmlSecDSigCtxDebugXmlDump(xmlSecDSigCtxPtr dsigCtx, FILE *output);
 ```
 
-*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/xmldsig.h#L169)
+*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmldsig.h#L164)
 
 Prints debug information about the context in XML format.
 
@@ -370,7 +376,7 @@ Prints the debug information about `dsigCtx` to `output` in XML format.
 const char * xmlSecDSigCtxGetStatusString(xmlSecDSigStatus status);
 ```
 
-*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/xmldsig.h#L173)
+*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmldsig.h#L168)
 
 Gets status as a string.
 
@@ -389,7 +395,7 @@ Gets status as a string.
 const char * xmlSecDSigCtxGetFailureReasonString(xmlSecDSigFailureReason failureReason);
 ```
 
-*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/xmldsig.h#L174)
+*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmldsig.h#L169)
 
 Gets failure reason as a string.
 
@@ -408,7 +414,7 @@ Gets failure reason as a string.
 xmlSecDSigReferenceCtxPtr xmlSecDSigReferenceCtxCreate(xmlSecDSigCtxPtr dsigCtx, xmlSecDSigReferenceOrigin origin);
 ```
 
-*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/xmldsig.h#L214)
+*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmldsig.h#L209)
 
 Creates a dsig:Reference processing context.
 
@@ -430,7 +436,7 @@ Creates new <dsig:Reference/> element processing context. Caller is responsible 
 void xmlSecDSigReferenceCtxDestroy(xmlSecDSigReferenceCtxPtr dsigRefCtx);
 ```
 
-*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/xmldsig.h#L216)
+*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmldsig.h#L211)
 
 Destroys a dsig:Reference processing context.
 
@@ -448,7 +454,7 @@ Destroy context object created with `xmlSecDSigReferenceCtxCreate` function.
 int xmlSecDSigReferenceCtxInitialize(xmlSecDSigReferenceCtxPtr dsigRefCtx, xmlSecDSigCtxPtr dsigCtx, xmlSecDSigReferenceOrigin origin);
 ```
 
-*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/xmldsig.h#L217)
+*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmldsig.h#L212)
 
 Initializes a dsig:Reference processing context.
 
@@ -471,7 +477,7 @@ Initializes new <dsig:Reference/> element processing context. Caller is responsi
 void xmlSecDSigReferenceCtxFinalize(xmlSecDSigReferenceCtxPtr dsigRefCtx);
 ```
 
-*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/xmldsig.h#L220)
+*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmldsig.h#L215)
 
 Cleans up a dsig:Reference processing context.
 
@@ -489,7 +495,7 @@ Cleans up context object created with `xmlSecDSigReferenceCtxInitialize` functio
 int xmlSecDSigReferenceCtxProcessNode(xmlSecDSigReferenceCtxPtr dsigRefCtx, xmlNodePtr node);
 ```
 
-*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/xmldsig.h#L221)
+*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmldsig.h#L216)
 
 Processes a dsig:Reference element.
 
@@ -513,7 +519,7 @@ Reference is an element that may occur one or more times. It specifies a digest 
 xmlSecBufferPtr xmlSecDSigReferenceCtxGetPreDigestBuffer(xmlSecDSigReferenceCtxPtr dsigRefCtx);
 ```
 
-*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/xmldsig.h#L223)
+*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmldsig.h#L218)
 
 Gets the pre-digest buffer for the Reference element.
 
@@ -534,7 +540,7 @@ Gets the results of <dsig:Reference/> node processing just before digesting (val
 void xmlSecDSigReferenceCtxDebugDump(xmlSecDSigReferenceCtxPtr dsigRefCtx, FILE *output);
 ```
 
-*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/xmldsig.h#L225)
+*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmldsig.h#L220)
 
 Prints debug information about the reference context.
 
@@ -553,7 +559,7 @@ Prints debug information about `dsigRefCtx` to `output`.
 void xmlSecDSigReferenceCtxDebugXmlDump(xmlSecDSigReferenceCtxPtr dsigRefCtx, FILE *output);
 ```
 
-*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/xmldsig.h#L227)
+*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmldsig.h#L222)
 
 Prints debug information about the reference context in XML format.
 
@@ -572,7 +578,7 @@ Prints debug information about `dsigRefCtx` to `output` in output format.
 xmlSecPtrListId xmlSecDSigReferenceCtxListGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/xmldsig.h#L240)
+*Source:* [include/xmlsec/xmldsig.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmldsig.h#L235)
 
 Gets the dsig:Reference processing contexts list klass.
 

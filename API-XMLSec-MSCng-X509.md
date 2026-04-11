@@ -4,7 +4,15 @@
 
 X.509 certificate handling for the MsCng back-end.
 
+X509 certificates verification support functions for MSCng.
+
 X509 certificates implementation for MSCng. X509 certificates implementation for MSCng.
+
+XML Security Library ([http://www.aleksey.com/xmlsec](http://www.aleksey.com/xmlsec)).
+
+This is free software; see the Copyright file in the source distribution for precise wording.
+
+Copyright (C) 2018-2026 Aleksey Sanin [aleksey@aleksey.com](mailto:aleksey@aleksey.com). All Rights Reserved. Copyright (C) 2018 Miklos Vajna. All Rights Reserved.
 
 ## Macros
 
@@ -12,7 +20,7 @@ X509 certificates implementation for MSCng. X509 certificates implementation for
 
 *Defined as:* `xmlSecMSCngKeyDataX509GetKlass()`
 
-*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/x509.h#L36)
+*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/mscng/x509.h#L36)
 
 The MSCng X509 data klass.
 
@@ -22,7 +30,7 @@ The MSCng X509 data klass.
 
 *Defined as:* `xmlSecMSCngKeyDataRawX509CertGetKlass()`
 
-*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/x509.h#L43)
+*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/mscng/x509.h#L43)
 
 The MSCng raw X509 certificate klass.
 
@@ -32,7 +40,7 @@ The MSCng raw X509 certificate klass.
 
 *Defined as:* `xmlSecMSCngX509StoreGetKlass()`
 
-*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/x509.h#L50)
+*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/mscng/x509.h#L50)
 
 The MSCng X509 store klass.
 
@@ -46,7 +54,7 @@ The MSCng X509 store klass.
 xmlSecKeyDataId xmlSecMSCngKeyDataX509GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/x509.h#L38)
+*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/mscng/x509.h#L38)
 
 The MSCng X509 key data klass.
 
@@ -60,7 +68,7 @@ The MSCng X509 key data klass.
 xmlSecKeyDataId xmlSecMSCngKeyDataRawX509CertGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/x509.h#L45)
+*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/mscng/x509.h#L45)
 
 The raw X509 certificates key data klass.
 
@@ -74,7 +82,7 @@ The raw X509 certificates key data klass.
 xmlSecKeyDataStoreId xmlSecMSCngX509StoreGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/x509.h#L52)
+*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/mscng/x509.h#L52)
 
 The MSCng X509 certificates key data store klass.
 
@@ -88,7 +96,7 @@ The MSCng X509 certificates key data store klass.
 void * xmlSecMSCngKeyDataX509GetKeyCert(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/x509.h#L54)
+*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/mscng/x509.h#L54)
 
 Gets the certificate from which the key was extracted.
 
@@ -107,7 +115,7 @@ Gets the certificate from which the key was extracted.
 int xmlSecMSCngKeyDataX509AdoptKeyCert(xmlSecKeyDataPtr data, void *cert);
 ```
 
-*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/x509.h#L55)
+*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/mscng/x509.h#L55)
 
 Adds certificate to the X509 key data and sets the it as the key's.
 
@@ -127,7 +135,7 @@ certificate in `data`. On success, the `data` owns the cert.
 int xmlSecMSCngKeyDataX509AdoptCert(xmlSecKeyDataPtr data, void *cert);
 ```
 
-*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/x509.h#L57)
+*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/mscng/x509.h#L57)
 
 Adds a certificate to `data`.
 
@@ -149,7 +157,7 @@ Adds `cert` to `data` as a certificate. On success, `data` owns the `cert`.
 int xmlSecMSCngKeyDataX509AdoptCrl(xmlSecKeyDataPtr data, PCCRL_CONTEXT crl);
 ```
 
-*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/x509.h#L59)
+*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/mscng/x509.h#L59)
 
 Adds CRL to the X509 key data.
 
@@ -169,7 +177,7 @@ Adds CRL to the X509 key data.
 int xmlSecMSCngX509StoreAdoptCert(xmlSecKeyDataStorePtr store, void *cert, xmlSecKeyDataType type);
 ```
 
-*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/x509.h#L61)
+*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/mscng/x509.h#L61)
 
 Adds trusted or untrusted certificate to the store.
 
@@ -192,7 +200,7 @@ Adds trusted (root) or untrusted certificate to the store.
 int xmlSecMSCngX509StoreAdoptCrl(xmlSecKeyDataStorePtr store, PCCRL_CONTEXT crl);
 ```
 
-*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/x509.h#L64)
+*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/mscng/x509.h#L64)
 
 Adds CRL to the store for revocation checking.
 
@@ -212,7 +220,7 @@ Adds CRL to the store for revocation checking.
 int xmlSecMSCngX509StoreVerifyCrl(xmlSecKeyDataStorePtr store, PCCRL_CONTEXT crl, xmlSecKeyInfoCtx *keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/x509.h#L74)
+*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/mscng/x509.h#L74)
 
 Verifies a CRL against trusted certificates in the store.
 
@@ -235,7 +243,7 @@ Verifies `crl` against the trusted certificates in `store`.
 int xmlSecMSCngX509StoreAdoptKeyStore(xmlSecKeyDataStorePtr store, void *keyStore);
 ```
 
-*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/x509.h#L77)
+*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/mscng/x509.h#L77)
 
 Adds `keyStore` to the list of key stores.
 
@@ -255,7 +263,7 @@ Adds `keyStore` to the list of key stores.
 int xmlSecMSCngX509StoreAdoptTrustedStore(xmlSecKeyDataStorePtr store, void *trustedStore);
 ```
 
-*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/x509.h#L79)
+*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/mscng/x509.h#L79)
 
 Adds `trustedStore` to the trusted certs list.
 
@@ -277,7 +285,7 @@ Adds `trustedStore` to the list of trusted certs stores.
 int xmlSecMSCngX509StoreAdoptUntrustedStore(xmlSecKeyDataStorePtr store, void *untrustedStore);
 ```
 
-*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/x509.h#L81)
+*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/mscng/x509.h#L81)
 
 Adds `trustedStore` to the untrusted certs list.
 
@@ -299,7 +307,7 @@ Adds `trustedStore` to the list of untrusted certs stores.
 void * xmlSecMSCngX509StoreVerify(xmlSecKeyDataStorePtr store, void *certs, xmlSecKeyInfoCtx *keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/x509.h#L83)
+*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/mscng/x509.h#L83)
 
 Verifies `certs` list.
 
@@ -320,7 +328,7 @@ Verifies `certs` list.
 void * xmlSecMSCngX509StoreFindCert(xmlSecKeyDataStorePtr store, xmlChar *subjectName, xmlChar *issuerName, xmlChar *issuerSerial, xmlChar *ski, xmlSecKeyInfoCtx *keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/x509.h#L93)
+*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/mscng/x509.h#L93)
 
 Searches `store` for a certificate that matches given criteria.
 
@@ -344,7 +352,7 @@ Searches `store` for a certificate that matches given criteria.
 void * xmlSecMSCngX509StoreFindCert_ex(xmlSecKeyDataStorePtr store, xmlChar *subjectName, xmlChar *issuerName, xmlChar *issuerSerial, xmlSecByte *ski, xmlSecSize skiSize, xmlSecKeyInfoCtx *keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/x509.h#L99)
+*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/mscng/x509.h#L99)
 
 Searches `store` for a certificate that matches given criteria.
 
@@ -369,7 +377,7 @@ Searches `store` for a certificate that matches given criteria.
 void * xmlSecMSCngX509FindCertBySubject(void *store, char *wcSubject, unsigned\ long dwCertEncodingType);
 ```
 
-*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/mscng/x509.h#L106)
+*Source:* [include/xmlsec/mscng/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/mscng/x509.h#L106)
 
 Searches for a cert by `subject` in the store.
 

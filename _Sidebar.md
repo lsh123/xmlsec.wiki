@@ -14,6 +14,7 @@
   * [XML Digital Signature](XMLDSig)
   * [XML Encryption](XMLEnc)
   * [XML Canonicalization](C14n)
+  * [Key Formats](Key-Formats)
 * [News](News)
 * [Reporting Bugs](Bugs)
 * [Related](Related)

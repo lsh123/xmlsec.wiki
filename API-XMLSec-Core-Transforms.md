@@ -4,7 +4,33 @@
 
 Transforms engine — chaining, execution, and built-in transforms.
 
-XMLDsig and XMLEnc transforms. The [Transforms Element](http://www.w3.org/TR/xmldsig-core/#sec-Transforms) contains an ordered list of Transform elements; these describe how the signer obtained the data object that was digested. Schema Definition:
+[XSLT transform](https://www.w3.org/TR/xmldsig-core1/#sec-XSLT) implementation.
+
+XPath transform implementation.
+
+XMLDsig and XMLEnc transforms.
+
+Relationship transform implementation.
+
+Key wrap helper functions (AES/DES/Camellia).
+
+[Enveloped signature transform](https://www.w3.org/TR/xmldsig-core1/#sec-EnvelopedSignature) implementation.
+
+C14N canonicalization transform implementation.
+
+XML Security Library ([http://www.aleksey.com/xmlsec](http://www.aleksey.com/xmlsec)).
+
+This is free software; see the Copyright file in the source distribution for precise wording.
+
+Copyright (C) 2002-2026 Aleksey Sanin [aleksey@aleksey.com](mailto:aleksey@aleksey.com). All Rights Reserved.
+
+XML Security Library ([http://www.aleksey.com/xmlsec](http://www.aleksey.com/xmlsec)).
+
+This is free software; see the Copyright file in the source distribution for precise wording.
+
+Copyright (C) 2002-2026 Aleksey Sanin [aleksey@aleksey.com](mailto:aleksey@aleksey.com). All Rights Reserved.
+
+The [Transforms Element](http://www.w3.org/TR/xmldsig-core/#sec-Transforms) contains an ordered list of Transform elements; these describe how the signer obtained the data object that was digested. Schema Definition:
 
 ```c
 <elementname="Transforms"type="ds:TransformsType"/>
@@ -37,7 +63,7 @@ XMLDsig and XMLEnc transforms. The [Transforms Element](http://www.w3.org/TR/xml
 
 *Defined as:* `0x0000`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L109)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L106)
 
 The URI type is unknown or not set.
 
@@ -47,7 +73,7 @@ The URI type is unknown or not set.
 
 *Defined as:* `0x0001`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L114)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L111)
 
 The empty URI ("") type.
 
@@ -57,7 +83,7 @@ The empty URI ("") type.
 
 *Defined as:* `0x0002`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L120)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L117)
 
 The same-document ("#...") non-empty URI type.
 
@@ -69,7 +95,7 @@ The same document ("#...") but not empty ("") URI type.
 
 *Defined as:* `0x0004`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L125)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L122)
 
 The local URI ("file:///....") type.
 
@@ -79,7 +105,7 @@ The local URI ("file:///....") type.
 
 *Defined as:* `0x0008`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L130)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L127)
 
 The remote URI type.
 
@@ -89,7 +115,7 @@ The remote URI type.
 
 *Defined as:* `0xFFFF`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L135)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L132)
 
 Any URI type.
 
@@ -99,7 +125,7 @@ Any URI type.
 
 *Defined as:* `0x0000`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L153)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L150)
 
 The transform data type is unknown.
 
@@ -111,7 +137,7 @@ The transform data type is unknown or nor data expected.
 
 *Defined as:* `0x0001`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L158)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L155)
 
 The binary transform data.
 
@@ -121,7 +147,7 @@ The binary transform data.
 
 *Defined as:* `0x0002`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L163)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L160)
 
 The xml transform data.
 
@@ -131,7 +157,7 @@ The xml transform data.
 
 *Defined as:* `0x0000`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L178)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L175)
 
 Transforms usage is unknown or undefined.
 
@@ -141,7 +167,7 @@ Transforms usage is unknown or undefined.
 
 *Defined as:* `0x0001`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L184)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L181)
 
 Transform usable in dsig:Transform.
 
@@ -153,7 +179,7 @@ Transform could be used in <dsig:Transform/>.
 
 *Defined as:* `0x0002`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L190)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L187)
 
 Transform usable in dsig:CanonicalizationMethod.
 
@@ -165,7 +191,7 @@ Transform could be used in <dsig:CanonicalizationMethod/>.
 
 *Defined as:* `0x0004`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L196)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L193)
 
 Transform usable in dsig:DigestMethod.
 
@@ -177,7 +203,7 @@ Transform could be used in <dsig:DigestMethod/>.
 
 *Defined as:* `0x0008`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L202)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L199)
 
 Transform usable in dsig:SignatureMethod.
 
@@ -189,7 +215,7 @@ Transform could be used in <dsig:SignatureMethod/>.
 
 *Defined as:* `0x0010`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L208)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L205)
 
 Transform usable in enc:EncryptionMethod.
 
@@ -201,7 +227,7 @@ Transform could be used in <enc:EncryptionMethod/>.
 
 *Defined as:* `0x0020`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L214)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L211)
 
 Transform usable in enc11:KeyDerivationMethod.
 
@@ -213,7 +239,7 @@ Transform could be used in <enc11:KeyDerivationMethod/>.
 
 *Defined as:* `0x0040`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L220)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L217)
 
 Transform usable in enc11:AgreementMethod.
 
@@ -225,7 +251,7 @@ Transform could be used in <enc11:AgreementMethod/>.
 
 *Defined as:* `0xFFFF`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L225)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L222)
 
 Transform could be used for operation.
 
@@ -235,7 +261,7 @@ Transform could be used for operation.
 
 *Defined as:* `0x00000001`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L250)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L247)
 
 Resolve URI ID references without XPointers (Visa3D hack).
 
@@ -247,7 +273,7 @@ If this flag is set then URI ID references are resolved directly without using X
 
 *Defined as:* `0x00000002`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L257)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L254)
 
 Support ASN1 encoded ECDSA signature values.
 
@@ -259,7 +285,7 @@ If this flag is set then ASN1 encoded ECDSA signature values will be used (see [
 
 *Defined as:* `0x00000001`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L339)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L336)
 
 Transform was specified in the XML file.
 
@@ -272,7 +298,7 @@ If this flag is set then this transform was specified in the XML file (vs a tran
 *Defined as:* `((xmlSecTransformIsValid((transform))) ? \
           xmlSecTransformKlassGetName((transform)->id) : NULL)`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L427)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L424)
 
 Macro. Returns transform name.
 
@@ -290,7 +316,7 @@ Macro. Returns transform name.
          (( transform )->id->objSize >= sizeof(xmlSecTransform)) && \
          (( transform )->id->name != NULL))`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L436)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L433)
 
 Macro. Returns 1 if `transform` is valid.
 
@@ -307,7 +333,7 @@ Macro. Returns 1 if the `transform` is valid or 0 otherwise.
 *Defined as:* `(xmlSecTransformIsValid(( transform )) && \
         ((((const xmlSecTransformId) (( transform )->id))) == ( i )))`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L450)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L447)
 
 Macro. Returns 1 if `transform` has id `i`.
 
@@ -325,7 +351,7 @@ Macro. Returns 1 if the `transform` is valid and has specified id `i` or 0 other
 *Defined as:* `(xmlSecTransformIsValid(( transform )) && \
         ((( transform )->id->objSize) >= ( size )))`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L461)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L458)
 
 Macro. Returns 1 if `transform` has at least `size` bytes.
 
@@ -342,7 +368,7 @@ Macro. Returns 1 if the `transform` is valid and has at least `size` bytes or 0 
 
 *Defined as:* `(((klass)) ? ((klass)->name) : NULL)`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L713)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L710)
 
 Macro. Returns transform klass name.
 
@@ -356,7 +382,7 @@ Macro. Returns transform klass name.
 
 *Defined as:* `xmlSecTransformIdListGetKlass()`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L724)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L721)
 
 Transform klasses list klass.
 
@@ -366,7 +392,7 @@ Transform klasses list klass.
 
 *Defined as:* `((xmlSecTransformId)NULL)`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L748)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L745)
 
 The "unknown" transform id (NULL).
 
@@ -376,7 +402,7 @@ The "unknown" transform id (NULL).
 
 *Defined as:* `xmlSecTransformBase64GetKlass()`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L753)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L750)
 
 The base64 encode transform klass.
 
@@ -386,7 +412,7 @@ The base64 encode transform klass.
 
 *Defined as:* `xmlSecTransformInclC14NGetKlass()`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L762)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L759)
 
 The inclusive C14N without comments transform klass.
 
@@ -398,7 +424,7 @@ The regular (inclusive) C14N without comments transform klass.
 
 *Defined as:* `xmlSecTransformInclC14NWithCommentsGetKlass()`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L770)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L767)
 
 The inclusive C14N with comments transform klass.
 
@@ -410,7 +436,7 @@ The regular (inclusive) C14N with comments transform klass.
 
 *Defined as:* `xmlSecTransformInclC14N11GetKlass()`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L778)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L775)
 
 The inclusive C14N 1.1 without comments transform klass.
 
@@ -422,7 +448,7 @@ The regular (inclusive) C14N 1.1 without comments transform klass.
 
 *Defined as:* `xmlSecTransformInclC14N11WithCommentsGetKlass()`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L786)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L783)
 
 The inclusive C14N 1.1 with comments transform klass.
 
@@ -434,7 +460,7 @@ The regular (inclusive) C14N 1.1 with comments transform klass.
 
 *Defined as:* `xmlSecTransformExclC14NGetKlass()`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L794)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L791)
 
 The exclusive C14N without comments transform.
 
@@ -446,7 +472,7 @@ The exclusive C14N without comments transform klass.
 
 *Defined as:* `xmlSecTransformExclC14NWithCommentsGetKlass()`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L801)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L798)
 
 The exclusive C14N with comments transform klass.
 
@@ -456,7 +482,7 @@ The exclusive C14N with comments transform klass.
 
 *Defined as:* `xmlSecTransformEnvelopedGetKlass()`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L808)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L805)
 
 The "enveloped" transform klass.
 
@@ -466,7 +492,7 @@ The "enveloped" transform klass.
 
 *Defined as:* `xmlSecTransformXPathGetKlass()`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L815)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L812)
 
 The XPath transform klass.
 
@@ -476,7 +502,7 @@ The XPath transform klass.
 
 *Defined as:* `xmlSecTransformXPath2GetKlass()`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L822)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L819)
 
 The XPath2 transform klass.
 
@@ -486,7 +512,7 @@ The XPath2 transform klass.
 
 *Defined as:* `xmlSecTransformXPointerGetKlass()`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L829)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L826)
 
 The XPointer transform klass.
 
@@ -496,7 +522,7 @@ The XPointer transform klass.
 
 *Defined as:* `xmlSecTransformRelationshipGetKlass()`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L839)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L836)
 
 The Relationship transform klass.
 
@@ -506,7 +532,7 @@ The Relationship transform klass.
 
 *Defined as:* `xmlSecTransformXsltGetKlass()`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L848)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L845)
 
 The XSLT transform klass.
 
@@ -516,7 +542,7 @@ The XSLT transform klass.
 
 *Defined as:* `xmlSecTransformRemoveXmlTagsC14NGetKlass()`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L858)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L855)
 
 The 'remove all xml tags' transform klass.
 
@@ -528,7 +554,7 @@ The "remove all xml tags" transform klass (used before base64 transforms).
 
 *Defined as:* `xmlSecTransformVisa3DHackGetKlass()`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L869)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L866)
 
 Selects node subtree by node id string (Visa3D hack).
 
@@ -544,7 +570,7 @@ Selects node subtree by given node id string. The only reason why we need this i
 typedef const struct _xmlSecTransformKlass xmlSecTransformKlass;
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L44)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L41)
 
 The transform klass.
 
@@ -556,7 +582,7 @@ The transform klass.
 typedef const struct _xmlSecTransformKlass* xmlSecTransformId;
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L48)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L45)
 
 Pointer to `xmlSecTransformKlass`.
 
@@ -568,7 +594,7 @@ Pointer to `xmlSecTransformKlass`.
 typedef unsigned int xmlSecTransformUriType;
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L104)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L101)
 
 URI transform type bit mask.
 
@@ -580,7 +606,7 @@ URI transform type bit mask.
 typedef xmlSecByte xmlSecTransformDataType;
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L147)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L144)
 
 Transform data type bit mask.
 
@@ -592,7 +618,7 @@ Transform data type bit mask.
 typedef unsigned int xmlSecTransformUsage;
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L173)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L170)
 
 The transform usage bit mask.
 
@@ -604,7 +630,7 @@ The transform usage bit mask.
 typedef int(* xmlSecTransformCtxPreExecuteCallback) (xmlSecTransformCtxPtr transformCtx))(xmlSecTransformCtxPtr transformCtx);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L242)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L239)
 
 Callback called before data processing to verify/modify transforms.
 
@@ -625,7 +651,7 @@ The callback called after creating transforms chain but before starting data pro
 typedef int(* xmlSecTransformInitializeMethod) (xmlSecTransformPtr transform))(xmlSecTransformPtr transform);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L521)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L518)
 
 The transform specific initialization method.
 
@@ -644,7 +670,7 @@ The transform specific initialization method.
 typedef void(* xmlSecTransformFinalizeMethod) (xmlSecTransformPtr transform))(xmlSecTransformPtr transform);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L527)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L524)
 
 The transform specific destroy method.
 
@@ -660,7 +686,7 @@ The transform specific destroy method.
 typedef xmlSecTransformDataType(* xmlSecTransformGetDataTypeMethod) (xmlSecTransformPtr transform, xmlSecTransformMode mode, xmlSecTransformCtxPtr transformCtx))(xmlSecTransformPtr transform, xmlSecTransformMode mode, xmlSecTransformCtxPtr transformCtx);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L538)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L535)
 
 The transform specific method to query data type in a mode.
 
@@ -683,7 +709,7 @@ The transform specific method to query information about transform data type in 
 typedef int(* xmlSecTransformNodeReadMethod) (xmlSecTransformPtr transform, xmlNodePtr node, xmlSecTransformCtxPtr transformCtx))(xmlSecTransformPtr transform, xmlNodePtr node, xmlSecTransformCtxPtr transformCtx);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L551)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L548)
 
 The transform specific method to read data from XML node.
 
@@ -706,7 +732,7 @@ The transform specific method to read the transform data from the `node`.
 typedef int(* xmlSecTransformNodeWriteMethod) (xmlSecTransformPtr transform, xmlNodePtr node, xmlSecTransformCtxPtr transformCtx))(xmlSecTransformPtr transform, xmlNodePtr node, xmlSecTransformCtxPtr transformCtx);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L563)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L560)
 
 The transform specific method to write transform info to XML.
 
@@ -729,7 +755,7 @@ The transform specific method to write transform information to an XML node `nod
 typedef int(* xmlSecTransformSetKeyRequirementsMethod) (xmlSecTransformPtr transform, xmlSecKeyReqPtr keyReq))(xmlSecTransformPtr transform, xmlSecKeyReqPtr keyReq);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L574)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L571)
 
 Transform specific method to set key requirements.
 
@@ -751,7 +777,7 @@ Transform specific method to set transform's key requirements.
 typedef int(* xmlSecTransformSetKeyMethod) (xmlSecTransformPtr transform, xmlSecKeyPtr key))(xmlSecTransformPtr transform, xmlSecKeyPtr key);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L584)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L581)
 
 The transform specific method to set the key.
 
@@ -773,7 +799,7 @@ The transform specific method to set the key for use.
 typedef int(* xmlSecTransformVerifyMethod) (xmlSecTransformPtr transform, const xmlSecByte *data, xmlSecSize dataSize, xmlSecTransformCtxPtr transformCtx))(xmlSecTransformPtr transform, const xmlSecByte *data, xmlSecSize dataSize, xmlSecTransformCtxPtr transformCtx);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L599)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L596)
 
 The transform specific method to verify processing results.
 
@@ -797,7 +823,7 @@ The transform specific method to verify transform processing results (used by di
 typedef int(* xmlSecTransformPushBinMethod) (xmlSecTransformPtr transform, const xmlSecByte *data, xmlSecSize dataSize, int final, xmlSecTransformCtxPtr transformCtx))(xmlSecTransformPtr transform, const xmlSecByte *data, xmlSecSize dataSize, int final, xmlSecTransformCtxPtr transformCtx);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L615)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L612)
 
 The transform specific method to push binary data down the chain.
 
@@ -822,7 +848,7 @@ The transform specific method to process data from `data` and push result to the
 typedef int(* xmlSecTransformPopBinMethod) (xmlSecTransformPtr transform, xmlSecByte *data, xmlSecSize maxDataSize, xmlSecSize *dataSize, xmlSecTransformCtxPtr transformCtx))(xmlSecTransformPtr transform, xmlSecByte *data, xmlSecSize maxDataSize, xmlSecSize *dataSize, xmlSecTransformCtxPtr transformCtx);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L632)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L629)
 
 The transform specific method to pop binary data from the chain.
 
@@ -847,7 +873,7 @@ The transform specific method to pop data from previous transform in the chain a
 typedef int(* xmlSecTransformPushXmlMethod) (xmlSecTransformPtr transform, xmlSecNodeSetPtr nodes, xmlSecTransformCtxPtr transformCtx))(xmlSecTransformPtr transform, xmlSecNodeSetPtr nodes, xmlSecTransformCtxPtr transformCtx);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L646)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L643)
 
 The transform specific method to push XML nodes down the chain.
 
@@ -870,7 +896,7 @@ The transform specific method to process `nodes` and push result to the next tra
 typedef int(* xmlSecTransformPopXmlMethod) (xmlSecTransformPtr transform, xmlSecNodeSetPtr *nodes, xmlSecTransformCtxPtr transformCtx))(xmlSecTransformPtr transform, xmlSecNodeSetPtr *nodes, xmlSecTransformCtxPtr transformCtx);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L658)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L655)
 
 The transform specific method to pop XML nodes from the chain.
 
@@ -893,7 +919,7 @@ The transform specific method to pop data from previous transform in the chain, 
 typedef int(* xmlSecTransformExecuteMethod) (xmlSecTransformPtr transform, int last, xmlSecTransformCtxPtr transformCtx))(xmlSecTransformPtr transform, int last, xmlSecTransformCtxPtr transformCtx);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L669)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L666)
 
 Transform specific data processing method.
 
@@ -914,7 +940,7 @@ Transform specific method to process a chunk of data.
 
 ### `xmlSecTransformStatus`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L66)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L63)
 
 The transform execution status.
 
@@ -930,7 +956,7 @@ The transform execution status.
 
 ### `xmlSecTransformMode`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L77)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L74)
 
 The transform operation mode.
 
@@ -944,7 +970,7 @@ The transform operation mode.
 
 ### `xmlSecTransformOperation`
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L86)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L83)
 
 The transform operation.
 
@@ -968,7 +994,7 @@ The transform operation.
 xmlSecPtrListPtr xmlSecTransformIdsGet(void);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L55)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L52)
 
 Gets global registered transform klasses list.
 
@@ -982,7 +1008,7 @@ Gets global registered transform klasses list.
 int xmlSecTransformIdsInit(void);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L56)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L53)
 
 Initializes the transform klasses.
 
@@ -998,7 +1024,7 @@ Initializes the transform klasses. This function is called from the `xmlSecInit`
 void xmlSecTransformIdsShutdown(void);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L57)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L54)
 
 Shuts down the transform klasses.
 
@@ -1012,7 +1038,7 @@ Shuts down the keys data klasses. This function is called from the `xmlSecShutdo
 int xmlSecTransformIdsRegisterDefault(void);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L58)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L55)
 
 Registers default XML Security Library transform klasses.
 
@@ -1028,7 +1054,7 @@ Registers default (implemented by XML Security Library) transform klasses: XPath
 int xmlSecTransformIdsRegister(xmlSecTransformId id);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L59)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L56)
 
 Registers a transform klass in the global list.
 
@@ -1049,7 +1075,7 @@ Registers `id` in the global list of transform klasses.
 int xmlSecTransformUriTypeCheck(xmlSecTransformUriType type, const xmlChar *uri);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L137)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L134)
 
 Checks if `uri` matches expected type `type`.
 
@@ -1069,7 +1095,7 @@ Checks if `uri` matches expected type `type`.
 xmlSecTransformCtxPtr xmlSecTransformCtxCreate(void);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L289)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L286)
 
 Creates a transforms chain processing context.
 
@@ -1085,7 +1111,7 @@ Creates transforms chain processing context. The caller is responsible for destr
 void xmlSecTransformCtxDestroy(xmlSecTransformCtxPtr ctx);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L290)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L287)
 
 Destroys a transforms chain processing context.
 
@@ -1103,7 +1129,7 @@ Destroy context object created with `xmlSecTransformCtxCreate` function.
 int xmlSecTransformCtxInitialize(xmlSecTransformCtxPtr ctx);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L291)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L288)
 
 Initializes a transforms chain processing context.
 
@@ -1124,7 +1150,7 @@ Initializes transforms chain processing context. The caller is responsible for c
 void xmlSecTransformCtxFinalize(xmlSecTransformCtxPtr ctx);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L292)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L289)
 
 Cleans up a transforms chain processing context.
 
@@ -1142,7 +1168,7 @@ Cleans up `ctx` object initialized with `xmlSecTransformCtxInitialize` function.
 void xmlSecTransformCtxReset(xmlSecTransformCtxPtr ctx);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L293)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L290)
 
 Resets transforms context for new processing.
 
@@ -1158,7 +1184,7 @@ Resets transforms context for new processing.
 int xmlSecTransformCtxCopyUserPref(xmlSecTransformCtxPtr dst, xmlSecTransformCtxPtr src);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L294)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L291)
 
 Copies user settings from `src` context to `dst`.
 
@@ -1180,7 +1206,7 @@ Copies user settings from `src` context to `dst`.
 int xmlSecTransformCtxSetUri(xmlSecTransformCtxPtr ctx, const xmlChar *uri, xmlNodePtr hereNode);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L296)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L293)
 
 Parses URI and adds xpointer transforms if required.
 
@@ -1210,7 +1236,7 @@ The following examples demonstrate what the URI attribute identifies and how it 
 int xmlSecTransformCtxAppend(xmlSecTransformCtxPtr ctx, xmlSecTransformPtr transform);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L299)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L296)
 
 Connects a transform to the end of the chain in `ctx`.
 
@@ -1232,7 +1258,7 @@ Connects the `transform` to the end of the chain of transforms in the `ctx` (see
 int xmlSecTransformCtxPrepend(xmlSecTransformCtxPtr ctx, xmlSecTransformPtr transform);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L301)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L298)
 
 Connects a transform to the beginning of the chain in `ctx`.
 
@@ -1254,7 +1280,7 @@ Connects the `transform` to the beggining of the chain of transforms in the `ctx
 xmlSecTransformPtr xmlSecTransformCtxCreateAndAppend(xmlSecTransformCtxPtr ctx, xmlSecTransformId id);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L303)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L300)
 
 Creates a transform and appends it to the chain in `ctx`.
 
@@ -1276,7 +1302,7 @@ Creates new transform and connects it to the end of the chain of transforms in t
 xmlSecTransformPtr xmlSecTransformCtxCreateAndPrepend(xmlSecTransformCtxPtr ctx, xmlSecTransformId id);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L305)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L302)
 
 Creates a transform and prepends it to the chain in `ctx`.
 
@@ -1298,7 +1324,7 @@ Creates new transform and connects it to the end of the chain of transforms in t
 xmlSecTransformPtr xmlSecTransformCtxNodeRead(xmlSecTransformCtxPtr ctx, xmlNodePtr node, xmlSecTransformUsage usage);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L307)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L304)
 
 Reads a transform from a node and appends it to the chain.
 
@@ -1321,7 +1347,7 @@ Reads the transform from the `node` and appends it to the current chain of trans
 int xmlSecTransformCtxNodesListRead(xmlSecTransformCtxPtr ctx, xmlNodePtr node, xmlSecTransformUsage usage);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L310)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L307)
 
 Reads transforms from <dsig:Transform/> children and appends to chain.
 
@@ -1344,7 +1370,7 @@ Reads transforms from the <dsig:Transform/> children of the `node` and appends t
 int xmlSecTransformCtxPrepare(xmlSecTransformCtxPtr ctx, xmlSecTransformDataType inputDataType);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L313)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L310)
 
 Prepares the transform context for processing data.
 
@@ -1366,7 +1392,7 @@ Prepares the transform context for processing data of `inputDataType`.
 int xmlSecTransformCtxBinaryExecute(xmlSecTransformCtxPtr ctx, const xmlSecByte *data, xmlSecSize dataSize);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L315)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L312)
 
 Processes binary data using transforms chain in `ctx`.
 
@@ -1389,7 +1415,7 @@ Processes binary data using transforms chain in the `ctx`.
 int xmlSecTransformCtxUriExecute(xmlSecTransformCtxPtr ctx, const xmlChar *uri);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L318)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L315)
 
 Processes binary data from URI using transforms chain in `ctx`.
 
@@ -1411,7 +1437,7 @@ Process binary data from the URI using transforms chain in `ctx`.
 int xmlSecTransformCtxXmlExecute(xmlSecTransformCtxPtr ctx, xmlSecNodeSetPtr nodes);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L320)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L317)
 
 Processes nodes using transforms chain in `ctx`.
 
@@ -1433,7 +1459,7 @@ Process `nodes` using transforms in the transforms chain in `ctx`.
 int xmlSecTransformCtxExecute(xmlSecTransformCtxPtr ctx, xmlDocPtr doc);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L322)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L319)
 
 Executes transforms chain in `ctx`.
 
@@ -1453,7 +1479,7 @@ Executes transforms chain in `ctx`.
 void xmlSecTransformCtxDebugDump(xmlSecTransformCtxPtr ctx, FILE *output);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L324)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L321)
 
 Prints transforms context debug information to `output`.
 
@@ -1472,7 +1498,7 @@ Prints transforms context debug information to `output`.
 void xmlSecTransformCtxDebugXmlDump(xmlSecTransformCtxPtr ctx, FILE *output);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L326)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L323)
 
 Prints transforms context debug information to `output` in XML format.
 
@@ -1491,7 +1517,7 @@ Prints transforms context debug information to `output` in XML format.
 xmlSecSize xmlSecTransformCtxGetDefaultBinaryChunkSize(void);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L330)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L327)
 
 Gets the default binary chunk size.
 
@@ -1507,7 +1533,7 @@ Gets the binary chunk size. Increasing the chunk size improves XMLSec library pe
 void xmlSecTransformCtxSetDefaultBinaryChunkSize(xmlSecSize binaryChunkSize);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L331)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L328)
 
 Sets the default binary chunk size.
 
@@ -1525,7 +1551,7 @@ Sets the default binary chunk size. Increasing the chunk size improves XMLSec li
 xmlSecTransformPtr xmlSecTransformCreate(xmlSecTransformId id);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L378)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L375)
 
 Creates a new transform of the specified klass.
 
@@ -1546,7 +1572,7 @@ Creates new transform of the `id` klass. The caller is responsible for destroyin
 void xmlSecTransformDestroy(xmlSecTransformPtr transform);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L379)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L376)
 
 Destroys a transform object.
 
@@ -1564,7 +1590,7 @@ Destroys transform created with `xmlSecTransformCreate` function.
 xmlSecTransformPtr xmlSecTransformNodeRead(xmlNodePtr node, xmlSecTransformUsage usage, xmlSecTransformCtxPtr transformCtx);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L380)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L377)
 
 Reads a transform from a node.
 
@@ -1595,7 +1621,7 @@ Reads transform from the `node` as follows:
 int xmlSecTransformPump(xmlSecTransformPtr left, xmlSecTransformPtr right, xmlSecTransformCtxPtr transformCtx);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L383)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L380)
 
 Pops data from left transform and pushes to right transform.
 
@@ -1618,7 +1644,7 @@ Pops data from `left` transform and pushes to `right` transform until no more da
 int xmlSecTransformSetKey(xmlSecTransformPtr transform, xmlSecKeyPtr key);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L386)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L383)
 
 Sets the transform's key.
 
@@ -1638,7 +1664,7 @@ Sets the transform's key.
 int xmlSecTransformSetKeyReq(xmlSecTransformPtr transform, xmlSecKeyReqPtr keyReq);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L388)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L385)
 
 Sets the key requirements for `transform` in `keyReq`.
 
@@ -1660,7 +1686,7 @@ Sets the key requirements for `transform` in the `keyReq`.
 int xmlSecTransformVerify(xmlSecTransformPtr transform, const xmlSecByte *data, xmlSecSize dataSize, xmlSecTransformCtxPtr transformCtx);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L390)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L387)
 
 Verifies data against the transform's processing results.
 
@@ -1684,7 +1710,7 @@ Verifies the data with transform's processing results (for digest, HMAC and sign
 int xmlSecTransformVerifyNodeContent(xmlSecTransformPtr transform, xmlNodePtr node, xmlSecTransformCtxPtr transformCtx);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L394)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L391)
 
 Verifies binary results from base64-decoded node content.
 
@@ -1707,7 +1733,7 @@ Gets the `node` content, base64 decodes it and calls `xmlSecTransformVerify` fun
 xmlSecTransformDataType xmlSecTransformGetDataType(xmlSecTransformPtr transform, xmlSecTransformMode mode, xmlSecTransformCtxPtr transformCtx);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L397)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L394)
 
 Gets transform input or output data type (binary or XML).
 
@@ -1730,7 +1756,7 @@ Gets transform input (`mode` is "push") or output (`mode` is "pop") data type (b
 int xmlSecTransformPushBin(xmlSecTransformPtr transform, const xmlSecByte *data, xmlSecSize dataSize, int final, xmlSecTransformCtxPtr transformCtx);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L400)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L397)
 
 Processes binary data and pushes results to next transform.
 
@@ -1755,7 +1781,7 @@ Process binary `data` and pushes results to next transform.
 int xmlSecTransformPopBin(xmlSecTransformPtr transform, xmlSecByte *data, xmlSecSize maxDataSize, xmlSecSize *dataSize, xmlSecTransformCtxPtr transformCtx);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L405)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L402)
 
 Pops data from previous transform, processes it, and returns result.
 
@@ -1780,7 +1806,7 @@ Pops data from previous transform in the chain, processes data and returns resul
 int xmlSecTransformPushXml(xmlSecTransformPtr transform, xmlSecNodeSetPtr nodes, xmlSecTransformCtxPtr transformCtx);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L410)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L407)
 
 Processes nodes and pushes result to the next transform.
 
@@ -1803,7 +1829,7 @@ Processes `nodes` and pushes result to the next transform in the chain.
 int xmlSecTransformPopXml(xmlSecTransformPtr transform, xmlSecNodeSetPtr *nodes, xmlSecTransformCtxPtr transformCtx);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L413)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L410)
 
 Pops data from previous transform, processes it, and returns nodes.
 
@@ -1826,7 +1852,7 @@ Pops data from previous transform in the chain, processes the data and returns r
 int xmlSecTransformExecute(xmlSecTransformPtr transform, int last, xmlSecTransformCtxPtr transformCtx);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L416)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L413)
 
 Executes a transform (used by default push/pop methods).
 
@@ -1849,7 +1875,7 @@ Executes transform (used by default popBin/pushBin/popXml/pushXml methods).
 void xmlSecTransformDebugDump(xmlSecTransformPtr transform, FILE *output);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L419)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L416)
 
 Prints transform's debug information to `output`.
 
@@ -1866,7 +1892,7 @@ Prints transform's debug information to `output`.
 void xmlSecTransformDebugXmlDump(xmlSecTransformPtr transform, FILE *output);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L421)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L418)
 
 Prints transform's debug information to `output` in XML format.
 
@@ -1885,7 +1911,7 @@ Prints transform's debug information to `output` in XML format.
 int xmlSecTransformConnect(xmlSecTransformPtr left, xmlSecTransformPtr right, xmlSecTransformCtxPtr transformCtx);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L471)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L468)
 
 Connects two transforms in the chain, inserting a conversion if needed.
 
@@ -1912,7 +1938,7 @@ This transform requires an octet stream for input. If an XPath node-set (or suff
 void xmlSecTransformRemove(xmlSecTransformPtr transform);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L474)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L471)
 
 Removes `transform` from the chain.
 
@@ -1928,7 +1954,7 @@ Removes `transform` from the chain.
 xmlSecTransformDataType xmlSecTransformDefaultGetDataType(xmlSecTransformPtr transform, xmlSecTransformMode mode, xmlSecTransformCtxPtr transformCtx);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L481)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L478)
 
 Gets transform data type by analyzing available push/pop methods.
 
@@ -1951,7 +1977,7 @@ Gets transform input (`mode` is "push") or output (`mode` is "pop") data type (b
 int xmlSecTransformDefaultPushBin(xmlSecTransformPtr transform, const xmlSecByte *data, xmlSecSize dataSize, int final, xmlSecTransformCtxPtr transformCtx);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L484)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L481)
 
 Processes binary data via execute method and pushes results.
 
@@ -1976,7 +2002,7 @@ Process binary `data` by calling transform's execute method and pushes results t
 int xmlSecTransformDefaultPopBin(xmlSecTransformPtr transform, xmlSecByte *data, xmlSecSize maxDataSize, xmlSecSize *dataSize, xmlSecTransformCtxPtr transformCtx);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L489)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L486)
 
 Pops and processes data via execute method, returns result.
 
@@ -2001,7 +2027,7 @@ Pops data from previous transform in the chain, processes data by calling transf
 int xmlSecTransformDefaultPushXml(xmlSecTransformPtr transform, xmlSecNodeSetPtr nodes, xmlSecTransformCtxPtr transformCtx);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L494)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L491)
 
 Processes nodes via execute method and pushes result.
 
@@ -2024,7 +2050,7 @@ Processes `nodes` by calling transform's execute method and pushes result to the
 int xmlSecTransformDefaultPopXml(xmlSecTransformPtr transform, xmlSecNodeSetPtr *nodes, xmlSecTransformCtxPtr transformCtx);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L497)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L494)
 
 Pops data, processes via execute method, and returns result nodes.
 
@@ -2047,7 +2073,7 @@ Pops data from previous transform in the chain, processes the data by calling tr
 xmlOutputBufferPtr xmlSecTransformCreateOutputBuffer(xmlSecTransformPtr transform, xmlSecTransformCtxPtr transformCtx);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L506)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L503)
 
 Creates an output buffer to write data to `transform`.
 
@@ -2069,7 +2095,7 @@ Creates output buffer to write data to `transform`.
 xmlParserInputBufferPtr xmlSecTransformCreateInputBuffer(xmlSecTransformPtr transform, xmlSecTransformCtxPtr transformCtx);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L508)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L505)
 
 Creates an input buffer to read data from `transform`.
 
@@ -2091,7 +2117,7 @@ Creates input buffer to read data from `transform`.
 xmlSecPtrListId xmlSecTransformIdListGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L725)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L722)
 
 The transform id list klass.
 
@@ -2105,7 +2131,7 @@ The transform id list klass.
 int xmlSecTransformIdListFind(xmlSecPtrListPtr list, xmlSecTransformId transformId);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L726)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L723)
 
 Lookups `dataId` in `list`.
 
@@ -2125,7 +2151,7 @@ Lookups `dataId` in `list`.
 xmlSecTransformId xmlSecTransformIdListFindByHref(xmlSecPtrListPtr list, const xmlChar *href, xmlSecTransformUsage usage);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L728)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L725)
 
 Looks up a transform klass by href and usage in the list.
 
@@ -2148,7 +2174,7 @@ Lookups data klass in the list with given `href` and `usage` in `list`.
 xmlSecTransformId xmlSecTransformIdListFindByName(xmlSecPtrListPtr list, const xmlChar *name, xmlSecTransformUsage usage);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L731)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L728)
 
 Looks up a transform klass by name and usage in the list.
 
@@ -2171,7 +2197,7 @@ Lookups data klass in the list with given `name` and `usage` in `list`.
 void xmlSecTransformIdListDebugDump(xmlSecPtrListPtr list, FILE *output);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L734)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L731)
 
 Prints transform ids list debug information to `output`.
 
@@ -2190,7 +2216,7 @@ Prints binary transform debug information to `output`.
 void xmlSecTransformIdListDebugXmlDump(xmlSecPtrListPtr list, FILE *output);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L736)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L733)
 
 Prints transform ids list debug information to `output` in XML format.
 
@@ -2209,7 +2235,7 @@ Prints binary transform debug information to `output` in XML format.
 xmlSecTransformId xmlSecTransformBase64GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L755)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L752)
 
 Gets the Base64 transform klass.
 
@@ -2225,7 +2251,7 @@ The Base64 transform klass ([http://www.w3.org/TR/xmldsig-core/#sec-Base-64](htt
 void xmlSecTransformBase64SetLineSize(xmlSecTransformPtr transform, xmlSecSize lineSize);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L756)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L753)
 
 Sets the max line size to `lineSize`.
 
@@ -2242,7 +2268,7 @@ Sets the max line size to `lineSize`.
 xmlSecTransformId xmlSecTransformInclC14NGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L764)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L761)
 
 Gets the inclusive C14N transform klass.
 
@@ -2258,7 +2284,7 @@ Inclusive (regular) canonicalization that omits comments transform klass ([http:
 xmlSecTransformId xmlSecTransformInclC14NWithCommentsGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L772)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L769)
 
 Gets the inclusive C14N with comments transform klass.
 
@@ -2274,7 +2300,7 @@ Inclusive (regular) canonicalization that includes comments transform klass ([ht
 xmlSecTransformId xmlSecTransformInclC14N11GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L780)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L777)
 
 Gets the C14N v1.1 transform klass.
 
@@ -2290,7 +2316,7 @@ C14N version 1.1 ([http://www.w3.org/TR/xml-c14n11](http://www.w3.org/TR/xml-c14
 xmlSecTransformId xmlSecTransformInclC14N11WithCommentsGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L788)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L785)
 
 Gets the C14N v1.1 with comments transform klass.
 
@@ -2306,7 +2332,7 @@ C14N version 1.1 ([http://www.w3.org/TR/xml-c14n11](http://www.w3.org/TR/xml-c14
 xmlSecTransformId xmlSecTransformExclC14NGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L796)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L793)
 
 Gets the exclusive C14N transform klass.
 
@@ -2322,7 +2348,7 @@ Exclusive canoncicalization that omits comments transform klass ([http://www.w3.
 xmlSecTransformId xmlSecTransformExclC14NWithCommentsGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L803)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L800)
 
 Gets the exclusive C14N with comments transform klass.
 
@@ -2338,7 +2364,7 @@ Exclusive canoncicalization that includes comments transform klass ([http://www.
 xmlSecTransformId xmlSecTransformEnvelopedGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L810)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L807)
 
 Gets the enveloped signature transform klass.
 
@@ -2366,7 +2392,7 @@ The input and output requirements of this transform are identical to those of th
 xmlSecTransformId xmlSecTransformXPathGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L817)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L814)
 
 Gets the XPath transform klass.
 
@@ -2382,7 +2408,7 @@ The XPath transform evaluates given XPath expression and intersects the result w
 xmlSecTransformId xmlSecTransformXPath2GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L824)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L821)
 
 Gets the XPath2 transform klass.
 
@@ -2398,7 +2424,7 @@ The XPath2 transform ([http://www.w3.org/TR/xmldsig-filter2/](http://www.w3.org/
 xmlSecTransformId xmlSecTransformXPointerGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L831)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L828)
 
 Gets the XPointer transform klass.
 
@@ -2414,7 +2440,7 @@ The XPointer transform klass ([https://www.rfc-editor.org/rfc/rfc9231.html](http
 int xmlSecTransformXPointerSetExpr(xmlSecTransformPtr transform, const xmlChar *expr, xmlSecNodeSetType nodeSetType, xmlNodePtr hereNode);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L832)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L829)
 
 Sets the XPointer expression for a transform.
 
@@ -2438,7 +2464,7 @@ Sets the XPointer expression for an XPointer `transform`.
 xmlSecTransformId xmlSecTransformRelationshipGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L841)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L838)
 
 Gets the Relationship transform klass.
 
@@ -2452,7 +2478,7 @@ Gets the Relationship transform klass.
 xmlSecTransformId xmlSecTransformXsltGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L850)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L847)
 
 Gets the XSLT transform klass.
 
@@ -2474,7 +2500,7 @@ The output of this transform is an octet stream. The processing rules for the XS
 void xmlSecTransformXsltSetDefaultSecurityPrefs(xsltSecurityPrefsPtr sec);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L851)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L848)
 
 Sets the default XSLT security preferences.
 
@@ -2492,7 +2518,7 @@ Sets the new default security preferences. The xmlsec default security policy is
 xmlSecTransformId xmlSecTransformRemoveXmlTagsC14NGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L860)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L857)
 
 Gets the 'remove xml tags' transform klass.
 
@@ -2508,7 +2534,7 @@ The "remove xml tags" transform klass ([http://www.w3.org/TR/xmldsig-core/#sec-B
 xmlSecTransformId xmlSecTransformVisa3DHackGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L871)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L868)
 
 Gets the Visa3DHack transform klass.
 
@@ -2524,7 +2550,7 @@ The Visa3DHack transform klass. The only reason why we need this is Visa3D proto
 int xmlSecTransformVisa3DHackSetID(xmlSecTransformPtr transform, const xmlChar *id);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L872)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L869)
 
 Sets the ID value for an Visa3DHack `transform`.
 
@@ -2544,7 +2570,7 @@ Sets the ID value for an Visa3DHack `transform`.
 xmlSecSize xmlSecTransformHmacGetMinOutputBitsSize(void);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L884)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L881)
 
 Gets the minimum size in bits for HMAC output.
 
@@ -2558,7 +2584,7 @@ Gets the minimum size in bits for HMAC output.
 void xmlSecTransformHmacSetMinOutputBitsSize(xmlSecSize val);
 ```
 
-*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/transforms.h#L885)
+*Source:* [include/xmlsec/transforms.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/transforms.h#L882)
 
 Sets the min HMAC output size in bits.
 

@@ -6,13 +6,19 @@ XML parsing helper functions.
 
 XML parser functions and the XML parser transform implementation.
 
+XML Security Library ([http://www.aleksey.com/xmlsec](http://www.aleksey.com/xmlsec)).
+
+This is free software; see the Copyright file in the source distribution for precise wording.
+
+Copyright (C) 2002-2026 Aleksey Sanin [aleksey@aleksey.com](mailto:aleksey@aleksey.com). All Rights Reserved.
+
 ## Macros
 
 ### `xmlSecTransformXmlParserId`
 
 *Defined as:* `xmlSecTransformXmlParserGetKlass()`
 
-*Source:* [include/xmlsec/parser.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/parser.h#L50)
+*Source:* [include/xmlsec/parser.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/parser.h#L47)
 
 The XML Parser transform klass.
 
@@ -26,7 +32,7 @@ The XML Parser transform klass.
 xmlDocPtr xmlSecParseFile(const char *filename);
 ```
 
-*Source:* [include/xmlsec/parser.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/parser.h#L31)
+*Source:* [include/xmlsec/parser.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/parser.h#L28)
 
 Loads an XML document from a file.
 
@@ -47,7 +53,7 @@ Loads XML Doc from file `filename`. We need a special version because of c14n is
 xmlDocPtr xmlSecParseMemory(const xmlSecByte *buffer, xmlSecSize size, int recovery);
 ```
 
-*Source:* [include/xmlsec/parser.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/parser.h#L32)
+*Source:* [include/xmlsec/parser.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/parser.h#L29)
 
 Loads an XML document from memory.
 
@@ -70,7 +76,7 @@ Loads XML Doc from memory. We need a special version because of c14n issue. The 
 xmlDocPtr xmlSecParseMemoryExt(const xmlSecByte *prefix, xmlSecSize prefixSize, const xmlSecByte *buffer, xmlSecSize bufferSize, const xmlSecByte *postfix, xmlSecSize postfixSize);
 ```
 
-*Source:* [include/xmlsec/parser.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/parser.h#L35)
+*Source:* [include/xmlsec/parser.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/parser.h#L32)
 
 Loads an XML document from 3 memory chunks.
 
@@ -96,7 +102,7 @@ Loads XML Doc from 3 chunks of memory: `prefix`, `buffer` and `postfix`.
 void xmlSecParsePrepareCtxt(xmlParserCtxtPtr ctxt);
 ```
 
-*Source:* [include/xmlsec/parser.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/parser.h#L41)
+*Source:* [include/xmlsec/parser.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/parser.h#L38)
 
 Prepares parser context for XML parsing.
 
@@ -114,7 +120,7 @@ Prepares parser context for parsing XML for XMLSec.
 int xmlSecParserGetDefaultOptions(void);
 ```
 
-*Source:* [include/xmlsec/parser.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/parser.h#L43)
+*Source:* [include/xmlsec/parser.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/parser.h#L40)
 
 Gets default LibXML2 parser options.
 
@@ -128,7 +134,7 @@ Gets default LibXML2 parser options.
 void xmlSecParserSetDefaultOptions(int options);
 ```
 
-*Source:* [include/xmlsec/parser.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/parser.h#L44)
+*Source:* [include/xmlsec/parser.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/parser.h#L41)
 
 Sets default LibXML2 parser options.
 
@@ -144,7 +150,7 @@ Sets default LibXML2 parser options.
 xmlSecTransformId xmlSecTransformXmlParserGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/parser.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/parser.h#L52)
+*Source:* [include/xmlsec/parser.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/parser.h#L49)
 
 The XML parser transform.
 

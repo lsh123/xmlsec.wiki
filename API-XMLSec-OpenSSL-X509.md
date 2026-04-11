@@ -4,7 +4,21 @@
 
 X.509 certificate handling for the OpenSSL back-end.
 
+X509 certificates verification support functions for OpenSSL.
+
 X509 certificates implementation for OpenSSL.
+
+XML Security Library ([http://www.aleksey.com/xmlsec](http://www.aleksey.com/xmlsec)).
+
+This is free software; see the Copyright file in the source distribution for precise wording.
+
+Copyright (C) 2002-2026 Aleksey Sanin [aleksey@aleksey.com](mailto:aleksey@aleksey.com). All Rights Reserved.
+
+XML Security Library ([http://www.aleksey.com/xmlsec](http://www.aleksey.com/xmlsec)).
+
+This is free software; see the Copyright file in the source distribution for precise wording.
+
+Copyright (C) 2002-2026 Aleksey Sanin [aleksey@aleksey.com](mailto:aleksey@aleksey.com). All Rights Reserved.
 
 X509 key data implementation.
 
@@ -14,7 +28,7 @@ X509 key data implementation.
 
 *Defined as:* `STACK_OF(X509)`
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/x509.h#L35)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/x509.h#L34)
 
 Macro. To make docbook happy.
 
@@ -24,7 +38,7 @@ Macro. To make docbook happy.
 
 *Defined as:* `STACK_OF(X509_CRL)`
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/x509.h#L40)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/x509.h#L39)
 
 Macro. To make docbook happy.
 
@@ -34,7 +48,7 @@ Macro. To make docbook happy.
 
 *Defined as:* `xmlSecOpenSSLKeyDataX509GetKlass()`
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/x509.h#L45)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/x509.h#L44)
 
 The OpenSSL X509 data klass.
 
@@ -44,7 +58,7 @@ The OpenSSL X509 data klass.
 
 *Defined as:* `xmlSecOpenSSLKeyDataRawX509CertGetKlass()`
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/x509.h#L71)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/x509.h#L70)
 
 The OpenSSL raw X509 certificate klass.
 
@@ -54,7 +68,7 @@ The OpenSSL raw X509 certificate klass.
 
 *Defined as:* `xmlSecOpenSSLX509StoreGetKlass()`
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/x509.h#L78)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/x509.h#L77)
 
 The OpenSSL X509 store klass.
 
@@ -68,7 +82,7 @@ The OpenSSL X509 store klass.
 xmlSecKeyDataId xmlSecOpenSSLKeyDataX509GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/x509.h#L47)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/x509.h#L46)
 
 The OpenSSL X509 key data klass.
 
@@ -84,7 +98,7 @@ The OpenSSL X509 key data klass ([http://www.w3.org/TR/xmldsig-core/#sec-X509Dat
 X509 * xmlSecOpenSSLKeyDataX509GetKeyCert(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/x509.h#L49)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/x509.h#L48)
 
 Gets the certificate from which the key was extracted.
 
@@ -103,7 +117,7 @@ Gets the certificate from which the key was extracted.
 int xmlSecOpenSSLKeyDataX509AdoptKeyCert(xmlSecKeyDataPtr data, X509 *cert);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/x509.h#L50)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/x509.h#L49)
 
 Adds certificate to the X509 key data and sets the it as the key's.
 
@@ -123,7 +137,7 @@ certificate in `data`. On success, the `data` owns the cert. This function DOES 
 int xmlSecOpenSSLKeyDataX509AdoptCert(xmlSecKeyDataPtr data, X509 *cert);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/x509.h#L53)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/x509.h#L52)
 
 Adds certificate to the X509 key data.
 
@@ -145,7 +159,7 @@ Adds certificate to the X509 key data. On success, the `data` owns the cert.
 X509 * xmlSecOpenSSLKeyDataX509GetCert(xmlSecKeyDataPtr data, xmlSecSize pos);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/x509.h#L55)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/x509.h#L54)
 
 Gets a certificate from X509 key data.
 
@@ -165,7 +179,7 @@ Gets a certificate from X509 key data.
 xmlSecSize xmlSecOpenSSLKeyDataX509GetCertsSize(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/x509.h#L57)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/x509.h#L56)
 
 Gets the number of certificates in `data`.
 
@@ -184,7 +198,7 @@ Gets the number of certificates in `data`.
 int xmlSecOpenSSLKeyDataX509AdoptCrl(xmlSecKeyDataPtr data, X509_CRL *crl);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/x509.h#L59)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/x509.h#L58)
 
 Adds CRL to the X509 key data.
 
@@ -204,7 +218,7 @@ Adds CRL to the X509 key data.
 X509_CRL * xmlSecOpenSSLKeyDataX509GetCrl(xmlSecKeyDataPtr data, xmlSecSize pos);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/x509.h#L61)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/x509.h#L60)
 
 Gets a CRL from X509 key data.
 
@@ -224,7 +238,7 @@ Gets a CRL from X509 key data.
 xmlSecSize xmlSecOpenSSLKeyDataX509GetCrlsSize(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/x509.h#L63)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/x509.h#L62)
 
 Gets the number of CRLs in `data`.
 
@@ -243,7 +257,7 @@ Gets the number of CRLs in `data`.
 xmlSecKeyDataPtr xmlSecOpenSSLX509CertGetKey(X509 *cert);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/x509.h#L65)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/x509.h#L64)
 
 Extracts public key from the `cert`.
 
@@ -262,7 +276,7 @@ Extracts public key from the `cert`.
 xmlSecKeyDataId xmlSecOpenSSLKeyDataRawX509CertGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/x509.h#L73)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/x509.h#L72)
 
 The raw X509 certificates key data klass.
 
@@ -276,7 +290,7 @@ The raw X509 certificates key data klass.
 xmlSecKeyDataStoreId xmlSecOpenSSLX509StoreGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/x509.h#L81)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/x509.h#L80)
 
 The OpenSSL X509 certificates key data store klass.
 
@@ -290,7 +304,7 @@ The OpenSSL X509 certificates key data store klass.
 X509 * xmlSecOpenSSLX509StoreVerify(xmlSecKeyDataStorePtr store, STACK_OF(X509) *certs, STACK_OF(X509_CRL) *crls, xmlSecKeyInfoCtx *keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/x509.h#L82)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/x509.h#L81)
 
 Verifies `certs` list.
 
@@ -312,7 +326,7 @@ Verifies `certs` list.
 int xmlSecOpenSSLX509StoreVerifyKey(xmlSecKeyDataStorePtr store, xmlSecKeyPtr key, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/x509.h#L86)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/x509.h#L85)
 
 Verifies `key` with the keys manager `mngr` created with `xmlSecCryptoAppDefaultKeysMngrInit`.
 
@@ -338,7 +352,7 @@ Adds `key` to the keys manager `mngr` created with `xmlSecCryptoAppDefaultKeysMn
 int xmlSecOpenSSLX509StoreVerifyCrl(xmlSecKeyDataStorePtr store, X509_CRL *crl, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/x509.h#L89)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/x509.h#L88)
 
 Verifies `crl` by checking:
 
@@ -362,7 +376,7 @@ Verifies `crl` by checking:
 int xmlSecOpenSSLX509StoreAdoptCert(xmlSecKeyDataStorePtr store, X509 *cert, xmlSecKeyDataType type);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/x509.h#L92)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/x509.h#L91)
 
 Adds cert to the trusted or untrusted store.
 
@@ -385,7 +399,7 @@ Adds trusted (root) or untrusted certificate to the store.
 int xmlSecOpenSSLX509StoreAdoptCrl(xmlSecKeyDataStorePtr store, X509_CRL *crl);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/x509.h#L95)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/x509.h#L94)
 
 Adds X509 CRL to the store.
 
@@ -405,7 +419,7 @@ Adds X509 CRL to the store.
 int xmlSecOpenSSLX509StoreAddCertsPath(xmlSecKeyDataStorePtr store, const char *path);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/x509.h#L97)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/x509.h#L96)
 
 Adds all certs in the `path` to the list of trusted certs.
 
@@ -425,7 +439,7 @@ in `store`.
 int xmlSecOpenSSLX509StoreAddCertsFile(xmlSecKeyDataStorePtr store, const char *filename);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/x509.h#L99)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/x509.h#L98)
 
 Adds all certs in the file to the list of trusted certs.
 
@@ -445,7 +459,7 @@ in `store`. It is possible for the file to contain multiple certs.
 X509 * xmlSecOpenSSLX509StoreFindCert(xmlSecKeyDataStorePtr store, xmlChar *subjectName, xmlChar *issuerName, xmlChar *issuerSerial, xmlChar *ski, xmlSecKeyInfoCtx *keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/x509.h#L107)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/x509.h#L106)
 
 Deprecated. Searches `store` for a certificate that matches given criteria.
 
@@ -469,7 +483,7 @@ Deprecated. Searches `store` for a certificate that matches given criteria.
 X509 * xmlSecOpenSSLX509StoreFindCert_ex(xmlSecKeyDataStorePtr store, xmlChar *subjectName, xmlChar *issuerName, xmlChar *issuerSerial, xmlSecByte *ski, xmlSecSize skiSize, xmlSecKeyInfoCtx *keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.10/include/xmlsec/openssl/x509.h#L113)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/openssl/x509.h#L112)
 
 Deprecated. Searches `store` for a certificate that matches given criteria.
 
