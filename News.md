@@ -1,9 +1,5 @@
 # XML Security Library: News
 
-- TODO
-  The [XML Security Library 1.3.10](Download) release includes the following changes:
-  - TODO
-
 - April 2, 2026
   The [XML Security Library 1.3.10](Download) release includes the following changes:
   - The minimum supported versions for dependencies are now: LibXML2 >= 2.9.13 (February 19, 2022), LibXSLT >= 1.1.35 (February 16, 2022),
