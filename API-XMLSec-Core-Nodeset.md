@@ -6,12 +6,6 @@ XML node-set implementation used during transformations.
 
 XML nodes set functions.
 
-XML Security Library ([http://www.aleksey.com/xmlsec](http://www.aleksey.com/xmlsec)).
-
-This is free software; see the Copyright file in the source distribution for precise wording.
-
-Copyright (C) 2002-2026 Aleksey Sanin [aleksey@aleksey.com](mailto:aleksey@aleksey.com). All Rights Reserved.
-
 ## Typedefs
 
 ### `xmlSecNodeSetWalkCallback`
@@ -20,11 +14,11 @@ Copyright (C) 2002-2026 Aleksey Sanin [aleksey@aleksey.com](mailto:aleksey@aleks
 typedef int(* xmlSecNodeSetWalkCallback) (xmlSecNodeSetPtr nset, xmlNodePtr cur, xmlNodePtr parent, void *data))(xmlSecNodeSetPtr nset, xmlNodePtr cur, xmlNodePtr parent, void *data);
 ```
 
-*Source:* [include/xmlsec/nodeset.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/nodeset.h#L76)
+*Source:* [include/xmlsec/nodeset.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nodeset.h#L69)
 
 Node walk callback, called once per node in the nodes set.
 
-The callback function called once per each node in the nodes set.
+The callback function called once per each node in the nodes set. 
 
 **Parameters:**
 
@@ -42,7 +36,7 @@ The callback function called once per each node in the nodes set.
 
 ### `xmlSecNodeSetType`
 
-*Source:* [include/xmlsec/nodeset.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/nodeset.h#L33)
+*Source:* [include/xmlsec/nodeset.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nodeset.h#L26)
 
 The basic nodes sets types.
 
@@ -60,7 +54,7 @@ The basic nodes sets types.
 
 ### `xmlSecNodeSetOp`
 
-*Source:* [include/xmlsec/nodeset.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/nodeset.h#L46)
+*Source:* [include/xmlsec/nodeset.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nodeset.h#L39)
 
 The simple nodes sets operations.
 
@@ -80,11 +74,11 @@ The simple nodes sets operations.
 xmlSecNodeSetPtr xmlSecNodeSetCreate(xmlDocPtr doc, xmlNodeSetPtr nodes, xmlSecNodeSetType type);
 ```
 
-*Source:* [include/xmlsec/nodeset.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/nodeset.h#L81)
+*Source:* [include/xmlsec/nodeset.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nodeset.h#L74)
 
 Creates a new nodes set.
 
-Creates new nodes set. Caller is responsible for freeing returned object by calling `xmlSecNodeSetDestroy` function.
+Creates new nodes set. Caller is responsible for freeing returned object by calling `xmlSecNodeSetDestroy` function. 
 
 **Parameters:**
 
@@ -103,11 +97,11 @@ Creates new nodes set. Caller is responsible for freeing returned object by call
 void xmlSecNodeSetDestroy(xmlSecNodeSetPtr nset);
 ```
 
-*Source:* [include/xmlsec/nodeset.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/nodeset.h#L84)
+*Source:* [include/xmlsec/nodeset.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nodeset.h#L77)
 
 Destroys a nodes set.
 
-Destroys the nodes set created with `xmlSecNodeSetCreate` function.
+Destroys the nodes set created with `xmlSecNodeSetCreate` function. 
 
 **Parameters:**
 
@@ -121,11 +115,11 @@ Destroys the nodes set created with `xmlSecNodeSetCreate` function.
 void xmlSecNodeSetDocDestroy(xmlSecNodeSetPtr nset);
 ```
 
-*Source:* [include/xmlsec/nodeset.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/nodeset.h#L85)
+*Source:* [include/xmlsec/nodeset.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nodeset.h#L78)
 
 Marks node set to destroy the parent document.
 
-Instructs node set to destroy nodes parent doc when node set is destroyed.
+Instructs node set to destroy nodes parent doc when node set is destroyed. 
 
 **Parameters:**
 
@@ -139,11 +133,11 @@ Instructs node set to destroy nodes parent doc when node set is destroyed.
 int xmlSecNodeSetContains(xmlSecNodeSetPtr nset, xmlNodePtr node, xmlNodePtr parent);
 ```
 
-*Source:* [include/xmlsec/nodeset.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/nodeset.h#L86)
+*Source:* [include/xmlsec/nodeset.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nodeset.h#L79)
 
 Checks if a node is in the nodes set.
 
-Checks whether the `node` is in the nodes set or not.
+Checks whether the `node` is in the nodes set or not. 
 
 **Parameters:**
 
@@ -162,11 +156,11 @@ Checks whether the `node` is in the nodes set or not.
 xmlSecNodeSetPtr xmlSecNodeSetAdd(xmlSecNodeSetPtr nset, xmlSecNodeSetPtr newNSet, xmlSecNodeSetOp op);
 ```
 
-*Source:* [include/xmlsec/nodeset.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/nodeset.h#L89)
+*Source:* [include/xmlsec/nodeset.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nodeset.h#L82)
 
 Adds a nodes set to another with an operation.
 
-Adds `newNSet` to the `nset` using operation `op`.
+Adds `newNSet` to the `nset` using operation `op`. 
 
 **Parameters:**
 
@@ -185,11 +179,11 @@ Adds `newNSet` to the `nset` using operation `op`.
 xmlSecNodeSetPtr xmlSecNodeSetAddList(xmlSecNodeSetPtr nset, xmlSecNodeSetPtr newNSet, xmlSecNodeSetOp op);
 ```
 
-*Source:* [include/xmlsec/nodeset.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/nodeset.h#L92)
+*Source:* [include/xmlsec/nodeset.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nodeset.h#L85)
 
 Adds a nodes set as a child list.
 
-Adds `newNSet` to the `nset` as child using operation `op`.
+Adds `newNSet` to the `nset` as child using operation `op`. 
 
 **Parameters:**
 
@@ -208,7 +202,7 @@ Adds `newNSet` to the `nset` as child using operation `op`.
 xmlSecNodeSetPtr xmlSecNodeSetGetChildren(xmlDocPtr doc, const xmlNodePtr parent, int withComments, int invert);
 ```
 
-*Source:* [include/xmlsec/nodeset.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/nodeset.h#L95)
+*Source:* [include/xmlsec/nodeset.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nodeset.h#L88)
 
 Creates a nodes set from parent subtree children.
 
@@ -217,7 +211,7 @@ Creates a new nodes set that contains:
 - if `withComments` is not 0 and `invert` is 0: all nodes in the `parent` subtree;
 - if `withComments` is 0 and `invert` is 0: all nodes in the `parent` subtree except comment nodes;
 - if `withComments` is not 0 and `invert` not is 0: all nodes in the `doc` except nodes in the `parent` subtree;
-- if `withComments` is 0 and `invert` is 0: all nodes in the `doc` except nodes in the `parent` subtree and comment nodes.
+- if `withComments` is 0 and `invert` is 0: all nodes in the `doc` except nodes in the `parent` subtree and comment nodes. 
 
 **Parameters:**
 
@@ -237,11 +231,11 @@ Creates a new nodes set that contains:
 int xmlSecNodeSetWalk(xmlSecNodeSetPtr nset, xmlSecNodeSetWalkCallback walkFunc, void *data);
 ```
 
-*Source:* [include/xmlsec/nodeset.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/nodeset.h#L99)
+*Source:* [include/xmlsec/nodeset.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nodeset.h#L92)
 
 Walks all nodes in a set calling a callback function.
 
-Calls the function `walkFunc` once per each node in the nodes set `nset`. If the `walkFunc` returns a negative value, then the walk procedure is interrupted.
+Calls the function `walkFunc` once per each node in the nodes set `nset`. If the `walkFunc` returns a negative value, then the walk procedure is interrupted. 
 
 **Parameters:**
 
@@ -260,11 +254,11 @@ Calls the function `walkFunc` once per each node in the nodes set `nset`. If the
 int xmlSecNodeSetDumpTextNodes(xmlSecNodeSetPtr nset, xmlOutputBufferPtr out);
 ```
 
-*Source:* [include/xmlsec/nodeset.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/nodeset.h#L102)
+*Source:* [include/xmlsec/nodeset.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nodeset.h#L95)
 
 Dumps text node content from a nodes set.
 
-Dumps content of all the text nodes from `nset` to `out`.
+Dumps content of all the text nodes from `nset` to `out`. 
 
 **Parameters:**
 
@@ -282,7 +276,7 @@ Dumps content of all the text nodes from `nset` to `out`.
 void xmlSecNodeSetDebugDump(xmlSecNodeSetPtr nset, FILE *output);
 ```
 
-*Source:* [include/xmlsec/nodeset.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/nodeset.h#L104)
+*Source:* [include/xmlsec/nodeset.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nodeset.h#L97)
 
 Prints information about `nset` to the `output`.
 

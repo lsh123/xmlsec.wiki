@@ -12,18 +12,6 @@ DH key support functions for Microsoft Cryptography API: Next Generation (CNG).
 
 Certificate keys support functions for Microsoft Cryptography API: Next Generation (CNG).
 
-XML Security Library ([http://www.aleksey.com/xmlsec](http://www.aleksey.com/xmlsec)).
-
-This is free software; see the Copyright file in the source distribution for precise wording.
-
-Copyright (C) 2018-2026 Aleksey Sanin [aleksey@aleksey.com](mailto:aleksey@aleksey.com). All Rights Reserved. Copyright (C) 2018 Miklos Vajna. All Rights Reserved.
-
-XML Security Library ([http://www.aleksey.com/xmlsec](http://www.aleksey.com/xmlsec)).
-
-This is free software; see the Copyright file in the source distribution for precise wording.
-
-Copyright (C) 2018-2026 Aleksey Sanin [aleksey@aleksey.com](mailto:aleksey@aleksey.com). All Rights Reserved.
-
 ## Functions
 
 ### `xmlSecMSCngCertAdopt`
@@ -32,7 +20,7 @@ Copyright (C) 2018-2026 Aleksey Sanin [aleksey@aleksey.com](mailto:aleksey@aleks
 xmlSecKeyDataPtr xmlSecMSCngCertAdopt(void *pCert, xmlSecKeyDataType type);
 ```
 
-*Source:* [include/xmlsec/mscng/certkeys.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/mscng/certkeys.h#L31)
+*Source:* [include/xmlsec/mscng/certkeys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscng/certkeys.h#L23)
 
 Creates key data value from the cert.
 
@@ -52,7 +40,7 @@ Creates key data value from the cert.
 void * xmlSecMSCngKeyDataGetPubKey(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/mscng/certkeys.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/mscng/certkeys.h#L33)
+*Source:* [include/xmlsec/mscng/certkeys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscng/certkeys.h#L25)
 
 Native MSCng public key retrieval from xmlsec keydata. The returned key must.
 
@@ -71,7 +59,7 @@ not be destroyed by the caller.
 void * xmlSecMSCngKeyDataGetPrivKey(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/mscng/certkeys.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/mscng/certkeys.h#L34)
+*Source:* [include/xmlsec/mscng/certkeys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscng/certkeys.h#L26)
 
 Native MSCng private key retrieval from xmlsec keydata. The returned key.
 

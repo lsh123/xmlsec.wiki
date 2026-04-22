@@ -32,19 +32,13 @@ Ciphers AEAD (GCM and ChaCha20-Poly1305) transforms implementation for GnuTLS.
 
 Private/public keys implementation for GnuTLS.
 
-XML Security Library ([http://www.aleksey.com/xmlsec](http://www.aleksey.com/xmlsec)).
-
-This is free software; see the Copyright file in the source distribution for precise wording.
-
-Copyright (C) 2002-2026 Aleksey Sanin [aleksey@aleksey.com](mailto:aleksey@aleksey.com). All Rights Reserved.
-
 ## Macros
 
 ### `xmlSecGnuTLSKeyDataAesId`
 
 *Defined as:* `xmlSecGnuTLSKeyDataAesGetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L92)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L85)
 
 The AES key data klass.
 
@@ -54,7 +48,7 @@ The AES key data klass.
 
 *Defined as:* `xmlSecGnuTLSTransformAes128CbcGetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L101)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L94)
 
 The AES128 CBC cipher transform klass.
 
@@ -64,7 +58,7 @@ The AES128 CBC cipher transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformAes192CbcGetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L108)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L101)
 
 The AES192 CBC cipher transform klass.
 
@@ -74,7 +68,7 @@ The AES192 CBC cipher transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformAes256CbcGetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L115)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L108)
 
 The AES256 CBC cipher transform klass.
 
@@ -84,7 +78,7 @@ The AES256 CBC cipher transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformAes128GcmGetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L123)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L116)
 
 The AES128 GCM cipher transform klass.
 
@@ -94,7 +88,7 @@ The AES128 GCM cipher transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformAes192GcmGetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L130)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L123)
 
 The AES192 GCM cipher transform klass.
 
@@ -104,7 +98,7 @@ The AES192 GCM cipher transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformAes256GcmGetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L137)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L130)
 
 The AES256 GCM cipher transform klass.
 
@@ -114,7 +108,7 @@ The AES256 GCM cipher transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformKWAes128GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L145)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L138)
 
 The AES 128 key wrap transform klass.
 
@@ -124,7 +118,7 @@ The AES 128 key wrap transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformKWAes192GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L152)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L145)
 
 The AES 192 key wrap transform klass.
 
@@ -134,7 +128,7 @@ The AES 192 key wrap transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformKWAes256GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L159)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L152)
 
 The AES 256 key wrap transform klass.
 
@@ -144,7 +138,7 @@ The AES 256 key wrap transform klass.
 
 *Defined as:* `xmlSecGnuTLSKeyDataChaCha20GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L175)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L168)
 
 The ChaCha20 key data klass.
 
@@ -154,7 +148,7 @@ The ChaCha20 key data klass.
 
 *Defined as:* `xmlSecGnuTLSTransformChaCha20GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L185)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L178)
 
 The ChaCha20 stream cipher transform klass.
 
@@ -164,7 +158,7 @@ The ChaCha20 stream cipher transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformChaCha20Poly1305GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L192)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L185)
 
 The ChaCha20-Poly1305 AEAD cipher transform klass.
 
@@ -174,7 +168,7 @@ The ChaCha20-Poly1305 AEAD cipher transform klass.
 
 *Defined as:* `xmlSecGnuTLSKeyDataDesGetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L207)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L200)
 
 The DES key data klass.
 
@@ -184,7 +178,7 @@ The DES key data klass.
 
 *Defined as:* `xmlSecGnuTLSTransformDes3CbcGetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L217)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L210)
 
 The DES3 CBC cipher transform klass.
 
@@ -194,7 +188,7 @@ The DES3 CBC cipher transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformKWDes3GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L224)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L217)
 
 The DES3 KW transform klass.
 
@@ -204,7 +198,7 @@ The DES3 KW transform klass.
 
 *Defined as:* `xmlSecGnuTLSKeyDataCamelliaGetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L239)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L232)
 
 The Camellia key data klass.
 
@@ -214,7 +208,7 @@ The Camellia key data klass.
 
 *Defined as:* `xmlSecGnuTLSTransformCamellia128CbcGetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L249)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L242)
 
 The Camellia128 CBC cipher transform klass.
 
@@ -224,7 +218,7 @@ The Camellia128 CBC cipher transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformCamellia192CbcGetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L256)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L249)
 
 The Camellia192 CBC cipher transform klass.
 
@@ -234,7 +228,7 @@ The Camellia192 CBC cipher transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformCamellia256CbcGetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L263)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L256)
 
 The Camellia256 CBC cipher transform klass.
 
@@ -244,7 +238,7 @@ The Camellia256 CBC cipher transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformKWCamellia128GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L270)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L263)
 
 The Camellia 128 key wrap transform klass.
 
@@ -254,7 +248,7 @@ The Camellia 128 key wrap transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformKWCamellia192GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L277)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L270)
 
 The Camellia 192 key wrap transform klass.
 
@@ -264,7 +258,7 @@ The Camellia 192 key wrap transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformKWCamellia256GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L284)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L277)
 
 The Camellia 256 key wrap transform klass.
 
@@ -274,7 +268,7 @@ The Camellia 256 key wrap transform klass.
 
 *Defined as:* `xmlSecGnuTLSKeyDataDsaGetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L300)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L293)
 
 The DSA key klass.
 
@@ -284,7 +278,7 @@ The DSA key klass.
 
 *Defined as:* `xmlSecGnuTLSTransformDsaSha1GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L313)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L306)
 
 The DSA SHA1 signature transform klass.
 
@@ -294,7 +288,7 @@ The DSA SHA1 signature transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformDsaSha256GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L322)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L315)
 
 The DSA SHA2-256 signature transform klass.
 
@@ -304,7 +298,7 @@ The DSA SHA2-256 signature transform klass.
 
 *Defined as:* `xmlSecGnuTLSKeyDataEcGetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L340)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L333)
 
 The EC key klass.
 
@@ -314,7 +308,7 @@ The EC key klass.
 
 *Defined as:* `xmlSecGnuTLSTransformEcdsaSha1GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L352)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L345)
 
 The ECDSA-SHA1 signature transform klass.
 
@@ -324,7 +318,7 @@ The ECDSA-SHA1 signature transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformEcdsaSha224GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L361)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L354)
 
 The ECDSA-SHA2-224 signature transform klass.
 
@@ -334,7 +328,7 @@ The ECDSA-SHA2-224 signature transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformEcdsaSha256GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L370)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L363)
 
 The ECDSA-SHA2-256 signature transform klass.
 
@@ -344,7 +338,7 @@ The ECDSA-SHA2-256 signature transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformEcdsaSha384GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L379)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L372)
 
 The ECDSA-SHA2-384 signature transform klass.
 
@@ -354,7 +348,7 @@ The ECDSA-SHA2-384 signature transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformEcdsaSha512GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L388)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L381)
 
 The ECDSA-SHA2-512 signature transform klass.
 
@@ -364,7 +358,7 @@ The ECDSA-SHA2-512 signature transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformEcdsaSha3_224GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L398)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L391)
 
 The ECDSA-SHA3-224 signature transform klass.
 
@@ -374,7 +368,7 @@ The ECDSA-SHA3-224 signature transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformEcdsaSha3_256GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L405)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L398)
 
 The ECDSA-SHA3-256 signature transform klass.
 
@@ -384,7 +378,7 @@ The ECDSA-SHA3-256 signature transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformEcdsaSha3_384GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L412)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L405)
 
 The ECDSA-SHA3-384 signature transform klass.
 
@@ -394,7 +388,7 @@ The ECDSA-SHA3-384 signature transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformEcdsaSha3_512GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L419)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L412)
 
 The ECDSA-SHA3-512 signature transform klass.
 
@@ -404,7 +398,7 @@ The ECDSA-SHA3-512 signature transform klass.
 
 *Defined as:* `xmlSecGnuTLSKeyDataGost2001GetKlass     ()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L437)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L430)
 
 The GOST 2001 key klass.
 
@@ -414,7 +408,7 @@ The GOST 2001 key klass.
 
 *Defined as:* `xmlSecGnuTLSTransformGostR3411_94GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L448)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L441)
 
 The GOSTR3411_94 digest transform klass.
 
@@ -424,7 +418,7 @@ The GOSTR3411_94 digest transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformGost2001GostR3411_94GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L456)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L449)
 
 The GOST-2001 GOSTR3411-94 signature transform klass.
 
@@ -436,7 +430,7 @@ The GOST2001 GOSTR3411_94 signature transform klass.
 
 *Defined as:* `xmlSecGnuTLSKeyDataGost2012_256GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L473)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L466)
 
 The GOST R 34.10-2012 256 bit key klass.
 
@@ -446,7 +440,7 @@ The GOST R 34.10-2012 256 bit key klass.
 
 *Defined as:* `xmlSecGnuTLSKeyDataGost2012_512GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L484)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L477)
 
 The GOST R 34.10-2012 512 bit key klass.
 
@@ -456,7 +450,7 @@ The GOST R 34.10-2012 512 bit key klass.
 
 *Defined as:* `xmlSecGnuTLSTransformGostR3411_2012_256GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L498)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L491)
 
 The GOST R 34.11-2012/256 digest transform klass.
 
@@ -468,7 +462,7 @@ The GOST R 34.11-2012 256 bit digest transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformGostR3411_2012_512GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L507)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L500)
 
 The GOST R 34.11-2012/512 digest transform klass.
 
@@ -480,7 +474,7 @@ The GOST R 34.11-2012 512 bit digest transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformGostR3410_2012GostR3411_2012_256GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L516)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L509)
 
 The GOST-2012 256-bit signature transform klass.
 
@@ -492,7 +486,7 @@ The GOST R 34.10-2012 - GOST R 3411-2012 256 bit signature transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformGostR3410_2012GostR3411_2012_512GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L525)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L518)
 
 The GOST-2012 512-bit signature transform klass.
 
@@ -504,7 +498,7 @@ The GOST R 34.10-2012 - GOST R 3411-2012 512 bit signature transform klass.
 
 *Defined as:* `xmlSecGnuTLSKeyDataMLDSAGetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L543)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L536)
 
 The ML-DSA key klass (post-quantum, per FIPS 204).
 
@@ -516,7 +510,7 @@ The ML-DSA key klass (post-quantum signature algorithm per FIPS 204).
 
 *Defined as:* `xmlSecGnuTLSTransformMLDSA44GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L556)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L549)
 
 The ML-DSA-44 signature transform klass.
 
@@ -526,7 +520,7 @@ The ML-DSA-44 signature transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformMLDSA65GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L564)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L557)
 
 The ML-DSA-65 signature transform klass.
 
@@ -536,7 +530,7 @@ The ML-DSA-65 signature transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformMLDSA87GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L572)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L565)
 
 The ML-DSA-87 signature transform klass.
 
@@ -546,7 +540,7 @@ The ML-DSA-87 signature transform klass.
 
 *Defined as:* `xmlSecGnuTLSKeyDataEdDSAGetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L588)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L581)
 
 The EdDSA key klass (Ed25519 and Ed448).
 
@@ -556,7 +550,7 @@ The EdDSA key klass (Ed25519 and Ed448).
 
 *Defined as:* `xmlSecGnuTLSTransformEdDSAEd25519GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L600)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L593)
 
 The EdDSA-Ed25519 signature transform klass.
 
@@ -566,7 +560,7 @@ The EdDSA-Ed25519 signature transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformEdDSAEd448GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L608)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L601)
 
 The EdDSA-Ed448 signature transform klass.
 
@@ -576,7 +570,7 @@ The EdDSA-Ed448 signature transform klass.
 
 *Defined as:* `xmlSecGnuTLSKeyDataXdhGetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L624)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L617)
 
 The XDH key klass (X25519 and X448).
 
@@ -586,7 +580,7 @@ The XDH key klass (X25519 and X448).
 
 *Defined as:* `xmlSecGnuTLSTransformX25519GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L636)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L629)
 
 The X25519 key agreement transform klass.
 
@@ -596,7 +590,7 @@ The X25519 key agreement transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformX448GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L644)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L637)
 
 The X448 key agreement transform klass.
 
@@ -606,7 +600,7 @@ The X448 key agreement transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformEcdhGetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L660)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L653)
 
 The ECDH-ES key agreement transform klass.
 
@@ -616,7 +610,7 @@ The ECDH-ES key agreement transform klass.
 
 *Defined as:* `xmlSecGnuTLSKeyDataConcatKdfGetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L676)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L669)
 
 The ConcatKDF key klass.
 
@@ -626,7 +620,7 @@ The ConcatKDF key klass.
 
 *Defined as:* `xmlSecGnuTLSTransformConcatKdfGetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L686)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L679)
 
 The ConcatKDF key derivation transform klass.
 
@@ -636,7 +630,7 @@ The ConcatKDF key derivation transform klass.
 
 *Defined as:* `xmlSecGnuTLSKeyDataHmacGetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L702)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L695)
 
 The HMAC key klass.
 
@@ -646,7 +640,7 @@ The HMAC key klass.
 
 *Defined as:* `xmlSecGnuTLSTransformHmacSha1GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L713)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L706)
 
 The HMAC with SHA1 signature transform klass.
 
@@ -656,7 +650,7 @@ The HMAC with SHA1 signature transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformHmacSha224GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L722)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L715)
 
 The HMAC with SHA2-224 signature transform klass.
 
@@ -666,7 +660,7 @@ The HMAC with SHA2-224 signature transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformHmacSha256GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L731)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L724)
 
 The HMAC with SHA2-256 signature transform klass.
 
@@ -676,7 +670,7 @@ The HMAC with SHA2-256 signature transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformHmacSha384GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L740)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L733)
 
 The HMAC with SHA2-384 signature transform klass.
 
@@ -686,7 +680,7 @@ The HMAC with SHA2-384 signature transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformHmacSha512GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L749)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L742)
 
 The HMAC with SHA2-512 signature transform klass.
 
@@ -696,7 +690,7 @@ The HMAC with SHA2-512 signature transform klass.
 
 *Defined as:* `xmlSecGnuTLSKeyDataPbkdf2GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L767)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L760)
 
 The PBKDF2 key klass.
 
@@ -706,7 +700,7 @@ The PBKDF2 key klass.
 
 *Defined as:* `xmlSecGnuTLSTransformPbkdf2GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L777)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L770)
 
 The PBKDF2 key derivation transform klass.
 
@@ -716,7 +710,7 @@ The PBKDF2 key derivation transform klass.
 
 *Defined as:* `xmlSecGnuTLSKeyDataHkdfGetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L793)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L786)
 
 The HKDF key klass.
 
@@ -726,7 +720,7 @@ The HKDF key klass.
 
 *Defined as:* `xmlSecGnuTLSTransformHkdfGetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L803)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L796)
 
 The HKDF key derivation transform klass.
 
@@ -736,7 +730,7 @@ The HKDF key derivation transform klass.
 
 *Defined as:* `xmlSecGnuTLSKeyDataRsaGetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L819)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L812)
 
 The RSA key klass.
 
@@ -746,7 +740,7 @@ The RSA key klass.
 
 *Defined as:* `xmlSecGnuTLSTransformRsaSha1GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L833)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L826)
 
 The RSA-SHA1 signature transform klass.
 
@@ -756,7 +750,7 @@ The RSA-SHA1 signature transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformRsaSha224GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L842)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L835)
 
 The RSA-SHA2-224 signature transform klass.
 
@@ -766,7 +760,7 @@ The RSA-SHA2-224 signature transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformRsaSha256GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L851)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L844)
 
 The RSA-SHA2-256 signature transform klass.
 
@@ -776,7 +770,7 @@ The RSA-SHA2-256 signature transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformRsaSha384GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L860)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L853)
 
 The RSA-SHA2-384 signature transform klass.
 
@@ -786,7 +780,7 @@ The RSA-SHA2-384 signature transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformRsaSha512GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L869)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L862)
 
 The RSA-SHA2-512 signature transform klass.
 
@@ -796,7 +790,7 @@ The RSA-SHA2-512 signature transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformRsaPssSha256GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L879)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L872)
 
 The RSA-PSS-SHA2-256 signature transform klass.
 
@@ -806,7 +800,7 @@ The RSA-PSS-SHA2-256 signature transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformRsaPssSha384GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L888)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L881)
 
 The RSA-PSS-SHA2-384 signature transform klass.
 
@@ -816,7 +810,7 @@ The RSA-PSS-SHA2-384 signature transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformRsaPssSha512GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L897)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L890)
 
 The RSA-PSS-SHA2-512 signature transform klass.
 
@@ -826,7 +820,7 @@ The RSA-PSS-SHA2-512 signature transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformRsaPkcs1GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L906)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L899)
 
 The RSA PKCS1 key transport transform klass.
 
@@ -836,7 +830,7 @@ The RSA PKCS1 key transport transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformSha1GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L923)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L916)
 
 The SHA1 digest transform klass.
 
@@ -846,7 +840,7 @@ The SHA1 digest transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformSha224GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L932)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L925)
 
 The SHA2-224 digest transform klass.
 
@@ -856,7 +850,7 @@ The SHA2-224 digest transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformSha256GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L941)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L934)
 
 The SHA2-256 digest transform klass.
 
@@ -866,7 +860,7 @@ The SHA2-256 digest transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformSha384GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L950)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L943)
 
 The SHA2-384 digest transform klass.
 
@@ -876,7 +870,7 @@ The SHA2-384 digest transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformSha512GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L959)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L952)
 
 The SHA2-512 digest transform klass.
 
@@ -886,7 +880,7 @@ The SHA2-512 digest transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformSha3_224GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L969)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L962)
 
 The SHA3-224 digest transform klass.
 
@@ -896,7 +890,7 @@ The SHA3-224 digest transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformSha3_256GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L976)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L969)
 
 The SHA3-256 digest transform klass.
 
@@ -906,7 +900,7 @@ The SHA3-256 digest transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformSha3_384GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L983)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L976)
 
 The SHA3-384 digest transform klass.
 
@@ -916,7 +910,7 @@ The SHA3-384 digest transform klass.
 
 *Defined as:* `xmlSecGnuTLSTransformSha3_512GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L990)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L983)
 
 The SHA3-512 digest transform klass.
 
@@ -926,7 +920,7 @@ The SHA3-512 digest transform klass.
 
 *Defined as:* `xmlSecGnuTLSKeyDataDEREncodedKeyValueGetKlass()`
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L999)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L992)
 
 The GnuTLS DEREncodedKeyValue data klass.
 
@@ -940,7 +934,7 @@ The GnuTLS DEREncodedKeyValue data klass.
 xmlSecCryptoDLFunctionsPtr xmlSecCryptoGetFunctions_gnutls(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L40)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L33)
 
 Gets the pointer to xmlsec-gnutls functions table.
 
@@ -954,11 +948,11 @@ Gets the pointer to xmlsec-gnutls functions table.
 int xmlSecGnuTLSInit(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L47)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L40)
 
 Initializes the GnuTLS crypto engine.
 
-XMLSec library specific crypto engine initialization.
+XMLSec library specific crypto engine initialization. 
 
 **Returns:** 0 on success or a negative value otherwise.
 
@@ -970,7 +964,7 @@ XMLSec library specific crypto engine initialization.
 int xmlSecGnuTLSShutdown(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L48)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L41)
 
 XMLSec library specific crypto engine shutdown.
 
@@ -984,11 +978,11 @@ XMLSec library specific crypto engine shutdown.
 int xmlSecGnuTLSKeysMngrInit(xmlSecKeysMngrPtr mngr);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L50)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L43)
 
 Adds GnuTLS specific key data stores.
 
-Adds GnuTLS specific key data stores in keys manager.
+Adds GnuTLS specific key data stores in keys manager. 
 
 **Parameters:**
 
@@ -1005,11 +999,11 @@ Adds GnuTLS specific key data stores in keys manager.
 int xmlSecGnuTLSGenerateRandom(xmlSecBufferPtr buffer, xmlSecSize size);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L51)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L44)
 
 Generates random bytes into `buffer`.
 
-Generates `size` random bytes and puts result in `buffer`.
+Generates `size` random bytes and puts result in `buffer`. 
 
 **Parameters:**
 
@@ -1027,7 +1021,7 @@ Generates `size` random bytes and puts result in `buffer`.
 xmlSecKeyPtr xmlSecGnuTLSAsymmetricKeyCreatePub(gnutls_pubkey_t pubkey);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L62)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L55)
 
 Creates XMLSec key from GnuTLS public key.
 
@@ -1046,7 +1040,7 @@ Creates XMLSec key from GnuTLS public key.
 xmlSecKeyPtr xmlSecGnuTLSAsymmetricKeyCreatePriv(gnutls_privkey_t privkey);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L63)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L56)
 
 Creates XMLSec key from GnuTLS private key.
 
@@ -1065,7 +1059,7 @@ Creates XMLSec key from GnuTLS private key.
 gnutls_pubkey_t xmlSecGnuTLSAsymmetricKeyGetPub(xmlSecKeyPtr key);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L65)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L58)
 
 Gets GnuTLS public key from an XMLSec `key`.
 
@@ -1084,7 +1078,7 @@ Gets GnuTLS public key from an XMLSec `key`.
 gnutls_privkey_t xmlSecGnuTLSAsymmetricKeyGetPriv(xmlSecKeyPtr key);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L66)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L59)
 
 Gets GnuTLS private key from an XMLSec `key`.
 
@@ -1103,14 +1097,14 @@ Gets GnuTLS private key from an XMLSec `key`.
 xmlSecKeyPtr xmlSecGCryptAsymetricKeyCreatePub(gnutls_pubkey_t pubkey);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L74)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L67)
 
 Creates XMLSec key from GnuTLS public key `pubkey` (deprecated).
 
 **Returns:** pointer to created key or NULL on error.
 Creates XMLSec key from GnuTLS public key `pubkey` (deprecated).
 
-Creates XMLSec key from GnuTLS public key (deprecated, use `xmlSecGnuTLSAsymmetricKeyCreatePub()` instead).
+Creates XMLSec key from GnuTLS public key (deprecated, use `xmlSecGnuTLSAsymmetricKeyCreatePub()` instead). 
 
 **Parameters:**
 
@@ -1127,14 +1121,14 @@ Creates XMLSec key from GnuTLS public key (deprecated, use `xmlSecGnuTLSAsymmetr
 xmlSecKeyPtr xmlSecGCryptAsymetricKeyCreatePriv(gnutls_privkey_t privkey);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L76)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L69)
 
 Creates XMLSec key from GnuTLS private key `privkey` (deprecated).
 
 **Returns:** pointer to created key or NULL on error.
 Creates XMLSec key from GnuTLS private key `privkey` (deprecated).
 
-Creates XMLSec key from GnuTLS private key (deprecated, use `xmlSecGnuTLSAsymmetricKeyCreatePriv()` instead).
+Creates XMLSec key from GnuTLS private key (deprecated, use `xmlSecGnuTLSAsymmetricKeyCreatePriv()` instead). 
 
 **Parameters:**
 
@@ -1151,14 +1145,14 @@ Creates XMLSec key from GnuTLS private key (deprecated, use `xmlSecGnuTLSAsymmet
 gnutls_pubkey_t xmlSecGCryptAsymetricKeyGetPub(xmlSecKeyPtr key);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L79)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L72)
 
 Gets GnuTLS public key from XMLSec `key` (deprecated).
 
 **Returns:** GnuTLS public key or NULL on error.
 Gets GnuTLS public key from XMLSec `key` (deprecated).
 
-Gets GnuTLS public key from an XMLSec `key` (deprecated, use `xmlSecGnuTLSAsymmetricKeyGetPub()` instead).
+Gets GnuTLS public key from an XMLSec `key` (deprecated, use `xmlSecGnuTLSAsymmetricKeyGetPub()` instead). 
 
 **Parameters:**
 
@@ -1175,14 +1169,14 @@ Gets GnuTLS public key from an XMLSec `key` (deprecated, use `xmlSecGnuTLSAsymme
 gnutls_privkey_t xmlSecGCryptAsymetricKeyGetPriv(xmlSecKeyPtr key);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L81)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L74)
 
 Gets GnuTLS private key from XMLSec `key` (deprecated).
 
 **Returns:** GnuTLS private key or NULL on error.
 Gets GnuTLS private key from XMLSec `key` (deprecated).
 
-Gets GnuTLS private key from an XMLSec `key` (deprecated, use `xmlSecGnuTLSAsymmetricKeyGetPriv()` instead).
+Gets GnuTLS private key from an XMLSec `key` (deprecated, use `xmlSecGnuTLSAsymmetricKeyGetPriv()` instead). 
 
 **Parameters:**
 
@@ -1199,7 +1193,7 @@ Gets GnuTLS private key from an XMLSec `key` (deprecated, use `xmlSecGnuTLSAsymm
 xmlSecKeyDataId xmlSecGnuTLSKeyDataAesGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L94)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L87)
 
 The AES key data klass.
 
@@ -1213,7 +1207,7 @@ The AES key data klass.
 int xmlSecGnuTLSKeyDataAesSet(xmlSecKeyDataPtr data, const xmlSecByte *buf, xmlSecSize bufSize);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L95)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L88)
 
 Sets the value of AES key data.
 
@@ -1234,7 +1228,7 @@ Sets the value of AES key data.
 xmlSecTransformId xmlSecGnuTLSTransformAes128CbcGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L103)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L96)
 
 AES 128 CBC encryption transform klass.
 
@@ -1248,7 +1242,7 @@ AES 128 CBC encryption transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformAes192CbcGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L110)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L103)
 
 AES 192 CBC encryption transform klass.
 
@@ -1262,7 +1256,7 @@ AES 192 CBC encryption transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformAes256CbcGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L117)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L110)
 
 AES 256 CBC encryption transform klass.
 
@@ -1276,7 +1270,7 @@ AES 256 CBC encryption transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformAes128GcmGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L125)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L118)
 
 AES 128 GCM encryption transform klass.
 
@@ -1290,7 +1284,7 @@ AES 128 GCM encryption transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformAes192GcmGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L132)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L125)
 
 AES 192 GCM encryption transform klass.
 
@@ -1304,7 +1298,7 @@ AES 192 GCM encryption transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformAes256GcmGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L139)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L132)
 
 AES 256 GCM encryption transform klass.
 
@@ -1318,7 +1312,7 @@ AES 256 GCM encryption transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformKWAes128GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L147)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L140)
 
 The AES-128 key wrapper transform klass.
 
@@ -1332,7 +1326,7 @@ The AES-128 key wrapper transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformKWAes192GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L154)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L147)
 
 The AES-192 key wrapper transform klass.
 
@@ -1346,7 +1340,7 @@ The AES-192 key wrapper transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformKWAes256GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L161)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L154)
 
 The AES-256 key wrapper transform klass.
 
@@ -1360,7 +1354,7 @@ The AES-256 key wrapper transform klass.
 xmlSecKeyDataId xmlSecGnuTLSKeyDataChaCha20GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L177)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L170)
 
 The ChaCha20 key data klass.
 
@@ -1374,7 +1368,7 @@ The ChaCha20 key data klass.
 int xmlSecGnuTLSKeyDataChaCha20Set(xmlSecKeyDataPtr data, const xmlSecByte *buf, xmlSecSize bufSize);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L178)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L171)
 
 Sets the value of ChaCha20 key data.
 
@@ -1395,7 +1389,7 @@ Sets the value of ChaCha20 key data.
 xmlSecTransformId xmlSecGnuTLSTransformChaCha20GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L187)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L180)
 
 ChaCha20 stream cipher transform.
 
@@ -1409,7 +1403,7 @@ ChaCha20 stream cipher transform.
 xmlSecTransformId xmlSecGnuTLSTransformChaCha20Poly1305GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L194)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L187)
 
 ChaCha20-Poly1305 AEAD encryption transform klass.
 
@@ -1423,7 +1417,7 @@ ChaCha20-Poly1305 AEAD encryption transform klass.
 xmlSecKeyDataId xmlSecGnuTLSKeyDataDesGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L209)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L202)
 
 The DES key data klass.
 
@@ -1437,7 +1431,7 @@ The DES key data klass.
 int xmlSecGnuTLSKeyDataDesSet(xmlSecKeyDataPtr data, const xmlSecByte *buf, xmlSecSize bufSize);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L210)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L203)
 
 Sets the value of DES key data.
 
@@ -1458,7 +1452,7 @@ Sets the value of DES key data.
 xmlSecTransformId xmlSecGnuTLSTransformDes3CbcGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L219)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L212)
 
 Triple DES CBC encryption transform klass.
 
@@ -1472,7 +1466,7 @@ Triple DES CBC encryption transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformKWDes3GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L226)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L219)
 
 The Triple DES key wrapper transform klass.
 
@@ -1486,7 +1480,7 @@ The Triple DES key wrapper transform klass.
 xmlSecKeyDataId xmlSecGnuTLSKeyDataCamelliaGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L241)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L234)
 
 The Camellia key data klass.
 
@@ -1500,7 +1494,7 @@ The Camellia key data klass.
 int xmlSecGnuTLSKeyDataCamelliaSet(xmlSecKeyDataPtr data, const xmlSecByte *buf, xmlSecSize bufSize);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L242)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L235)
 
 Sets the value of Camellia key data.
 
@@ -1521,7 +1515,7 @@ Sets the value of Camellia key data.
 xmlSecTransformId xmlSecGnuTLSTransformCamellia128CbcGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L251)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L244)
 
 Camellia 128 CBC encryption transform klass.
 
@@ -1535,7 +1529,7 @@ Camellia 128 CBC encryption transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformCamellia192CbcGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L258)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L251)
 
 Camellia 192 CBC encryption transform klass.
 
@@ -1549,7 +1543,7 @@ Camellia 192 CBC encryption transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformCamellia256CbcGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L265)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L258)
 
 Camellia 256 CBC encryption transform klass.
 
@@ -1563,7 +1557,7 @@ Camellia 256 CBC encryption transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformKWCamellia128GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L272)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L265)
 
 The Camellia-128 key wrapper transform klass.
 
@@ -1577,7 +1571,7 @@ The Camellia-128 key wrapper transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformKWCamellia192GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L279)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L272)
 
 The Camellia-192 key wrapper transform klass.
 
@@ -1591,7 +1585,7 @@ The Camellia-192 key wrapper transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformKWCamellia256GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L286)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L279)
 
 The Camellia-256 key wrapper transform klass.
 
@@ -1605,7 +1599,7 @@ The Camellia-256 key wrapper transform klass.
 xmlSecKeyDataId xmlSecGnuTLSKeyDataDsaGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L302)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L295)
 
 The DSA key data klass.
 
@@ -1619,11 +1613,11 @@ The DSA key data klass.
 int xmlSecGnuTLSKeyDataDsaAdoptKey(xmlSecKeyDataPtr data, gnutls_pubkey_t pubkey, gnutls_privkey_t privkey);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L303)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L296)
 
 Sets the value of DSA key data.
 
-Sets the value of DSA key data. The `pubkey` and `privkey` will be owned by the `data` on success.
+Sets the value of DSA key data. The `pubkey` and `privkey` will be owned by the `data` on success. 
 
 **Parameters:**
 
@@ -1642,7 +1636,7 @@ Sets the value of DSA key data. The `pubkey` and `privkey` will be owned by the 
 gnutls_pubkey_t xmlSecGnuTLSKeyDataDsaGetPublicKey(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L306)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L299)
 
 Gets the GnuTLS DSA public key from DSA key data.
 
@@ -1661,7 +1655,7 @@ Gets the GnuTLS DSA public key from DSA key data.
 gnutls_privkey_t xmlSecGnuTLSKeyDataDsaGetPrivateKey(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L307)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L300)
 
 Gets the GnuTLS DSA private key from DSA key data.
 
@@ -1680,7 +1674,7 @@ Gets the GnuTLS DSA private key from DSA key data.
 xmlSecTransformId xmlSecGnuTLSTransformDsaSha1GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L315)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L308)
 
 The DSA-SHA1 signature transform klass.
 
@@ -1694,7 +1688,7 @@ The DSA-SHA1 signature transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformDsaSha256GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L324)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L317)
 
 The DSA-SHA2-256 signature transform klass.
 
@@ -1708,7 +1702,7 @@ The DSA-SHA2-256 signature transform klass.
 xmlSecKeyDataId xmlSecGnuTLSKeyDataEcGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L341)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L334)
 
 The GnuTLS EC key data klass.
 
@@ -1722,11 +1716,11 @@ The GnuTLS EC key data klass.
 int xmlSecGnuTLSKeyDataEcAdoptKey(xmlSecKeyDataPtr data, gnutls_pubkey_t pubkey, gnutls_privkey_t privkey);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L342)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L335)
 
 Sets the value of EC key data.
 
-Sets the value of EC key data. The `pubkey` and `privkey` will be owned by the `data` on success.
+Sets the value of EC key data. The `pubkey` and `privkey` will be owned by the `data` on success. 
 
 **Parameters:**
 
@@ -1745,7 +1739,7 @@ Sets the value of EC key data. The `pubkey` and `privkey` will be owned by the `
 gnutls_pubkey_t xmlSecGnuTLSKeyDataEcGetPublicKey(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L345)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L338)
 
 Gets the GnuTLS EC public key from EC key data.
 
@@ -1764,7 +1758,7 @@ Gets the GnuTLS EC public key from EC key data.
 gnutls_privkey_t xmlSecGnuTLSKeyDataEcGetPrivateKey(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L346)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L339)
 
 Gets the GnuTLS EC private key from EC key data.
 
@@ -1783,7 +1777,7 @@ Gets the GnuTLS EC private key from EC key data.
 xmlSecTransformId xmlSecGnuTLSTransformEcdsaSha1GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L354)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L347)
 
 The ECDSA-SHA1 signature transform klass.
 
@@ -1797,7 +1791,7 @@ The ECDSA-SHA1 signature transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformEcdsaSha224GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L363)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L356)
 
 The ECDSA-SHA2-224 signature transform klass.
 
@@ -1811,7 +1805,7 @@ The ECDSA-SHA2-224 signature transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformEcdsaSha256GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L372)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L365)
 
 The ECDSA-SHA2-256 signature transform klass.
 
@@ -1825,7 +1819,7 @@ The ECDSA-SHA2-256 signature transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformEcdsaSha384GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L381)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L374)
 
 The ECDSA-SHA2-384 signature transform klass.
 
@@ -1839,7 +1833,7 @@ The ECDSA-SHA2-384 signature transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformEcdsaSha512GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L390)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L383)
 
 The ECDSA-SHA2-512 signature transform klass.
 
@@ -1853,7 +1847,7 @@ The ECDSA-SHA2-512 signature transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformEcdsaSha3_224GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L400)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L393)
 
 The ECDSA-SHA3-224 signature transform klass.
 
@@ -1867,7 +1861,7 @@ The ECDSA-SHA3-224 signature transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformEcdsaSha3_256GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L407)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L400)
 
 The ECDSA-SHA3-256 signature transform klass.
 
@@ -1881,7 +1875,7 @@ The ECDSA-SHA3-256 signature transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformEcdsaSha3_384GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L414)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L407)
 
 The ECDSA-SHA3-384 signature transform klass.
 
@@ -1895,7 +1889,7 @@ The ECDSA-SHA3-384 signature transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformEcdsaSha3_512GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L421)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L414)
 
 The ECDSA-SHA3-512 signature transform klass.
 
@@ -1909,7 +1903,7 @@ The ECDSA-SHA3-512 signature transform klass.
 xmlSecKeyDataId xmlSecGnuTLSKeyDataGost2001GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L438)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L431)
 
 The GnuTLS GOST 2001 key data klass.
 
@@ -1923,11 +1917,11 @@ The GnuTLS GOST 2001 key data klass.
 int xmlSecGnuTLSKeyDataGost2001AdoptKey(xmlSecKeyDataPtr data, gnutls_pubkey_t pubkey, gnutls_privkey_t privkey);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L439)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L432)
 
 Sets the value of GOST 2001 key data.
 
-Sets the value of GOST 2001 key data. The `pubkey` and `privkey` will be owned by the `data` on success.
+Sets the value of GOST 2001 key data. The `pubkey` and `privkey` will be owned by the `data` on success. 
 
 **Parameters:**
 
@@ -1946,11 +1940,11 @@ Sets the value of GOST 2001 key data. The `pubkey` and `privkey` will be owned b
 gnutls_pubkey_t xmlSecGnuTLSKeyDataGost2001GetPublicKey(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L442)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L435)
 
 Gets the GOST 2001 public key from key data.
 
-Gets the GnuTLS GOST 2001 public key from GOST 2001 key data.
+Gets the GnuTLS GOST 2001 public key from GOST 2001 key data. 
 
 **Parameters:**
 
@@ -1967,11 +1961,11 @@ Gets the GnuTLS GOST 2001 public key from GOST 2001 key data.
 gnutls_privkey_t xmlSecGnuTLSKeyDataGost2001GetPrivateKey(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L443)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L436)
 
 Gets the GOST 2001 private key from key data.
 
-Gets the GnuTLS GOST 2001 private key from GOST 2001 key data.
+Gets the GnuTLS GOST 2001 private key from GOST 2001 key data. 
 
 **Parameters:**
 
@@ -1988,7 +1982,7 @@ Gets the GnuTLS GOST 2001 private key from GOST 2001 key data.
 xmlSecTransformId xmlSecGnuTLSTransformGostR3411_94GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L450)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L443)
 
 GOSTR3411_94 digest transform klass.
 
@@ -2002,11 +1996,11 @@ GOSTR3411_94 digest transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformGost2001GostR3411_94GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L458)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L451)
 
 GOST2001 GOSTR3411_94 signature transform klass.
 
-The GOST2001 GOSTR3411_94 signature transform klass.
+The GOST2001 GOSTR3411_94 signature transform klass. 
 
 **Returns:** GOST2001 GOSTR3411_94 signature transform klass.
 
@@ -2018,7 +2012,7 @@ The GOST2001 GOSTR3411_94 signature transform klass.
 xmlSecKeyDataId xmlSecGnuTLSKeyDataGost2012_256GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L474)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L467)
 
 The GnuTLS GOST 2012 (256 bits) key data klass.
 
@@ -2032,11 +2026,11 @@ The GnuTLS GOST 2012 (256 bits) key data klass.
 int xmlSecGnuTLSKeyDataGost2012_256AdoptKey(xmlSecKeyDataPtr data, gnutls_pubkey_t pubkey, gnutls_privkey_t privkey);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L475)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L468)
 
 Sets the value of GOST 2012 (256 bits) key data.
 
-Sets the value of GOST 2012 (256 bits) key data. The `pubkey` and `privkey` will be owned by the `data` on success.
+Sets the value of GOST 2012 (256 bits) key data. The `pubkey` and `privkey` will be owned by the `data` on success. 
 
 **Parameters:**
 
@@ -2055,11 +2049,11 @@ Sets the value of GOST 2012 (256 bits) key data. The `pubkey` and `privkey` will
 gnutls_pubkey_t xmlSecGnuTLSKeyDataGost2012_256GetPublicKey(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L478)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L471)
 
 Gets the GOST 2012 (256 bits) public key.
 
-Gets the GnuTLS GOST 2012 (256 bits) public key from GOST 2012 (256 bits) key data.
+Gets the GnuTLS GOST 2012 (256 bits) public key from GOST 2012 (256 bits) key data. 
 
 **Parameters:**
 
@@ -2076,11 +2070,11 @@ Gets the GnuTLS GOST 2012 (256 bits) public key from GOST 2012 (256 bits) key da
 gnutls_privkey_t xmlSecGnuTLSKeyDataGost2012_256GetPrivateKey(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L479)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L472)
 
 Gets the GOST 2012 (256 bits) private key.
 
-Gets the GnuTLS GOST 2012 (256 bits) private key from GOST 2012 (256 bits) key data.
+Gets the GnuTLS GOST 2012 (256 bits) private key from GOST 2012 (256 bits) key data. 
 
 **Parameters:**
 
@@ -2097,7 +2091,7 @@ Gets the GnuTLS GOST 2012 (256 bits) private key from GOST 2012 (256 bits) key d
 xmlSecKeyDataId xmlSecGnuTLSKeyDataGost2012_512GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L485)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L478)
 
 The GnuTLS GOST 2012 (512 bits) key data klass.
 
@@ -2111,11 +2105,11 @@ The GnuTLS GOST 2012 (512 bits) key data klass.
 int xmlSecGnuTLSKeyDataGost2012_512AdoptKey(xmlSecKeyDataPtr data, gnutls_pubkey_t pubkey, gnutls_privkey_t privkey);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L486)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L479)
 
 Sets the value of GOST 2012 (512 bits) key data.
 
-Sets the value of GOST 2012 (512 bits) key data. The `pubkey` and `privkey` will be owned by the `data` on success.
+Sets the value of GOST 2012 (512 bits) key data. The `pubkey` and `privkey` will be owned by the `data` on success. 
 
 **Parameters:**
 
@@ -2134,11 +2128,11 @@ Sets the value of GOST 2012 (512 bits) key data. The `pubkey` and `privkey` will
 gnutls_pubkey_t xmlSecGnuTLSKeyDataGost2012_512GetPublicKey(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L489)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L482)
 
 Gets the GOST 2012 (512 bits) public key.
 
-Gets the GnuTLS GOST 2012 (512 bits) public key from GOST 2012 (512 bits) key data.
+Gets the GnuTLS GOST 2012 (512 bits) public key from GOST 2012 (512 bits) key data. 
 
 **Parameters:**
 
@@ -2155,11 +2149,11 @@ Gets the GnuTLS GOST 2012 (512 bits) public key from GOST 2012 (512 bits) key da
 gnutls_privkey_t xmlSecGnuTLSKeyDataGost2012_512GetPrivateKey(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L490)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L483)
 
 Gets the GOST 2012 (512 bits) private key.
 
-Gets the GnuTLS GOST 2012 (512 bits) private key from GOST 2012 (512 bits) key data.
+Gets the GnuTLS GOST 2012 (512 bits) private key from GOST 2012 (512 bits) key data. 
 
 **Parameters:**
 
@@ -2176,7 +2170,7 @@ Gets the GnuTLS GOST 2012 (512 bits) private key from GOST 2012 (512 bits) key d
 xmlSecTransformId xmlSecGnuTLSTransformGostR3411_2012_256GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L500)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L493)
 
 GOST R 34.11-2012 256 bit digest transform klass.
 
@@ -2190,7 +2184,7 @@ GOST R 34.11-2012 256 bit digest transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformGostR3411_2012_512GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L509)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L502)
 
 GOST R 34.11-2012 512 bit digest transform klass.
 
@@ -2204,11 +2198,11 @@ GOST R 34.11-2012 512 bit digest transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformGostR3410_2012GostR3411_2012_256GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L518)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L511)
 
 GOST R 34.10-2012 signature klass (256 bit).
 
-The GOST R 34.10-2012 - GOST R 34.11-2012 256 bit signature transform klass.
+The GOST R 34.10-2012 - GOST R 34.11-2012 256 bit signature transform klass. 
 
 **Returns:** GOST R 34.10-2012 - GOST R 34.11-2012 256 bit signature transform klass.
 
@@ -2220,11 +2214,11 @@ The GOST R 34.10-2012 - GOST R 34.11-2012 256 bit signature transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformGostR3410_2012GostR3411_2012_512GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L527)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L520)
 
 GOST R 34.10-2012 signature klass (512 bit).
 
-The GOST R 34.10-2012 - GOST R 34.11-2012 512 bit signature transform klass.
+The GOST R 34.10-2012 - GOST R 34.11-2012 512 bit signature transform klass. 
 
 **Returns:** GOST R 34.10-2012 - GOST R 34.11-2012 512 bit signature transform klass.
 
@@ -2236,7 +2230,7 @@ The GOST R 34.10-2012 - GOST R 34.11-2012 512 bit signature transform klass.
 xmlSecKeyDataId xmlSecGnuTLSKeyDataMLDSAGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L544)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L537)
 
 The GnuTLS ML-DSA key data klass.
 
@@ -2250,11 +2244,11 @@ The GnuTLS ML-DSA key data klass.
 int xmlSecGnuTLSKeyDataMLDSAAdoptKey(xmlSecKeyDataPtr data, gnutls_pubkey_t pubkey, gnutls_privkey_t privkey);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L545)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L538)
 
 Sets the value of ML-DSA key data.
 
-Sets the value of ML-DSA key data. The `pubkey` and `privkey` will be owned by the `data` on success.
+Sets the value of ML-DSA key data. The `pubkey` and `privkey` will be owned by the `data` on success. 
 
 **Parameters:**
 
@@ -2273,11 +2267,11 @@ Sets the value of ML-DSA key data. The `pubkey` and `privkey` will be owned by t
 gnutls_pubkey_t xmlSecGnuTLSKeyDataMLDSAGetPublicKey(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L548)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L541)
 
 Gets the GnuTLS ML-DSA public key.
 
-Gets the GnuTLS ML-DSA public key from ML-DSA key data.
+Gets the GnuTLS ML-DSA public key from ML-DSA key data. 
 
 **Parameters:**
 
@@ -2294,11 +2288,11 @@ Gets the GnuTLS ML-DSA public key from ML-DSA key data.
 gnutls_privkey_t xmlSecGnuTLSKeyDataMLDSAGetPrivateKey(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L549)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L542)
 
 Gets the GnuTLS ML-DSA private key.
 
-Gets the GnuTLS ML-DSA private key from ML-DSA key data.
+Gets the GnuTLS ML-DSA private key from ML-DSA key data. 
 
 **Parameters:**
 
@@ -2315,7 +2309,7 @@ Gets the GnuTLS ML-DSA private key from ML-DSA key data.
 int xmlSecGnuTLSKeyDataMLDSAGetKL(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L550)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L543)
 
 Gets ML-DSA key (k, l) value: 44 corresponds to (4,4),.
 
@@ -2334,7 +2328,7 @@ Gets ML-DSA key (k, l) value: 44 corresponds to (4,4),.
 xmlSecTransformId xmlSecGnuTLSTransformMLDSA44GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L558)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L551)
 
 The ML-DSA-44 signature transform klass.
 
@@ -2348,7 +2342,7 @@ The ML-DSA-44 signature transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformMLDSA65GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L566)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L559)
 
 The ML-DSA-65 signature transform klass.
 
@@ -2362,7 +2356,7 @@ The ML-DSA-65 signature transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformMLDSA87GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L574)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L567)
 
 The ML-DSA-87 signature transform klass.
 
@@ -2376,7 +2370,7 @@ The ML-DSA-87 signature transform klass.
 xmlSecKeyDataId xmlSecGnuTLSKeyDataEdDSAGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L589)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L582)
 
 The GnuTLS EdDSA key data klass.
 
@@ -2390,11 +2384,11 @@ The GnuTLS EdDSA key data klass.
 int xmlSecGnuTLSKeyDataEdDSAAdoptKey(xmlSecKeyDataPtr data, gnutls_pubkey_t pubkey, gnutls_privkey_t privkey);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L590)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L583)
 
 Sets the value of EdDSA key data.
 
-Sets the value of EdDSA key data. The `pubkey` and `privkey` will be owned by the `data` on success.
+Sets the value of EdDSA key data. The `pubkey` and `privkey` will be owned by the `data` on success. 
 
 **Parameters:**
 
@@ -2413,11 +2407,11 @@ Sets the value of EdDSA key data. The `pubkey` and `privkey` will be owned by th
 gnutls_pubkey_t xmlSecGnuTLSKeyDataEdDSAGetPublicKey(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L593)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L586)
 
 Gets the GnuTLS EdDSA public key.
 
-Gets the GnuTLS EdDSA public key from EdDSA key data.
+Gets the GnuTLS EdDSA public key from EdDSA key data. 
 
 **Parameters:**
 
@@ -2434,11 +2428,11 @@ Gets the GnuTLS EdDSA public key from EdDSA key data.
 gnutls_privkey_t xmlSecGnuTLSKeyDataEdDSAGetPrivateKey(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L594)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L587)
 
 Gets the GnuTLS EdDSA private key.
 
-Gets the GnuTLS EdDSA private key from EdDSA key data.
+Gets the GnuTLS EdDSA private key from EdDSA key data. 
 
 **Parameters:**
 
@@ -2455,7 +2449,7 @@ Gets the GnuTLS EdDSA private key from EdDSA key data.
 xmlSecTransformId xmlSecGnuTLSTransformEdDSAEd25519GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L602)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L595)
 
 The EdDSA-Ed25519 signature transform klass.
 
@@ -2469,7 +2463,7 @@ The EdDSA-Ed25519 signature transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformEdDSAEd448GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L610)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L603)
 
 The EdDSA-Ed448 signature transform klass.
 
@@ -2483,7 +2477,7 @@ The EdDSA-Ed448 signature transform klass.
 xmlSecKeyDataId xmlSecGnuTLSKeyDataXdhGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L625)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L618)
 
 The GnuTLS XDH key data klass (X25519 and X448).
 
@@ -2497,11 +2491,11 @@ The GnuTLS XDH key data klass (X25519 and X448).
 int xmlSecGnuTLSKeyDataXdhAdoptKey(xmlSecKeyDataPtr data, gnutls_pubkey_t pubkey, gnutls_privkey_t privkey);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L626)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L619)
 
 Sets the value of XDH key data.
 
-Sets the value of XDH key data. The `pubkey` and `privkey` will be owned by the `data` on success.
+Sets the value of XDH key data. The `pubkey` and `privkey` will be owned by the `data` on success. 
 
 **Parameters:**
 
@@ -2520,7 +2514,7 @@ Sets the value of XDH key data. The `pubkey` and `privkey` will be owned by the 
 gnutls_pubkey_t xmlSecGnuTLSKeyDataXdhGetPublicKey(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L629)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L622)
 
 Gets the GnuTLS XDH public key from XDH key data.
 
@@ -2539,7 +2533,7 @@ Gets the GnuTLS XDH public key from XDH key data.
 gnutls_privkey_t xmlSecGnuTLSKeyDataXdhGetPrivateKey(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L630)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L623)
 
 Gets the GnuTLS XDH private key from XDH key data.
 
@@ -2558,7 +2552,7 @@ Gets the GnuTLS XDH private key from XDH key data.
 xmlSecTransformId xmlSecGnuTLSTransformX25519GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L638)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L631)
 
 The X25519 key agreement transform klass.
 
@@ -2572,7 +2566,7 @@ The X25519 key agreement transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformX448GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L646)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L639)
 
 The X448 key agreement transform klass.
 
@@ -2586,7 +2580,7 @@ The X448 key agreement transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformEcdhGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L662)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L655)
 
 The ECDH-ES key agreement transform klass.
 
@@ -2600,7 +2594,7 @@ The ECDH-ES key agreement transform klass.
 xmlSecKeyDataId xmlSecGnuTLSKeyDataConcatKdfGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L678)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L671)
 
 The ConcatKDF key data klass.
 
@@ -2614,7 +2608,7 @@ The ConcatKDF key data klass.
 int xmlSecGnuTLSKeyDataConcatKdfSet(xmlSecKeyDataPtr data, const xmlSecByte *buf, xmlSecSize bufSize);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L679)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L672)
 
 Sets the value of ConcatKDF key data.
 
@@ -2635,7 +2629,7 @@ Sets the value of ConcatKDF key data.
 xmlSecTransformId xmlSecGnuTLSTransformConcatKdfGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L688)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L681)
 
 The ConcatKDF key derivation transform klass.
 
@@ -2649,7 +2643,7 @@ The ConcatKDF key derivation transform klass.
 xmlSecKeyDataId xmlSecGnuTLSKeyDataHmacGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L704)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L697)
 
 The HMAC key data klass.
 
@@ -2663,7 +2657,7 @@ The HMAC key data klass.
 int xmlSecGnuTLSKeyDataHmacSet(xmlSecKeyDataPtr data, const xmlSecByte *buf, xmlSecSize bufSize);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L705)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L698)
 
 Sets the value of HMAC key data.
 
@@ -2684,7 +2678,7 @@ Sets the value of HMAC key data.
 xmlSecTransformId xmlSecGnuTLSTransformHmacSha1GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L715)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L708)
 
 The HMAC-SHA1 transform klass.
 
@@ -2698,7 +2692,7 @@ The HMAC-SHA1 transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformHmacSha224GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L724)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L717)
 
 The HMAC-SHA224 transform klass.
 
@@ -2712,7 +2706,7 @@ The HMAC-SHA224 transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformHmacSha256GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L733)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L726)
 
 The HMAC-SHA256 transform klass.
 
@@ -2726,7 +2720,7 @@ The HMAC-SHA256 transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformHmacSha384GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L742)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L735)
 
 The HMAC-SHA384 transform klass.
 
@@ -2740,7 +2734,7 @@ The HMAC-SHA384 transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformHmacSha512GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L751)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L744)
 
 The HMAC-SHA512 transform klass.
 
@@ -2754,7 +2748,7 @@ The HMAC-SHA512 transform klass.
 xmlSecKeyDataId xmlSecGnuTLSKeyDataPbkdf2GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L769)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L762)
 
 The PBKDF2 key data klass.
 
@@ -2768,7 +2762,7 @@ The PBKDF2 key data klass.
 int xmlSecGnuTLSKeyDataPbkdf2Set(xmlSecKeyDataPtr data, const xmlSecByte *buf, xmlSecSize bufSize);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L770)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L763)
 
 Sets the value of PBKDF2 key data.
 
@@ -2789,7 +2783,7 @@ Sets the value of PBKDF2 key data.
 xmlSecTransformId xmlSecGnuTLSTransformPbkdf2GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L779)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L772)
 
 The PBKDF2 key derivation transform klass.
 
@@ -2803,7 +2797,7 @@ The PBKDF2 key derivation transform klass.
 xmlSecKeyDataId xmlSecGnuTLSKeyDataHkdfGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L795)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L788)
 
 The HKDF key data klass.
 
@@ -2817,7 +2811,7 @@ The HKDF key data klass.
 int xmlSecGnuTLSKeyDataHkdfSet(xmlSecKeyDataPtr data, const xmlSecByte *buf, xmlSecSize bufSize);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L796)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L789)
 
 Sets the value of HKDF key data.
 
@@ -2838,7 +2832,7 @@ Sets the value of HKDF key data.
 xmlSecTransformId xmlSecGnuTLSTransformHkdfGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L805)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L798)
 
 The HKDF key derivation transform klass.
 
@@ -2852,7 +2846,7 @@ The HKDF key derivation transform klass.
 xmlSecKeyDataId xmlSecGnuTLSKeyDataRsaGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L821)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L814)
 
 The RSA key data klass.
 
@@ -2866,11 +2860,11 @@ The RSA key data klass.
 int xmlSecGnuTLSKeyDataRsaAdoptKey(xmlSecKeyDataPtr data, gnutls_pubkey_t pubkey, gnutls_privkey_t privkey);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L822)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L815)
 
 Sets the value of RSA key data.
 
-Sets the value of RSA key data. The `pubkey` and `privkey` will be owned by the `data` on success.
+Sets the value of RSA key data. The `pubkey` and `privkey` will be owned by the `data` on success. 
 
 **Parameters:**
 
@@ -2889,7 +2883,7 @@ Sets the value of RSA key data. The `pubkey` and `privkey` will be owned by the 
 gnutls_pubkey_t xmlSecGnuTLSKeyDataRsaGetPublicKey(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L825)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L818)
 
 Gets the GnuTLS RSA public key from RSA key data.
 
@@ -2908,7 +2902,7 @@ Gets the GnuTLS RSA public key from RSA key data.
 gnutls_privkey_t xmlSecGnuTLSKeyDataRsaGetPrivateKey(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L826)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L819)
 
 Gets the GnuTLS RSA private key from RSA key data.
 
@@ -2927,7 +2921,7 @@ Gets the GnuTLS RSA private key from RSA key data.
 xmlSecTransformId xmlSecGnuTLSTransformRsaSha1GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L835)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L828)
 
 The RSA-SHA1 signature transform klass.
 
@@ -2941,7 +2935,7 @@ The RSA-SHA1 signature transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformRsaSha224GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L844)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L837)
 
 The RSA-SHA2-224 signature transform klass.
 
@@ -2955,7 +2949,7 @@ The RSA-SHA2-224 signature transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformRsaSha256GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L853)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L846)
 
 The RSA-SHA2-256 signature transform klass.
 
@@ -2969,7 +2963,7 @@ The RSA-SHA2-256 signature transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformRsaSha384GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L862)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L855)
 
 The RSA-SHA2-384 signature transform klass.
 
@@ -2983,7 +2977,7 @@ The RSA-SHA2-384 signature transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformRsaSha512GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L871)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L864)
 
 The RSA-SHA2-512 signature transform klass.
 
@@ -2997,7 +2991,7 @@ The RSA-SHA2-512 signature transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformRsaPssSha256GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L881)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L874)
 
 The RSA-PSS-SHA2-256 signature transform klass.
 
@@ -3011,7 +3005,7 @@ The RSA-PSS-SHA2-256 signature transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformRsaPssSha384GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L890)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L883)
 
 The RSA-PSS-SHA2-384 signature transform klass.
 
@@ -3025,7 +3019,7 @@ The RSA-PSS-SHA2-384 signature transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformRsaPssSha512GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L899)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L892)
 
 The RSA-PSS-SHA2-512 signature transform klass.
 
@@ -3039,7 +3033,7 @@ The RSA-PSS-SHA2-512 signature transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformRsaPkcs1GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L908)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L901)
 
 The RSA-PKCS1 key transport transform klass.
 
@@ -3053,7 +3047,7 @@ The RSA-PKCS1 key transport transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformSha1GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L925)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L918)
 
 SHA-1 digest transform klass.
 
@@ -3067,7 +3061,7 @@ SHA-1 digest transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformSha224GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L934)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L927)
 
 SHA2-224 digest transform klass.
 
@@ -3081,7 +3075,7 @@ SHA2-224 digest transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformSha256GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L943)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L936)
 
 SHA2-256 digest transform klass.
 
@@ -3095,7 +3089,7 @@ SHA2-256 digest transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformSha384GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L952)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L945)
 
 SHA2-384 digest transform klass.
 
@@ -3109,7 +3103,7 @@ SHA2-384 digest transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformSha512GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L961)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L954)
 
 SHA2-512 digest transform klass.
 
@@ -3123,7 +3117,7 @@ SHA2-512 digest transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformSha3_224GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L971)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L964)
 
 SHA3-224 digest transform klass.
 
@@ -3137,7 +3131,7 @@ SHA3-224 digest transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformSha3_256GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L978)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L971)
 
 SHA3-256 digest transform klass.
 
@@ -3151,7 +3145,7 @@ SHA3-256 digest transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformSha3_384GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L985)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L978)
 
 SHA3-384 digest transform klass.
 
@@ -3165,7 +3159,7 @@ SHA3-384 digest transform klass.
 xmlSecTransformId xmlSecGnuTLSTransformSha3_512GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L992)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L985)
 
 SHA3-512 digest transform klass.
 
@@ -3179,7 +3173,7 @@ SHA3-512 digest transform klass.
 xmlSecKeyDataId xmlSecGnuTLSKeyDataDEREncodedKeyValueGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/crypto.h#L1000)
+*Source:* [include/xmlsec/gnutls/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/crypto.h#L993)
 
 The public key algorithm and value are DER-encoded in accordance with the value that would be used in the Subject Public Key Info field of an X.509 certificate, per section 4.1.2.7 of [RFC5280]. The DER-encoded value is then base64-encoded.
 

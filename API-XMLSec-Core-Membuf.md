@@ -6,19 +6,13 @@ In-memory buffer transform for capturing transform output.
 
 Memory buffer transform functions.
 
-XML Security Library ([http://www.aleksey.com/xmlsec](http://www.aleksey.com/xmlsec)).
-
-This is free software; see the Copyright file in the source distribution for precise wording.
-
-Copyright (C) 2002-2026 Aleksey Sanin [aleksey@aleksey.com](mailto:aleksey@aleksey.com). All Rights Reserved.
-
 ## Macros
 
 ### `xmlSecTransformMemBufId`
 
 *Defined as:* `xmlSecTransformMemBufGetKlass()`
 
-*Source:* [include/xmlsec/membuf.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/membuf.h#L37)
+*Source:* [include/xmlsec/membuf.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/membuf.h#L30)
 
 The Memory Buffer transform klass.
 
@@ -32,7 +26,7 @@ The Memory Buffer transform klass.
 xmlSecTransformId xmlSecTransformMemBufGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/membuf.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/membuf.h#L39)
+*Source:* [include/xmlsec/membuf.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/membuf.h#L32)
 
 The memory buffer transform (used to store the data that go through it).
 
@@ -46,7 +40,7 @@ The memory buffer transform (used to store the data that go through it).
 xmlSecBufferPtr xmlSecTransformMemBufGetBuffer(xmlSecTransformPtr transform);
 ```
 
-*Source:* [include/xmlsec/membuf.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/membuf.h#L40)
+*Source:* [include/xmlsec/membuf.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/membuf.h#L33)
 
 Gets the pointer to memory buffer transform buffer.
 

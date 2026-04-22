@@ -6,19 +6,13 @@ Library initialisation, shutdown, configuration, and other helper functions and 
 
 Utility functions. Various utility functions.
 
-XML Security Library ([http://www.aleksey.com/xmlsec](http://www.aleksey.com/xmlsec)).
-
-This is free software; see the Copyright file in the source distribution for precise wording.
-
-Copyright (C) 2002-2026 Aleksey Sanin [aleksey@aleksey.com](mailto:aleksey@aleksey.com). All Rights Reserved.
-
 ## Macros
 
 ### `XMLSEC_DEPRECATED`
 
 *Defined as:* `__attribute__((deprecated))`
 
-*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmlsec.h#L39)
+*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/xmlsec.h#L32)
 
 Marks function as deprecated.
 
@@ -28,7 +22,7 @@ Marks function as deprecated.
 
 *Defined as:* `"%zu"`
 
-*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmlsec.h#L73)
+*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/xmlsec.h#L66)
 
 The printf format specifier for size_t.
 
@@ -40,7 +34,7 @@ The only reason we need this is that MinGW doesn't recognize "%zu" despite the f
 
 *Defined as:* `((xmlSecSize)0)`
 
-*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmlsec.h#L84)
+*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/xmlsec.h#L77)
 
 The minimum value of `xmlSecSize` (0).
 
@@ -50,7 +44,7 @@ The minimum value of `xmlSecSize` (0).
 
 *Defined as:* `SIZE_MAX`
 
-*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmlsec.h#L88)
+*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/xmlsec.h#L81)
 
 The maximum value of `xmlSecSize`.
 
@@ -60,7 +54,7 @@ The maximum value of `xmlSecSize`.
 
 *Defined as:* `XMLSEC_SIZE_T_FMT`
 
-*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmlsec.h#L92)
+*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/xmlsec.h#L85)
 
 The printf format specifier for `xmlSecSize`.
 
@@ -70,7 +64,7 @@ The printf format specifier for `xmlSecSize`.
 
 *Defined as:* `xmlSecCheckVersionExt(XMLSEC_VERSION_MAJOR, XMLSEC_VERSION_MINOR, XMLSEC_VERSION_SUBMINOR, xmlSecCheckVersionExactMatch)`
 
-*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmlsec.h#L141)
+*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/xmlsec.h#L134)
 
 Checks if loaded library version exactly matches.
 
@@ -82,7 +76,7 @@ Macro. Returns 1 if the loaded xmlsec library version exactly matches the one us
 
 *Defined as:* `xmlSecCheckVersionExt(XMLSEC_VERSION_MAJOR, XMLSEC_VERSION_MINOR, XMLSEC_VERSION_SUBMINOR, xmlSecCheckVersionABICompatible)`
 
-*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmlsec.h#L150)
+*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/xmlsec.h#L143)
 
 Checks if loaded library version is ABI compatible.
 
@@ -98,7 +92,7 @@ Macro. Returns 1 if the loaded xmlsec library version ABI compatible with the on
 typedef void* xmlSecPtr;
 ```
 
-*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmlsec.h#L60)
+*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/xmlsec.h#L53)
 
 Void pointer.
 
@@ -110,7 +104,7 @@ Void pointer.
 typedef size_t xmlSecSize;
 ```
 
-*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmlsec.h#L79)
+*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/xmlsec.h#L72)
 
 Size of something.
 
@@ -122,7 +116,7 @@ Size of something.
 typedef unsigned char xmlSecByte;
 ```
 
-*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmlsec.h#L97)
+*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/xmlsec.h#L90)
 
 One byte.
 
@@ -132,7 +126,7 @@ One byte.
 
 ### `xmlSecCheckVersionMode`
 
-*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmlsec.h#L156)
+*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/xmlsec.h#L149)
 
 The xmlsec library version mode.
 
@@ -151,7 +145,7 @@ The xmlsec library version mode.
 int xmlSecInit(void);
 ```
 
-*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmlsec.h#L121)
+*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/xmlsec.h#L114)
 
 Initializes XML Security Library.
 
@@ -167,7 +161,7 @@ Initializes XML Security Library. The depended libraries (LibXML and LibXSLT) mu
 int xmlSecShutdown(void);
 ```
 
-*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmlsec.h#L122)
+*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/xmlsec.h#L115)
 
 Clean ups the XML Security Library.
 
@@ -181,7 +175,7 @@ Clean ups the XML Security Library.
 const xmlChar * xmlSecGetDefaultCrypto(void);
 ```
 
-*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmlsec.h#L123)
+*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/xmlsec.h#L116)
 
 Gets the default crypto engine for the XML Security Library.
 
@@ -197,7 +191,7 @@ Gets the default crypto engine ("openssl", "nss", etc.) for the XML Security Lib
 void xmlSecSetExternalEntityLoader(xmlExternalEntityLoader entityLoader);
 ```
 
-*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmlsec.h#L125)
+*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/xmlsec.h#L118)
 
 Wrapper for xmlSetExternalEntityLoader.
 
@@ -213,7 +207,7 @@ Wrapper for xmlSetExternalEntityLoader.
 xmlSecSize xmlSecStrlen(const xmlChar *str);
 ```
 
-*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmlsec.h#L126)
+*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/xmlsec.h#L119)
 
 Calculates the length of the string.
 
@@ -232,7 +226,7 @@ Calculates the length of the string.
 int xmlSecCheckVersionExt(int major, int minor, int subminor, xmlSecCheckVersionMode mode);
 ```
 
-*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/xmlsec.h#L161)
+*Source:* [include/xmlsec/xmlsec.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/xmlsec.h#L154)
 
 Checks if the loaded version of xmlsec library could be used.
 

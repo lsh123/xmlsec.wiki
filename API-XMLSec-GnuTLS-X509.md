@@ -10,19 +10,13 @@ X509 certificates support functions for GnuTLS.
 
 X509 certificates implementation for GnuTLS. X509 certificates implementation for GnuTLS.
 
-XML Security Library ([http://www.aleksey.com/xmlsec](http://www.aleksey.com/xmlsec)).
-
-This is free software; see the Copyright file in the source distribution for precise wording.
-
-Copyright (C) 2002-2026 Aleksey Sanin [aleksey@aleksey.com](mailto:aleksey@aleksey.com). All Rights Reserved.
-
 ## Macros
 
 ### `xmlSecGnuTLSKeyDataX509Id`
 
 *Defined as:* `xmlSecGnuTLSKeyDataX509GetKlass()`
 
-*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/x509.h#L40)
+*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/x509.h#L33)
 
 The GnuTLS X509 data klass.
 
@@ -32,7 +26,7 @@ The GnuTLS X509 data klass.
 
 *Defined as:* `xmlSecGnuTLSKeyDataRawX509CertGetKlass()`
 
-*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/x509.h#L71)
+*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/x509.h#L64)
 
 The GnuTLS raw X509 certificate klass.
 
@@ -42,7 +36,7 @@ The GnuTLS raw X509 certificate klass.
 
 *Defined as:* `xmlSecGnuTLSX509StoreGetKlass()`
 
-*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/x509.h#L83)
+*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/x509.h#L76)
 
 The GnuTLS X509 store klass.
 
@@ -56,11 +50,11 @@ The GnuTLS X509 store klass.
 xmlSecKeyDataId xmlSecGnuTLSKeyDataX509GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/x509.h#L42)
+*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/x509.h#L35)
 
 The GnuTLS X509 key data klass.
 
-The GnuTLS X509 key data klass ([http://www.w3.org/TR/xmldsig-core/#sec-X509Data](http://www.w3.org/TR/xmldsig-core/#sec-X509Data)).
+The GnuTLS X509 key data klass ([http://www.w3.org/TR/xmldsig-core/#sec-X509Data](http://www.w3.org/TR/xmldsig-core/#sec-X509Data)). 
 
 **Returns:** the X509 data klass.
 
@@ -72,7 +66,7 @@ The GnuTLS X509 key data klass ([http://www.w3.org/TR/xmldsig-core/#sec-X509Data
 gnutls_x509_crt_t xmlSecGnuTLSKeyDataX509GetKeyCert(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/x509.h#L45)
+*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/x509.h#L38)
 
 Gets the certificate from which the key was extracted.
 
@@ -91,7 +85,7 @@ Gets the certificate from which the key was extracted.
 int xmlSecGnuTLSKeyDataX509AdoptKeyCert(xmlSecKeyDataPtr data, gnutls_x509_crt_t cert);
 ```
 
-*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/x509.h#L46)
+*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/x509.h#L39)
 
 Adds certificate to the X509 key data and sets the it as the key's.
 
@@ -111,7 +105,7 @@ certificate in `data`. On success, the `data` owns the cert.
 int xmlSecGnuTLSKeyDataX509AdoptCert(xmlSecKeyDataPtr data, gnutls_x509_crt_t cert);
 ```
 
-*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/x509.h#L49)
+*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/x509.h#L42)
 
 Adds certificate to the X509 key data.
 
@@ -131,7 +125,7 @@ Adds certificate to the X509 key data.
 gnutls_x509_crt_t xmlSecGnuTLSKeyDataX509GetCert(xmlSecKeyDataPtr data, xmlSecSize pos);
 ```
 
-*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/x509.h#L51)
+*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/x509.h#L44)
 
 Gets a certificate from X509 key data.
 
@@ -151,7 +145,7 @@ Gets a certificate from X509 key data.
 xmlSecSize xmlSecGnuTLSKeyDataX509GetCertsSize(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/x509.h#L53)
+*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/x509.h#L46)
 
 Gets the number of certificates in `data`.
 
@@ -170,7 +164,7 @@ Gets the number of certificates in `data`.
 int xmlSecGnuTLSKeyDataX509AdoptCrl(xmlSecKeyDataPtr data, gnutls_x509_crl_t crl);
 ```
 
-*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/x509.h#L55)
+*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/x509.h#L48)
 
 Adds crl to the X509 key data.
 
@@ -190,7 +184,7 @@ Adds crl to the X509 key data.
 gnutls_x509_crl_t xmlSecGnuTLSKeyDataX509GetCrl(xmlSecKeyDataPtr data, xmlSecSize pos);
 ```
 
-*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/x509.h#L57)
+*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/x509.h#L50)
 
 Gets a crl from X509 key data.
 
@@ -210,7 +204,7 @@ Gets a crl from X509 key data.
 xmlSecSize xmlSecGnuTLSKeyDataX509GetCrlsSize(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/x509.h#L59)
+*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/x509.h#L52)
 
 Gets the number of crls in `data`.
 
@@ -229,7 +223,7 @@ Gets the number of crls in `data`.
 xmlSecKeyDataPtr xmlSecGnuTLSX509CertGetKey(gnutls_x509_crt_t cert);
 ```
 
-*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/x509.h#L61)
+*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/x509.h#L54)
 
 Extracts public key from the `cert`.
 
@@ -248,7 +242,7 @@ Extracts public key from the `cert`.
 xmlSecKeyDataId xmlSecGnuTLSKeyDataRawX509CertGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/x509.h#L73)
+*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/x509.h#L66)
 
 The raw X509 certificates key data klass.
 
@@ -262,7 +256,7 @@ The raw X509 certificates key data klass.
 xmlSecKeyDataStoreId xmlSecGnuTLSX509StoreGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/x509.h#L85)
+*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/x509.h#L78)
 
 The GnuTLS X509 certificates key data store klass.
 
@@ -276,7 +270,7 @@ The GnuTLS X509 certificates key data store klass.
 gnutls_x509_crt_t xmlSecGnuTLSX509StoreVerify(xmlSecKeyDataStorePtr store, xmlSecPtrListPtr certs, xmlSecPtrListPtr crls, const xmlSecKeyInfoCtx *keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/x509.h#L87)
+*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/x509.h#L80)
 
 Verifies `certs` list.
 
@@ -298,11 +292,11 @@ Verifies `certs` list.
 int xmlSecGnuTLSX509StoreAdoptCert(xmlSecKeyDataStorePtr store, gnutls_x509_crt_t cert, xmlSecKeyDataType type);
 ```
 
-*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/x509.h#L91)
+*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/x509.h#L84)
 
 Adds cert to the trusted or untrusted store.
 
-Adds trusted (root) or untrusted certificate to the store.
+Adds trusted (root) or untrusted certificate to the store. 
 
 **Parameters:**
 
@@ -321,7 +315,7 @@ Adds trusted (root) or untrusted certificate to the store.
 int xmlSecGnuTLSX509StoreVerifyCrl(xmlSecKeyDataStorePtr store, gnutls_x509_crl_t crl, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/x509.h#L94)
+*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/x509.h#L87)
 
 Verifies `crl` by checking:
 
@@ -345,7 +339,7 @@ Verifies `crl` by checking:
 int xmlSecGnuTLSX509StoreAdoptCrl(xmlSecKeyDataStorePtr store, gnutls_x509_crl_t crl);
 ```
 
-*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/gnutls/x509.h#L97)
+*Source:* [include/xmlsec/gnutls/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/x509.h#L90)
 
 Adds CRL to the store.
 

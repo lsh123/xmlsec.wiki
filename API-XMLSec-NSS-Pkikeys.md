@@ -6,12 +6,6 @@ PKI key-data handling for the NSS back-end.
 
 Private/public keys implementation for NSS.
 
-XML Security Library ([http://www.aleksey.com/xmlsec](http://www.aleksey.com/xmlsec)).
-
-This is free software; see the Copyright file in the source distribution for precise wording.
-
-Copyright (C) 2003-2026 Aleksey Sanin [aleksey@aleksey.com](mailto:aleksey@aleksey.com). All Rights Reserved. Copyright (c) 2003 America Online, Inc. All rights reserved.
-
 ## Functions
 
 ### `xmlSecNssPKIAdoptKey`
@@ -20,7 +14,7 @@ Copyright (C) 2003-2026 Aleksey Sanin [aleksey@aleksey.com](mailto:aleksey@aleks
 xmlSecKeyDataPtr xmlSecNssPKIAdoptKey(SECKEYPrivateKey *privkey, SECKEYPublicKey *pubkey);
 ```
 
-*Source:* [include/xmlsec/nss/pkikeys.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/nss/pkikeys.h#L31)
+*Source:* [include/xmlsec/nss/pkikeys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/pkikeys.h#L23)
 
 Build a KeyData object from the given Private Key and Public.
 
@@ -40,7 +34,7 @@ Key handles.
 SECKEYPublicKey * xmlSecNssPKIKeyDataGetPubKey(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/nss/pkikeys.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/nss/pkikeys.h#L34)
+*Source:* [include/xmlsec/nss/pkikeys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/pkikeys.h#L26)
 
 Gets the Public Key from the key data.
 
@@ -59,7 +53,7 @@ Gets the Public Key from the key data.
 SECKEYPrivateKey * xmlSecNssPKIKeyDataGetPrivKey(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/nss/pkikeys.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/nss/pkikeys.h#L36)
+*Source:* [include/xmlsec/nss/pkikeys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/pkikeys.h#L28)
 
 Gets the Private Key from the key data.
 
@@ -78,7 +72,7 @@ Gets the Private Key from the key data.
 KeyType xmlSecNssPKIKeyDataGetKeyType(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/nss/pkikeys.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/nss/pkikeys.h#L38)
+*Source:* [include/xmlsec/nss/pkikeys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/pkikeys.h#L30)
 
 Gets the Key Type from the key data.
 
@@ -97,11 +91,11 @@ Gets the Key Type from the key data.
 int xmlSecNssPKIKeyDataDuplicate(xmlSecKeyDataPtr dst, xmlSecKeyDataPtr src);
 ```
 
-*Source:* [include/xmlsec/nss/pkikeys.h](https://github.com/lsh123/xmlsec/blob/master/include/xmlsec/nss/pkikeys.h#L40)
+*Source:* [include/xmlsec/nss/pkikeys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/pkikeys.h#L32)
 
 Duplicates the keydata from src to dst.
 
-xmlSecNssPKIKeyDataDuplicate
+xmlSecNssPKIKeyDataDuplicate 
 
 **Parameters:**
 

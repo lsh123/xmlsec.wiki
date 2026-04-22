@@ -1,4 +1,4 @@
-# XML Security Core Library (1.3.10)
+# XML Security Core Library (1.3.11)
 
 **API Group:** `xmlsec_core`
 
@@ -47,9 +47,3 @@ API reference for the xmlsec core library.
 - [XML Templates](API-XMLSec-Core-Templates)
 
 - [XML Tree Utilities](API-XMLSec-Core-Xmltree)
-
-XML Security Library ([http://www.aleksey.com/xmlsec](http://www.aleksey.com/xmlsec)).
-
-This is free software; see the Copyright file in the source distribution for precise wording.
-
-Copyright (C) 2002-2026 Aleksey Sanin [aleksey@aleksey.com](mailto:aleksey@aleksey.com). All Rights Reserved.
