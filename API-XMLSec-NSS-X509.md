@@ -14,7 +14,7 @@ X509 certificates implementation for NSS. X509 certificates implementation for N
 
 *Defined as:* `xmlSecNssKeyDataX509GetKlass()`
 
-*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/x509.h#L29)
+*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/x509.h#L29)
 
 The NSS X509 data klass.
 
@@ -24,7 +24,7 @@ The NSS X509 data klass.
 
 *Defined as:* `xmlSecNssKeyDataRawX509CertGetKlass()`
 
-*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/x509.h#L54)
+*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/x509.h#L54)
 
 The NSS raw X509 certificate klass.
 
@@ -34,7 +34,7 @@ The NSS raw X509 certificate klass.
 
 *Defined as:* `xmlSecNssX509StoreGetKlass()`
 
-*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/x509.h#L61)
+*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/x509.h#L61)
 
 The NSS X509 store klass.
 
@@ -48,7 +48,7 @@ The NSS X509 store klass.
 xmlSecKeyDataId xmlSecNssKeyDataX509GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/x509.h#L31)
+*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/x509.h#L31)
 
 The NSS X509 key data klass.
 
@@ -64,7 +64,7 @@ The NSS X509 key data klass ([http://www.w3.org/TR/xmldsig-core/#sec-X509Data](h
 CERTCertificate * xmlSecNssKeyDataX509GetKeyCert(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/x509.h#L33)
+*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/x509.h#L33)
 
 Gets the certificate from which the key was extracted.
 
@@ -83,7 +83,7 @@ Gets the certificate from which the key was extracted.
 int xmlSecNssKeyDataX509AdoptKeyCert(xmlSecKeyDataPtr data, CERTCertificate *cert);
 ```
 
-*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/x509.h#L34)
+*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/x509.h#L34)
 
 Adds certificate to the X509 key data and sets the it as the key's.
 
@@ -103,7 +103,7 @@ certificate in `data`. On success, the `data` owns the cert.
 int xmlSecNssKeyDataX509AdoptCert(xmlSecKeyDataPtr data, CERTCertificate *cert);
 ```
 
-*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/x509.h#L37)
+*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/x509.h#L37)
 
 Adds certificate to the X509 key data.
 
@@ -123,7 +123,7 @@ Adds certificate to the X509 key data.
 CERTCertificate * xmlSecNssKeyDataX509GetCert(xmlSecKeyDataPtr data, xmlSecSize pos);
 ```
 
-*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/x509.h#L39)
+*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/x509.h#L39)
 
 Gets a certificate from X509 key data.
 
@@ -143,7 +143,7 @@ Gets a certificate from X509 key data.
 xmlSecSize xmlSecNssKeyDataX509GetCertsSize(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/x509.h#L41)
+*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/x509.h#L41)
 
 Gets the number of certificates in `data`.
 
@@ -162,7 +162,7 @@ Gets the number of certificates in `data`.
 int xmlSecNssKeyDataX509AdoptCrl(xmlSecKeyDataPtr data, CERTSignedCrl *crl);
 ```
 
-*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/x509.h#L43)
+*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/x509.h#L43)
 
 Adds CRL to the X509 key data.
 
@@ -182,7 +182,7 @@ Adds CRL to the X509 key data.
 CERTSignedCrl * xmlSecNssKeyDataX509GetCrl(xmlSecKeyDataPtr data, xmlSecSize pos);
 ```
 
-*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/x509.h#L45)
+*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/x509.h#L45)
 
 Gets a CRL from X509 key data.
 
@@ -202,7 +202,7 @@ Gets a CRL from X509 key data.
 xmlSecSize xmlSecNssKeyDataX509GetCrlsSize(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/x509.h#L47)
+*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/x509.h#L47)
 
 Gets the number of CRLs in `data`.
 
@@ -221,7 +221,7 @@ Gets the number of CRLs in `data`.
 xmlSecKeyDataPtr xmlSecNssX509CertGetKey(CERTCertificate *cert);
 ```
 
-*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/x509.h#L48)
+*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/x509.h#L48)
 
 Extracts public key from the `cert`.
 
@@ -240,7 +240,7 @@ Extracts public key from the `cert`.
 xmlSecKeyDataId xmlSecNssKeyDataRawX509CertGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/x509.h#L56)
+*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/x509.h#L56)
 
 The raw X509 certificates key data klass.
 
@@ -254,7 +254,7 @@ The raw X509 certificates key data klass.
 xmlSecKeyDataStoreId xmlSecNssX509StoreGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/x509.h#L63)
+*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/x509.h#L63)
 
 The NSS X509 certificates key data store klass.
 
@@ -268,7 +268,7 @@ The NSS X509 certificates key data store klass.
 CERTCertificate * xmlSecNssX509StoreVerify(xmlSecKeyDataStorePtr store, CERTCertList *certs, xmlSecKeyInfoCtx *keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/x509.h#L66)
+*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/x509.h#L66)
 
 Verifies `certs` list.
 
@@ -289,7 +289,7 @@ Verifies `certs` list.
 int xmlSecNssX509StoreAdoptCert(xmlSecKeyDataStorePtr store, CERTCertificate *cert, xmlSecKeyDataType type);
 ```
 
-*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/x509.h#L69)
+*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/x509.h#L69)
 
 Adds cert to the trusted or untrusted store.
 
@@ -312,7 +312,7 @@ Adds trusted (root) or untrusted certificate to the store.
 int xmlSecNssX509StoreAdoptCrl(xmlSecKeyDataStorePtr store, CERTSignedCrl *crl);
 ```
 
-*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/x509.h#L72)
+*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/x509.h#L72)
 
 Adds CRL to the store.
 
@@ -332,7 +332,7 @@ Adds CRL to the store.
 CERTCertificate * xmlSecNssX509StoreFindCert(xmlSecKeyDataStorePtr store, xmlChar *subjectName, xmlChar *issuerName, xmlChar *issuerSerial, xmlChar *ski, xmlSecKeyInfoCtx *keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/x509.h#L81)
+*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/x509.h#L81)
 
 Searches `store` for a certificate that matches given criteria.
 
@@ -356,7 +356,7 @@ Searches `store` for a certificate that matches given criteria.
 CERTCertificate * xmlSecNssX509StoreFindCert_ex(xmlSecKeyDataStorePtr store, xmlChar *subjectName, xmlChar *issuerName, xmlChar *issuerSerial, xmlSecByte *ski, xmlSecSize skiSize, xmlSecKeyInfoCtx *keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/x509.h#L87)
+*Source:* [include/xmlsec/nss/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/x509.h#L87)
 
 Deprecated. Searches `store` for a certificate that matches given criteria.
 

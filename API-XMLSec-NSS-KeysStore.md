@@ -14,7 +14,7 @@ Nss keys store that uses Simple Keys Store under the hood. Uses the NSS DB as a 
 
 *Defined as:* `xmlSecNssKeysStoreGetKlass()`
 
-*Source:* [include/xmlsec/nss/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/keysstore.h#L26)
+*Source:* [include/xmlsec/nss/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/keysstore.h#L26)
 
 A Nss keys store klass id.
 
@@ -28,7 +28,7 @@ A Nss keys store klass id.
 xmlSecKeyStoreId xmlSecNssKeysStoreGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/keysstore.h#L27)
+*Source:* [include/xmlsec/nss/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/keysstore.h#L27)
 
 The Nss list based keys store klass.
 
@@ -42,7 +42,7 @@ The Nss list based keys store klass.
 int xmlSecNssKeysStoreAdoptKey(xmlSecKeyStorePtr store, xmlSecKeyPtr key);
 ```
 
-*Source:* [include/xmlsec/nss/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/keysstore.h#L28)
+*Source:* [include/xmlsec/nss/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/keysstore.h#L28)
 
 Adds `key` to the `store`.
 
@@ -62,7 +62,7 @@ Adds `key` to the `store`.
 int xmlSecNssKeysStoreLoad(xmlSecKeyStorePtr store, const char *uri, xmlSecKeysMngrPtr keysMngr);
 ```
 
-*Source:* [include/xmlsec/nss/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/keysstore.h#L30)
+*Source:* [include/xmlsec/nss/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/keysstore.h#L30)
 
 Reads keys from an XML file.
 
@@ -83,7 +83,7 @@ Reads keys from an XML file.
 int xmlSecNssKeysStoreSave(xmlSecKeyStorePtr store, const char *filename, xmlSecKeyDataType type);
 ```
 
-*Source:* [include/xmlsec/nss/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/keysstore.h#L33)
+*Source:* [include/xmlsec/nss/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/keysstore.h#L33)
 
 Writes keys from `store` to an XML file.
 

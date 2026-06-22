@@ -6,7 +6,7 @@ xmlsec1 - sign, verify, encrypt and decrypt XML documents
 
 # SYNOPSIS
 
-**xmlsec** *\<command\> *\[*\<options\>*\] \[*\<files\>*\]
+**xmlsec** *\<command\>* \[*\<options\>*\] \[*\<files\>*\]
 
 # DESCRIPTION
 
@@ -400,6 +400,11 @@ when \<KeyValue/\> and \<X509Data/\> placeholders
 > sets the transforms binary processing chunk size to \<size\>;
 > increasing chunk size might improve performance at the expense of
 > increased memory usage
+
+**\--transform-max-depth** \<depth\>
+
+> sets the max depth for transforms execution to \<depth\>; set to 0 to
+> disable max depth check
 
 **\--xxe**
 

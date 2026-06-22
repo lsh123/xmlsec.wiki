@@ -1,4 +1,4 @@
-# (DEPRECATED) XML Security Library for GCrypt (1.3.11)
+# (DEPRECATED) XML Security Library for GCrypt (1.3.12)
 
 **API Group:** `xmlsec_gcrypt`
 

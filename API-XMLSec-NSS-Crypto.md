@@ -32,59 +32,11 @@ Ciphers AEAD transforms implementation for NSS.
 
 ## Macros
 
-### `XMLSEC_NO_MD5`
-
-*Defined as:* `1`
-
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L32)
-
-MD5 was removed ([https://bugs.gentoo.org/764437](https://bugs.gentoo.org/764437))
-
-XDH support requires public NSS KeyType values for Ed25519/X25519/X448. In particular, ecMontKey used by xmlsec was added in NSS 3.103.
-
----
-
-### `XMLSEC_NO_XDH`
-
-*Defined as:* `1`
-
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L41)
-
-Defined if XDH key agreement is not supported on this NSS platform.
-
-Defined if XDH key agreement is not supported by NSS on this platform (requires NSS >= 3.103).
-
----
-
-### `XMLSEC_NO_EDDSA`
-
-*Defined as:* `1`
-
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L52)
-
-Defined if EdDSA signatures are not supported on this NSS platform.
-
-Defined if EdDSA signatures are not supported by NSS on this platform (requires NSS >= 3.99).
-
----
-
-### `XMLSEC_NO_HKDF`
-
-*Defined as:* `1`
-
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L63)
-
-Defined if HKDF key derivation is not supported on this NSS platform.
-
-Defined if HKDF key derivation is not supported by NSS on this platform (requires PKCS#11 HKDF mechanism support).
-
----
-
 ### `xmlSecNssKeyDataAesId`
 
 *Defined as:* `xmlSecNssKeyDataAesGetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L104)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L101)
 
 The AES key data klass.
 
@@ -94,7 +46,7 @@ The AES key data klass.
 
 *Defined as:* `xmlSecNssTransformAes128CbcGetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L113)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L110)
 
 The AES128 CBC cipher transform klass.
 
@@ -104,7 +56,7 @@ The AES128 CBC cipher transform klass.
 
 *Defined as:* `xmlSecNssTransformAes192CbcGetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L120)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L117)
 
 The AES192 CBC cipher transform klass.
 
@@ -114,7 +66,7 @@ The AES192 CBC cipher transform klass.
 
 *Defined as:* `xmlSecNssTransformAes256CbcGetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L127)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L124)
 
 The AES256 CBC cipher transform klass.
 
@@ -124,7 +76,7 @@ The AES256 CBC cipher transform klass.
 
 *Defined as:* `xmlSecNssTransformAes128GcmGetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L135)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L132)
 
 The AES128 GCM cipher transform klass.
 
@@ -134,7 +86,7 @@ The AES128 GCM cipher transform klass.
 
 *Defined as:* `xmlSecNssTransformAes192GcmGetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L142)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L139)
 
 The AES192 GCM cipher transform klass.
 
@@ -144,7 +96,7 @@ The AES192 GCM cipher transform klass.
 
 *Defined as:* `xmlSecNssTransformAes256GcmGetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L149)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L146)
 
 The AES256 GCM cipher transform klass.
 
@@ -154,7 +106,7 @@ The AES256 GCM cipher transform klass.
 
 *Defined as:* `xmlSecNssTransformKWAes128GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L157)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L154)
 
 The AES 128 key wrap transform klass.
 
@@ -164,7 +116,7 @@ The AES 128 key wrap transform klass.
 
 *Defined as:* `xmlSecNssTransformKWAes192GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L164)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L161)
 
 The AES 192 key wrap transform klass.
 
@@ -174,7 +126,7 @@ The AES 192 key wrap transform klass.
 
 *Defined as:* `xmlSecNssTransformKWAes256GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L171)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L168)
 
 The AES 256 key wrap transform klass.
 
@@ -184,7 +136,7 @@ The AES 256 key wrap transform klass.
 
 *Defined as:* `xmlSecNssKeyDataCamelliaGetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L186)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L183)
 
 The Camellia key data klass.
 
@@ -194,7 +146,7 @@ The Camellia key data klass.
 
 *Defined as:* `xmlSecNssTransformCamellia128CbcGetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L196)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L193)
 
 The Camellia128 CBC cipher transform klass.
 
@@ -204,7 +156,7 @@ The Camellia128 CBC cipher transform klass.
 
 *Defined as:* `xmlSecNssTransformCamellia192CbcGetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L203)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L200)
 
 The Camellia192 CBC cipher transform klass.
 
@@ -214,7 +166,7 @@ The Camellia192 CBC cipher transform klass.
 
 *Defined as:* `xmlSecNssTransformCamellia256CbcGetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L210)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L207)
 
 The Camellia256 CBC cipher transform klass.
 
@@ -224,7 +176,7 @@ The Camellia256 CBC cipher transform klass.
 
 *Defined as:* `xmlSecNssTransformKWCamellia128GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L217)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L214)
 
 The Camellia 128 key wrap transform klass.
 
@@ -234,7 +186,7 @@ The Camellia 128 key wrap transform klass.
 
 *Defined as:* `xmlSecNssTransformKWCamellia192GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L224)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L221)
 
 The Camellia 192 key wrap transform klass.
 
@@ -244,7 +196,7 @@ The Camellia 192 key wrap transform klass.
 
 *Defined as:* `xmlSecNssTransformKWCamellia256GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L231)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L228)
 
 The Camellia 256 key wrap transform klass.
 
@@ -254,7 +206,7 @@ The Camellia 256 key wrap transform klass.
 
 *Defined as:* `xmlSecNssKeyDataDesGetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L246)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L243)
 
 The DES key data klass.
 
@@ -264,7 +216,7 @@ The DES key data klass.
 
 *Defined as:* `xmlSecNssTransformDes3CbcGetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L256)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L253)
 
 The Triple DES CBC cipher transform klass.
 
@@ -274,7 +226,7 @@ The Triple DES CBC cipher transform klass.
 
 *Defined as:* `xmlSecNssTransformKWDes3GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L263)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L260)
 
 The DES3 KW transform klass.
 
@@ -284,7 +236,7 @@ The DES3 KW transform klass.
 
 *Defined as:* `xmlSecNssKeyDataChaCha20GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L280)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L277)
 
 The ChaCha20 key data klass.
 
@@ -294,7 +246,7 @@ The ChaCha20 key data klass.
 
 *Defined as:* `xmlSecNssTransformChaCha20Poly1305GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L290)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L287)
 
 The ChaCha20-Poly1305 AEAD transform klass.
 
@@ -304,7 +256,7 @@ The ChaCha20-Poly1305 AEAD transform klass.
 
 *Defined as:* `xmlSecNssKeyDataDsaGetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L306)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L303)
 
 The DSA key klass.
 
@@ -314,7 +266,7 @@ The DSA key klass.
 
 *Defined as:* `xmlSecNssTransformDsaSha1GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L314)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L311)
 
 The DSA SHA1 signature transform klass.
 
@@ -324,7 +276,7 @@ The DSA SHA1 signature transform klass.
 
 *Defined as:* `xmlSecNssTransformDsaSha256GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L323)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L320)
 
 The DSA SHA2-256 signature transform klass.
 
@@ -334,7 +286,7 @@ The DSA SHA2-256 signature transform klass.
 
 *Defined as:* `xmlSecNsskeyDataEcGetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L341)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L338)
 
 The EC key klass.
 
@@ -344,7 +296,7 @@ The EC key klass.
 
 *Defined as:* `xmlSecNssTransformEcdhGetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L347)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L344)
 
 The ECDH key agreement transform klass.
 
@@ -354,7 +306,7 @@ The ECDH key agreement transform klass.
 
 *Defined as:* `xmlSecNssTransformEcdsaSha1GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L355)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L352)
 
 The ECDSA SHA1 signature transform klass.
 
@@ -364,7 +316,7 @@ The ECDSA SHA1 signature transform klass.
 
 *Defined as:* `xmlSecNssTransformEcdsaSha224GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L365)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L362)
 
 The ECDSA SHA2-224 signature transform klass.
 
@@ -374,7 +326,7 @@ The ECDSA SHA2-224 signature transform klass.
 
 *Defined as:* `xmlSecNssTransformEcdsaSha256GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L375)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L372)
 
 The ECDSA SHA2-256 signature transform klass.
 
@@ -384,7 +336,7 @@ The ECDSA SHA2-256 signature transform klass.
 
 *Defined as:* `xmlSecNssTransformEcdsaSha384GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L385)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L382)
 
 The ECDSA SHA2-384 signature transform klass.
 
@@ -394,9 +346,49 @@ The ECDSA SHA2-384 signature transform klass.
 
 *Defined as:* `xmlSecNssTransformEcdsaSha512GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L395)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L392)
 
 The ECDSA SHA2-512 signature transform klass.
+
+---
+
+### `xmlSecNssKeyDataEdDSAId`
+
+*Defined as:* `xmlSecNssKeyDataEdDSAGetKlass()`
+
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L409)
+
+The EdDSA key klass (Ed25519 and Ed448).
+
+---
+
+### `xmlSecNssTransformEdDSAEd25519Id`
+
+*Defined as:* `xmlSecNssTransformEdDSAEd25519GetKlass()`
+
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L416)
+
+The EdDSA-Ed25519 signature transform klass.
+
+---
+
+### `xmlSecNssKeyDataXdhId`
+
+*Defined as:* `xmlSecNssKeyDataXdhGetKlass()`
+
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L431)
+
+The XDH key klass (X25519 and X448).
+
+---
+
+### `xmlSecNssTransformX25519Id`
+
+*Defined as:* `xmlSecNssTransformX25519GetKlass()`
+
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L437)
+
+The X25519 key agreement transform klass.
 
 ---
 
@@ -404,9 +396,19 @@ The ECDSA SHA2-512 signature transform klass.
 
 *Defined as:* `xmlSecNssKeyDataHmacGetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L456)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L453)
 
 The HMAC key data klass.
+
+---
+
+### `xmlSecNssTransformHmacMd5Id`
+
+*Defined as:* `xmlSecNssTransformHmacMd5GetKlass()`
+
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L463)
+
+The HMAC with MD5 signature transform klass.
 
 ---
 
@@ -414,7 +416,7 @@ The HMAC key data klass.
 
 *Defined as:* `xmlSecNssTransformHmacRipemd160GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L475)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L472)
 
 The HMAC with RipeMD160 signature transform klass.
 
@@ -424,7 +426,7 @@ The HMAC with RipeMD160 signature transform klass.
 
 *Defined as:* `xmlSecNssTransformHmacSha1GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L484)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L481)
 
 The HMAC with SHA1 signature transform klass.
 
@@ -434,7 +436,7 @@ The HMAC with SHA1 signature transform klass.
 
 *Defined as:* `xmlSecNssTransformHmacSha224GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L493)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L490)
 
 The HMAC with SHA2-224 signature transform klass.
 
@@ -444,7 +446,7 @@ The HMAC with SHA2-224 signature transform klass.
 
 *Defined as:* `xmlSecNssTransformHmacSha256GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L502)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L499)
 
 The HMAC with SHA2-256 signature transform klass.
 
@@ -454,7 +456,7 @@ The HMAC with SHA2-256 signature transform klass.
 
 *Defined as:* `xmlSecNssTransformHmacSha384GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L511)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L508)
 
 The HMAC with SHA2-384 signature transform klass.
 
@@ -464,7 +466,7 @@ The HMAC with SHA2-384 signature transform klass.
 
 *Defined as:* `xmlSecNssTransformHmacSha512GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L520)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L517)
 
 The HMAC with SHA2-512 signature transform klass.
 
@@ -474,7 +476,7 @@ The HMAC with SHA2-512 signature transform klass.
 
 *Defined as:* `xmlSecNssKeyDataPbkdf2GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L539)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L536)
 
 The PBKDF2 key data klass.
 
@@ -484,7 +486,7 @@ The PBKDF2 key data klass.
 
 *Defined as:* `xmlSecNssTransformPbkdf2GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L548)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L545)
 
 The PBKDF2 key derivation transform klass.
 
@@ -494,7 +496,7 @@ The PBKDF2 key derivation transform klass.
 
 *Defined as:* `xmlSecNssKeyDataConcatKdfGetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L565)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L562)
 
 The ConcatKDF key data klass.
 
@@ -504,9 +506,29 @@ The ConcatKDF key data klass.
 
 *Defined as:* `xmlSecNssTransformConcatKdfGetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L574)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L571)
 
 The ConcatKDF key derivation transform klass.
+
+---
+
+### `xmlSecNssKeyDataHkdfId`
+
+*Defined as:* `xmlSecNssKeyDataHkdfGetKlass()`
+
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L588)
+
+The HKDF key data klass.
+
+---
+
+### `xmlSecNssTransformHkdfId`
+
+*Defined as:* `xmlSecNssTransformHkdfGetKlass()`
+
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L597)
+
+The HKDF key derivation transform klass.
 
 ---
 
@@ -514,9 +536,19 @@ The ConcatKDF key derivation transform klass.
 
 *Defined as:* `xmlSecNssKeyDataRsaGetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L617)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L614)
 
 The RSA key klass.
+
+---
+
+### `xmlSecNssTransformRsaMd5Id`
+
+*Defined as:* `xmlSecNssTransformRsaMd5GetKlass()`
+
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L622)
+
+The RSA-MD5 signature transform klass.
 
 ---
 
@@ -524,7 +556,7 @@ The RSA key klass.
 
 *Defined as:* `xmlSecNssTransformRsaSha1GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L634)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L631)
 
 The RSA-SHA1 signature transform klass.
 
@@ -534,7 +566,7 @@ The RSA-SHA1 signature transform klass.
 
 *Defined as:* `xmlSecNssTransformRsaSha224GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L643)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L640)
 
 The RSA-SHA2-224 signature transform klass.
 
@@ -544,7 +576,7 @@ The RSA-SHA2-224 signature transform klass.
 
 *Defined as:* `xmlSecNssTransformRsaSha256GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L652)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L649)
 
 The RSA-SHA2-256 signature transform klass.
 
@@ -554,7 +586,7 @@ The RSA-SHA2-256 signature transform klass.
 
 *Defined as:* `xmlSecNssTransformRsaSha384GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L661)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L658)
 
 The RSA-SHA2-384 signature transform klass.
 
@@ -564,7 +596,7 @@ The RSA-SHA2-384 signature transform klass.
 
 *Defined as:* `xmlSecNssTransformRsaSha512GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L670)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L667)
 
 The RSA-SHA2-512 signature transform klass.
 
@@ -574,7 +606,7 @@ The RSA-SHA2-512 signature transform klass.
 
 *Defined as:* `xmlSecNssTransformRsaPssSha1GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L680)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L677)
 
 The RSA-PSS-SHA1 signature transform klass.
 
@@ -584,7 +616,7 @@ The RSA-PSS-SHA1 signature transform klass.
 
 *Defined as:* `xmlSecNssTransformRsaPssSha224GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L689)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L686)
 
 The RSA-PSS-SHA2-224 signature transform klass.
 
@@ -594,7 +626,7 @@ The RSA-PSS-SHA2-224 signature transform klass.
 
 *Defined as:* `xmlSecNssTransformRsaPssSha256GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L698)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L695)
 
 The RSA-PSS-SHA2-256 signature transform klass.
 
@@ -604,7 +636,7 @@ The RSA-PSS-SHA2-256 signature transform klass.
 
 *Defined as:* `xmlSecNssTransformRsaPssSha384GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L707)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L704)
 
 The RSA-PSS-SHA2-384 signature transform klass.
 
@@ -614,7 +646,7 @@ The RSA-PSS-SHA2-384 signature transform klass.
 
 *Defined as:* `xmlSecNssTransformRsaPssSha512GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L716)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L713)
 
 The RSA-PSS-SHA2-512 signature transform klass.
 
@@ -624,7 +656,7 @@ The RSA-PSS-SHA2-512 signature transform klass.
 
 *Defined as:* `xmlSecNssTransformRsaPkcs1GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L725)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L722)
 
 The RSA PKCS1 key transport transform klass.
 
@@ -634,7 +666,7 @@ The RSA PKCS1 key transport transform klass.
 
 *Defined as:* `xmlSecNssTransformRsaOaepGetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L734)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L731)
 
 The RSA OAEP key transport transform klass (XMLEnc 1.0).
 
@@ -644,7 +676,7 @@ The RSA OAEP key transport transform klass (XMLEnc 1.0).
 
 *Defined as:* `xmlSecNssTransformRsaOaepEnc11GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L741)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L738)
 
 The RSA OAEP key transport transform klass (XMLEnc 1.1).
 
@@ -654,7 +686,7 @@ The RSA OAEP key transport transform klass (XMLEnc 1.1).
 
 *Defined as:* `xmlSecNssTransformSha1GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L759)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L756)
 
 The SHA1 digest transform klass.
 
@@ -664,7 +696,7 @@ The SHA1 digest transform klass.
 
 *Defined as:* `xmlSecNssTransformSha224GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L773)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L770)
 
 The SHA2-224 digest transform klass.
 
@@ -674,7 +706,7 @@ The SHA2-224 digest transform klass.
 
 *Defined as:* `xmlSecNssTransformSha256GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L787)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L784)
 
 The SHA2-256 digest transform klass.
 
@@ -684,7 +716,7 @@ The SHA2-256 digest transform klass.
 
 *Defined as:* `xmlSecNssTransformSha384GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L801)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L798)
 
 The SHA2-384 digest transform klass.
 
@@ -694,9 +726,59 @@ The SHA2-384 digest transform klass.
 
 *Defined as:* `xmlSecNssTransformSha512GetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L815)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L812)
 
 The SHA2-512 digest transform klass.
+
+---
+
+### `xmlSecNssTransformSha3_224Id`
+
+*Defined as:* `xmlSecNssTransformSha3_224GetKlass()`
+
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L826)
+
+The SHA3-224 digest transform klass.
+
+---
+
+### `xmlSecNssTransformSha3_256Id`
+
+*Defined as:* `xmlSecNssTransformSha3_256GetKlass()`
+
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L833)
+
+The SHA3-256 digest transform klass.
+
+---
+
+### `xmlSecNssTransformSha3_384Id`
+
+*Defined as:* `xmlSecNssTransformSha3_384GetKlass()`
+
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L840)
+
+The SHA3-384 digest transform klass.
+
+---
+
+### `xmlSecNssTransformSha3_512Id`
+
+*Defined as:* `xmlSecNssTransformSha3_512GetKlass()`
+
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L847)
+
+The SHA3-512 digest transform klass.
+
+---
+
+### `xmlSecNssTransformMd5Id`
+
+*Defined as:* `xmlSecNssTransformMd5GetKlass()`
+
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L861)
+
+The MD5 digest transform klass.
 
 ---
 
@@ -704,7 +786,7 @@ The SHA2-512 digest transform klass.
 
 *Defined as:* `xmlSecNssKeyDataDEREncodedKeyValueGetKlass()`
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L844)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L876)
 
 The Nss DEREncodedKeyValue data klass.
 
@@ -718,9 +800,11 @@ The Nss DEREncodedKeyValue data klass.
 xmlSecCryptoDLFunctionsPtr xmlSecCryptoGetFunctions_nss(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L71)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L68)
 
 Gets the pointer to xmlsec-nss functions table.
+
+End exclude from Doxygen
 
 **Returns:** the xmlsec-nss functions table or NULL if an error occurs.
 
@@ -732,7 +816,7 @@ Gets the pointer to xmlsec-nss functions table.
 int xmlSecNssInit(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L78)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L75)
 
 Initializes the NSS crypto engine.
 
@@ -748,7 +832,7 @@ XMLSec library specific crypto engine initialization.
 int xmlSecNssShutdown(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L79)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L76)
 
 XMLSec library specific crypto engine shutdown.
 
@@ -762,7 +846,7 @@ XMLSec library specific crypto engine shutdown.
 int xmlSecNssKeysMngrInit(xmlSecKeysMngrPtr mngr);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L81)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L78)
 
 Adds NSS specific key data stores in keys manager.
 
@@ -781,7 +865,7 @@ Adds NSS specific key data stores in keys manager.
 int xmlSecNssGenerateRandom(xmlSecBufferPtr buffer, xmlSecSize size);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L82)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L79)
 
 Generates random bytes into `buffer`.
 
@@ -803,7 +887,7 @@ Generates `size` random bytes and puts result in `buffer`.
 void xmlSecNssErrorsDefaultCallback(const char *file, int line, const char *func, const char *errorObject, const char *errorSubject, int reason, const char *msg);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L85)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L82)
 
 The errors reporting callback function. Just a pass through to the default callback.
 
@@ -825,7 +909,7 @@ The errors reporting callback function. Just a pass through to the default callb
 PK11SlotInfo * xmlSecNssGetInternalKeySlot(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L93)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L90)
 
 Gets internal NSS key slot.
 
@@ -839,7 +923,7 @@ Gets internal NSS key slot.
 xmlSecKeyDataId xmlSecNssKeyDataAesGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L106)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L103)
 
 The AES key data klass.
 
@@ -853,7 +937,7 @@ The AES key data klass.
 int xmlSecNssKeyDataAesSet(xmlSecKeyDataPtr data, const xmlSecByte *buf, xmlSecSize bufSize);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L107)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L104)
 
 Sets the value of AES key data.
 
@@ -874,7 +958,7 @@ Sets the value of AES key data.
 xmlSecTransformId xmlSecNssTransformAes128CbcGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L115)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L112)
 
 AES 128 CBC encryption transform klass.
 
@@ -888,7 +972,7 @@ AES 128 CBC encryption transform klass.
 xmlSecTransformId xmlSecNssTransformAes192CbcGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L122)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L119)
 
 AES 192 CBC encryption transform klass.
 
@@ -902,7 +986,7 @@ AES 192 CBC encryption transform klass.
 xmlSecTransformId xmlSecNssTransformAes256CbcGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L129)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L126)
 
 AES 256 CBC encryption transform klass.
 
@@ -916,7 +1000,7 @@ AES 256 CBC encryption transform klass.
 xmlSecTransformId xmlSecNssTransformAes128GcmGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L137)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L134)
 
 AES 128 GCM encryption transform klass.
 
@@ -930,7 +1014,7 @@ AES 128 GCM encryption transform klass.
 xmlSecTransformId xmlSecNssTransformAes192GcmGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L144)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L141)
 
 AES 192 GCM encryption transform klass.
 
@@ -944,7 +1028,7 @@ AES 192 GCM encryption transform klass.
 xmlSecTransformId xmlSecNssTransformAes256GcmGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L151)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L148)
 
 AES 256 GCM encryption transform klass.
 
@@ -958,7 +1042,7 @@ AES 256 GCM encryption transform klass.
 xmlSecTransformId xmlSecNssTransformKWAes128GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L159)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L156)
 
 The AES-128 key wrapper transform klass.
 
@@ -972,7 +1056,7 @@ The AES-128 key wrapper transform klass.
 xmlSecTransformId xmlSecNssTransformKWAes192GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L166)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L163)
 
 The AES-192 key wrapper transform klass.
 
@@ -986,7 +1070,7 @@ The AES-192 key wrapper transform klass.
 xmlSecTransformId xmlSecNssTransformKWAes256GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L173)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L170)
 
 The AES-256 key wrapper transform klass.
 
@@ -1000,7 +1084,7 @@ The AES-256 key wrapper transform klass.
 xmlSecKeyDataId xmlSecNssKeyDataCamelliaGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L188)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L185)
 
 The Camellia key data klass.
 
@@ -1014,7 +1098,7 @@ The Camellia key data klass.
 int xmlSecNssKeyDataCamelliaSet(xmlSecKeyDataPtr data, const xmlSecByte *buf, xmlSecSize bufSize);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L189)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L186)
 
 Sets the value of Camellia key data.
 
@@ -1035,7 +1119,7 @@ Sets the value of Camellia key data.
 xmlSecTransformId xmlSecNssTransformCamellia128CbcGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L198)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L195)
 
 Camellia 128 CBC encryption transform klass.
 
@@ -1049,7 +1133,7 @@ Camellia 128 CBC encryption transform klass.
 xmlSecTransformId xmlSecNssTransformCamellia192CbcGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L205)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L202)
 
 Camellia 192 CBC encryption transform klass.
 
@@ -1063,7 +1147,7 @@ Camellia 192 CBC encryption transform klass.
 xmlSecTransformId xmlSecNssTransformCamellia256CbcGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L212)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L209)
 
 Camellia 256 CBC encryption transform klass.
 
@@ -1077,7 +1161,7 @@ Camellia 256 CBC encryption transform klass.
 xmlSecTransformId xmlSecNssTransformKWCamellia128GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L219)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L216)
 
 The Camellia-128 key wrapper transform klass.
 
@@ -1091,7 +1175,7 @@ The Camellia-128 key wrapper transform klass.
 xmlSecTransformId xmlSecNssTransformKWCamellia192GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L226)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L223)
 
 The Camellia-192 key wrapper transform klass.
 
@@ -1105,7 +1189,7 @@ The Camellia-192 key wrapper transform klass.
 xmlSecTransformId xmlSecNssTransformKWCamellia256GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L233)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L230)
 
 The Camellia-256 key wrapper transform klass.
 
@@ -1119,7 +1203,7 @@ The Camellia-256 key wrapper transform klass.
 xmlSecKeyDataId xmlSecNssKeyDataDesGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L248)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L245)
 
 The DES key data klass.
 
@@ -1133,7 +1217,7 @@ The DES key data klass.
 int xmlSecNssKeyDataDesSet(xmlSecKeyDataPtr data, const xmlSecByte *buf, xmlSecSize bufSize);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L249)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L246)
 
 Sets the value of DES key data.
 
@@ -1154,7 +1238,7 @@ Sets the value of DES key data.
 xmlSecTransformId xmlSecNssTransformDes3CbcGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L258)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L255)
 
 Triple DES CBC encryption transform klass.
 
@@ -1168,7 +1252,7 @@ Triple DES CBC encryption transform klass.
 xmlSecTransformId xmlSecNssTransformKWDes3GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L265)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L262)
 
 The Triple DES key wrapper transform klass.
 
@@ -1182,7 +1266,7 @@ The Triple DES key wrapper transform klass.
 xmlSecKeyDataId xmlSecNssKeyDataChaCha20GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L282)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L279)
 
 The ChaCha20 key data klass.
 
@@ -1196,7 +1280,7 @@ The ChaCha20 key data klass.
 int xmlSecNssKeyDataChaCha20Set(xmlSecKeyDataPtr data, const xmlSecByte *buf, xmlSecSize bufSize);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L283)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L280)
 
 Sets the value of ChaCha20 key data.
 
@@ -1217,7 +1301,7 @@ Sets the value of ChaCha20 key data.
 xmlSecTransformId xmlSecNssTransformChaCha20Poly1305GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L292)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L289)
 
 ChaCha20-Poly1305 AEAD encryption transform klass.
 
@@ -1231,7 +1315,7 @@ ChaCha20-Poly1305 AEAD encryption transform klass.
 xmlSecKeyDataId xmlSecNssKeyDataDsaGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L308)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L305)
 
 The DSA key data klass.
 
@@ -1245,7 +1329,7 @@ The DSA key data klass.
 xmlSecTransformId xmlSecNssTransformDsaSha1GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L316)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L313)
 
 The DSA-SHA1 signature transform klass.
 
@@ -1259,7 +1343,7 @@ The DSA-SHA1 signature transform klass.
 xmlSecTransformId xmlSecNssTransformDsaSha256GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L325)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L322)
 
 The DSA-SHA2-256 signature transform klass.
 
@@ -1273,7 +1357,7 @@ The DSA-SHA2-256 signature transform klass.
 xmlSecKeyDataId xmlSecNsskeyDataEcGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L342)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L339)
 
 The EC key data klass.
 
@@ -1287,7 +1371,7 @@ The EC key data klass.
 xmlSecTransformId xmlSecNssTransformEcdhGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L348)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L345)
 
 The ECDH key agreement transform klass.
 
@@ -1301,7 +1385,7 @@ The ECDH key agreement transform klass.
 xmlSecTransformId xmlSecNssTransformEcdsaSha1GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L356)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L353)
 
 The ECDSA-SHA1 signature transform klass.
 
@@ -1315,7 +1399,7 @@ The ECDSA-SHA1 signature transform klass.
 xmlSecTransformId xmlSecNssTransformEcdsaSha224GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L366)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L363)
 
 The ECDSA-SHA2-224 signature transform klass.
 
@@ -1329,7 +1413,7 @@ The ECDSA-SHA2-224 signature transform klass.
 xmlSecTransformId xmlSecNssTransformEcdsaSha256GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L376)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L373)
 
 The ECDSA-SHA2-256 signature transform klass.
 
@@ -1343,7 +1427,7 @@ The ECDSA-SHA2-256 signature transform klass.
 xmlSecTransformId xmlSecNssTransformEcdsaSha384GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L386)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L383)
 
 The ECDSA-SHA2-384 signature transform klass.
 
@@ -1357,11 +1441,67 @@ The ECDSA-SHA2-384 signature transform klass.
 xmlSecTransformId xmlSecNssTransformEcdsaSha512GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L396)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L393)
 
 The ECDSA-SHA2-512 signature transform klass.
 
 **Returns:** ECDSA-SHA2-512 signature transform klass.
+
+---
+
+### `xmlSecNssKeyDataEdDSAGetKlass`
+
+```c
+xmlSecKeyDataId xmlSecNssKeyDataEdDSAGetKlass(void);
+```
+
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L411)
+
+The EdDSA key data klass (Ed25519 and Ed448).
+
+**Returns:** pointer to EdDSA key data klass.
+
+---
+
+### `xmlSecNssTransformEdDSAEd25519GetKlass`
+
+```c
+xmlSecTransformId xmlSecNssTransformEdDSAEd25519GetKlass(void);
+```
+
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L417)
+
+The EdDSA-Ed25519 signature transform klass.
+
+**Returns:** EdDSA-Ed25519 signature transform klass.
+
+---
+
+### `xmlSecNssKeyDataXdhGetKlass`
+
+```c
+xmlSecKeyDataId xmlSecNssKeyDataXdhGetKlass(void);
+```
+
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L432)
+
+The XDH key data klass (X25519 and X448).
+
+**Returns:** pointer to XDH key data klass.
+
+---
+
+### `xmlSecNssTransformX25519GetKlass`
+
+```c
+xmlSecTransformId xmlSecNssTransformX25519GetKlass(void);
+```
+
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L438)
+
+The X25519 key agreement transform klass.
+
+**Returns:** the X25519 key agreement transform klass.
 
 ---
 
@@ -1371,7 +1511,7 @@ The ECDSA-SHA2-512 signature transform klass.
 xmlSecKeyDataId xmlSecNssKeyDataHmacGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L458)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L455)
 
 The HMAC key data klass.
 
@@ -1385,7 +1525,7 @@ The HMAC key data klass.
 int xmlSecNssKeyDataHmacSet(xmlSecKeyDataPtr data, const xmlSecByte *buf, xmlSecSize bufSize);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L459)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L456)
 
 Sets the value of HMAC key data.
 
@@ -1400,13 +1540,27 @@ Sets the value of HMAC key data.
 
 ---
 
+### `xmlSecNssTransformHmacMd5GetKlass`
+
+```c
+xmlSecTransformId xmlSecNssTransformHmacMd5GetKlass(void);
+```
+
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L465)
+
+The HMAC-MD5 transform klass.
+
+**Returns:** the HMAC-MD5 transform klass.
+
+---
+
 ### `xmlSecNssTransformHmacRipemd160GetKlass`
 
 ```c
 xmlSecTransformId xmlSecNssTransformHmacRipemd160GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L477)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L474)
 
 The HMAC-RIPEMD160 transform klass.
 
@@ -1420,7 +1574,7 @@ The HMAC-RIPEMD160 transform klass.
 xmlSecTransformId xmlSecNssTransformHmacSha1GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L486)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L483)
 
 The HMAC-SHA1 transform klass.
 
@@ -1434,7 +1588,7 @@ The HMAC-SHA1 transform klass.
 xmlSecTransformId xmlSecNssTransformHmacSha224GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L495)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L492)
 
 The HMAC-SHA224 transform klass.
 
@@ -1448,7 +1602,7 @@ The HMAC-SHA224 transform klass.
 xmlSecTransformId xmlSecNssTransformHmacSha256GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L504)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L501)
 
 The HMAC-SHA256 transform klass.
 
@@ -1462,7 +1616,7 @@ The HMAC-SHA256 transform klass.
 xmlSecTransformId xmlSecNssTransformHmacSha384GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L513)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L510)
 
 The HMAC-SHA384 transform klass.
 
@@ -1476,7 +1630,7 @@ The HMAC-SHA384 transform klass.
 xmlSecTransformId xmlSecNssTransformHmacSha512GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L522)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L519)
 
 The HMAC-SHA512 transform klass.
 
@@ -1490,7 +1644,7 @@ The HMAC-SHA512 transform klass.
 xmlSecKeyDataId xmlSecNssKeyDataPbkdf2GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L541)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L538)
 
 The PBKDF2 key data klass.
 
@@ -1504,7 +1658,7 @@ The PBKDF2 key data klass.
 int xmlSecNssKeyDataPbkdf2Set(xmlSecKeyDataPtr data, const xmlSecByte *buf, xmlSecSize bufSize);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L542)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L539)
 
 Sets the value of PBKDF2 key data.
 
@@ -1525,7 +1679,7 @@ Sets the value of PBKDF2 key data.
 xmlSecTransformId xmlSecNssTransformPbkdf2GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L551)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L548)
 
 The PBKDF2 key derivation transform klass.
 
@@ -1542,7 +1696,7 @@ The PBKDF2 key derivation transform klass.
 xmlSecKeyDataId xmlSecNssKeyDataConcatKdfGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L567)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L564)
 
 The ConcatKDF key data klass.
 
@@ -1556,7 +1710,7 @@ The ConcatKDF key data klass.
 int xmlSecNssKeyDataConcatKdfSet(xmlSecKeyDataPtr data, const xmlSecByte *buf, xmlSecSize bufSize);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L568)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L565)
 
 Sets the value of ConcatKDF key data.
 
@@ -1577,7 +1731,7 @@ Sets the value of ConcatKDF key data.
 xmlSecTransformId xmlSecNssTransformConcatKdfGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L577)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L574)
 
 The ConcatKDF key derivation transform klass.
 
@@ -1588,17 +1742,80 @@ The ConcatKDF key derivation transform klass.
 
 ---
 
+### `xmlSecNssKeyDataHkdfGetKlass`
+
+```c
+xmlSecKeyDataId xmlSecNssKeyDataHkdfGetKlass(void);
+```
+
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L590)
+
+The HKDF key data klass.
+
+**Returns:** HKDF key data klass.
+
+---
+
+### `xmlSecNssKeyDataHkdfSet`
+
+```c
+int xmlSecNssKeyDataHkdfSet(xmlSecKeyDataPtr data, const xmlSecByte *buf, xmlSecSize bufSize);
+```
+
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L591)
+
+Sets the value of HKDF key data.
+
+**Parameters:**
+
+- `data` — the pointer to HKDF key data.
+- `buf` — the pointer to key value.
+- `bufSize` — the key value size (in bytes).
+
+
+**Returns:** 0 on success or a negative value if an error occurs.
+
+---
+
+### `xmlSecNssTransformHkdfGetKlass`
+
+```c
+xmlSecTransformId xmlSecNssTransformHkdfGetKlass(void);
+```
+
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L599)
+
+The HKDF key derivation transform klass.
+
+**Returns:** pointer to HKDF key derivation transform klass.
+
+---
+
 ### `xmlSecNssKeyDataRsaGetKlass`
 
 ```c
 xmlSecKeyDataId xmlSecNssKeyDataRsaGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L619)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L616)
 
 The RSA key data klass.
 
 **Returns:** pointer to RSA key data klass.
+
+---
+
+### `xmlSecNssTransformRsaMd5GetKlass`
+
+```c
+xmlSecTransformId xmlSecNssTransformRsaMd5GetKlass(void);
+```
+
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L624)
+
+The RSA-MD5 signature transform klass.
+
+**Returns:** RSA-MD5 signature transform klass.
 
 ---
 
@@ -1608,7 +1825,7 @@ The RSA key data klass.
 xmlSecTransformId xmlSecNssTransformRsaSha1GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L636)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L633)
 
 The RSA-SHA1 signature transform klass.
 
@@ -1622,7 +1839,7 @@ The RSA-SHA1 signature transform klass.
 xmlSecTransformId xmlSecNssTransformRsaSha224GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L645)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L642)
 
 The RSA-SHA2-224 signature transform klass.
 
@@ -1636,7 +1853,7 @@ The RSA-SHA2-224 signature transform klass.
 xmlSecTransformId xmlSecNssTransformRsaSha256GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L654)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L651)
 
 The RSA-SHA2-256 signature transform klass.
 
@@ -1650,7 +1867,7 @@ The RSA-SHA2-256 signature transform klass.
 xmlSecTransformId xmlSecNssTransformRsaSha384GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L663)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L660)
 
 The RSA-SHA2-384 signature transform klass.
 
@@ -1664,7 +1881,7 @@ The RSA-SHA2-384 signature transform klass.
 xmlSecTransformId xmlSecNssTransformRsaSha512GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L672)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L669)
 
 The RSA-SHA2-512 signature transform klass.
 
@@ -1678,7 +1895,7 @@ The RSA-SHA2-512 signature transform klass.
 xmlSecTransformId xmlSecNssTransformRsaPssSha1GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L682)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L679)
 
 The RSA-PSS-SHA1 signature transform klass.
 
@@ -1692,7 +1909,7 @@ The RSA-PSS-SHA1 signature transform klass.
 xmlSecTransformId xmlSecNssTransformRsaPssSha224GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L691)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L688)
 
 The RSA-PSS-SHA2-224 signature transform klass.
 
@@ -1706,7 +1923,7 @@ The RSA-PSS-SHA2-224 signature transform klass.
 xmlSecTransformId xmlSecNssTransformRsaPssSha256GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L700)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L697)
 
 The RSA-PSS-SHA2-256 signature transform klass.
 
@@ -1720,7 +1937,7 @@ The RSA-PSS-SHA2-256 signature transform klass.
 xmlSecTransformId xmlSecNssTransformRsaPssSha384GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L709)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L706)
 
 The RSA-PSS-SHA2-384 signature transform klass.
 
@@ -1734,7 +1951,7 @@ The RSA-PSS-SHA2-384 signature transform klass.
 xmlSecTransformId xmlSecNssTransformRsaPssSha512GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L718)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L715)
 
 The RSA-PSS-SHA2-512 signature transform klass.
 
@@ -1748,7 +1965,7 @@ The RSA-PSS-SHA2-512 signature transform klass.
 xmlSecTransformId xmlSecNssTransformRsaPkcs1GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L727)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L724)
 
 The RSA-PKCS1 key transport transform klass.
 
@@ -1762,7 +1979,7 @@ The RSA-PKCS1 key transport transform klass.
 xmlSecTransformId xmlSecNssTransformRsaOaepGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L736)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L733)
 
 RSA-PKCS1 key transport klass for XMLEnc 1.0.
 
@@ -1778,7 +1995,7 @@ The RSA-PKCS1 key transport transform klass (XMLEnc 1.0).
 xmlSecTransformId xmlSecNssTransformRsaOaepEnc11GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L743)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L740)
 
 RSA-PKCS1 key transport klass for XMLEnc 1.1.
 
@@ -1794,7 +2011,7 @@ The RSA-PKCS1 key transport transform klass (XMLEnc 1.1).
 xmlSecTransformId xmlSecNssTransformSha1GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L761)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L758)
 
 SHA-1 digest transform klass.
 
@@ -1808,7 +2025,7 @@ SHA-1 digest transform klass.
 xmlSecTransformId xmlSecNssTransformSha224GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L775)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L772)
 
 SHA2-224 digest transform klass.
 
@@ -1822,7 +2039,7 @@ SHA2-224 digest transform klass.
 xmlSecTransformId xmlSecNssTransformSha256GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L789)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L786)
 
 SHA2-256 digest transform klass.
 
@@ -1836,7 +2053,7 @@ SHA2-256 digest transform klass.
 xmlSecTransformId xmlSecNssTransformSha384GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L803)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L800)
 
 SHA2-384 digest transform klass.
 
@@ -1850,11 +2067,81 @@ SHA2-384 digest transform klass.
 xmlSecTransformId xmlSecNssTransformSha512GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L817)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L814)
 
 SHA2-512 digest transform klass.
 
 **Returns:** pointer to SHA2-512 digest transform klass.
+
+---
+
+### `xmlSecNssTransformSha3_224GetKlass`
+
+```c
+xmlSecTransformId xmlSecNssTransformSha3_224GetKlass(void);
+```
+
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L828)
+
+SHA3-224 digest transform klass.
+
+**Returns:** pointer to SHA3-224 digest transform klass.
+
+---
+
+### `xmlSecNssTransformSha3_256GetKlass`
+
+```c
+xmlSecTransformId xmlSecNssTransformSha3_256GetKlass(void);
+```
+
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L835)
+
+SHA3-256 digest transform klass.
+
+**Returns:** pointer to SHA3-256 digest transform klass.
+
+---
+
+### `xmlSecNssTransformSha3_384GetKlass`
+
+```c
+xmlSecTransformId xmlSecNssTransformSha3_384GetKlass(void);
+```
+
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L842)
+
+SHA3-384 digest transform klass.
+
+**Returns:** pointer to SHA3-384 digest transform klass.
+
+---
+
+### `xmlSecNssTransformSha3_512GetKlass`
+
+```c
+xmlSecTransformId xmlSecNssTransformSha3_512GetKlass(void);
+```
+
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L849)
+
+SHA3-512 digest transform klass.
+
+**Returns:** pointer to SHA3-512 digest transform klass.
+
+---
+
+### `xmlSecNssTransformMd5GetKlass`
+
+```c
+xmlSecTransformId xmlSecNssTransformMd5GetKlass(void);
+```
+
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L863)
+
+MD5 digest transform klass.
+
+**Returns:** pointer to MD5 digest transform klass.
 
 ---
 
@@ -1864,7 +2151,7 @@ SHA2-512 digest transform klass.
 xmlSecKeyDataId xmlSecNssKeyDataDEREncodedKeyValueGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/crypto.h#L845)
+*Source:* [include/xmlsec/nss/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/crypto.h#L877)
 
 The public key algorithm and value are DER-encoded in accordance with the value that would be used in the Subject Public Key Info field of an X.509 certificate, per section 4.1.2.7 of [RFC5280]. The DER-encoded value is then base64-encoded.
 

@@ -12,7 +12,7 @@ Keys store implementation for GNUTLS. GnuTLS keys store that uses Simple Keys St
 
 *Defined as:* `xmlSecGnuTLSKeysStoreGetKlass()`
 
-*Source:* [include/xmlsec/gnutls/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/keysstore.h#L26)
+*Source:* [include/xmlsec/gnutls/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/gnutls/keysstore.h#L26)
 
 A GnuTLS keys store klass id.
 
@@ -26,7 +26,7 @@ A GnuTLS keys store klass id.
 xmlSecKeyStoreId xmlSecGnuTLSKeysStoreGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/gnutls/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/keysstore.h#L27)
+*Source:* [include/xmlsec/gnutls/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/gnutls/keysstore.h#L27)
 
 The GnuTLS list based keys store klass.
 
@@ -40,7 +40,7 @@ The GnuTLS list based keys store klass.
 int xmlSecGnuTLSKeysStoreAdoptKey(xmlSecKeyStorePtr store, xmlSecKeyPtr key);
 ```
 
-*Source:* [include/xmlsec/gnutls/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/keysstore.h#L29)
+*Source:* [include/xmlsec/gnutls/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/gnutls/keysstore.h#L29)
 
 Adds `key` to the `store`.
 
@@ -60,7 +60,7 @@ Adds `key` to the `store`.
 int xmlSecGnuTLSKeysStoreLoad(xmlSecKeyStorePtr store, const char *uri, xmlSecKeysMngrPtr keysMngr);
 ```
 
-*Source:* [include/xmlsec/gnutls/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/keysstore.h#L31)
+*Source:* [include/xmlsec/gnutls/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/gnutls/keysstore.h#L31)
 
 Reads keys from an XML file.
 
@@ -81,7 +81,7 @@ Reads keys from an XML file.
 int xmlSecGnuTLSKeysStoreSave(xmlSecKeyStorePtr store, const char *filename, xmlSecKeyDataType type);
 ```
 
-*Source:* [include/xmlsec/gnutls/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/gnutls/keysstore.h#L34)
+*Source:* [include/xmlsec/gnutls/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/gnutls/keysstore.h#L34)
 
 Writes keys from `store` to an XML file.
 

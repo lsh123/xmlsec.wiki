@@ -28,7 +28,7 @@ Ciphers transforms implementation for MSCrypto.
 
 *Defined as:* `xmlSecMSCryptoKeyDataDsaGetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L58)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L58)
 
 The DSA key klass.
 
@@ -38,7 +38,7 @@ The DSA key klass.
 
 *Defined as:* `xmlSecMSCryptoTransformDsaSha1GetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L65)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L65)
 
 The DSA SHA1 signature transform klass.
 
@@ -48,7 +48,7 @@ The DSA SHA1 signature transform klass.
 
 *Defined as:* `xmlSecMSCryptoKeyDataGost2001GetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L81)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L81)
 
 The GOST2001 key klass.
 
@@ -58,7 +58,7 @@ The GOST2001 key klass.
 
 *Defined as:* `xmlSecMSCryptoTransformGost2001GostR3411_94GetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L89)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L89)
 
 The GOST2001-GOSTR3411-94 transform klass.
 
@@ -70,7 +70,7 @@ The GOST2001 GOSTR3411_94 signature transform klass.
 
 *Defined as:* `xmlSecMSCryptoKeyDataGost2012_256GetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L106)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L106)
 
 The GOST R 34.10-2012 256 key klass.
 
@@ -80,7 +80,7 @@ The GOST R 34.10-2012 256 key klass.
 
 *Defined as:* `xmlSecMSCryptoKeyDataGost2012_512GetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L113)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L113)
 
 The GOST R 34.10-2012 512 key klass.
 
@@ -90,7 +90,7 @@ The GOST R 34.10-2012 512 key klass.
 
 *Defined as:* `xmlSecMSCryptoTransformGost2012_256GetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L121)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L121)
 
 The GOST2012-256 signature transform klass.
 
@@ -102,7 +102,7 @@ The GOST R 34.10-2012 - GOST R 3411-2012 256 bit signature transform klass.
 
 *Defined as:* `xmlSecMSCryptoTransformGost2012_512GetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L129)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L129)
 
 The GOST2012-512 signature transform klass.
 
@@ -114,7 +114,7 @@ The GOST R 34.10-2012 - GOST R 3411-2012 512 bit signature transform klass.
 
 *Defined as:* `xmlSecMSCryptoKeyDataRsaGetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L145)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L145)
 
 The RSA key klass.
 
@@ -124,7 +124,7 @@ The RSA key klass.
 
 *Defined as:* `xmlSecMSCryptoTransformRsaMd5GetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L153)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L153)
 
 The RSA-MD5 signature transform klass.
 
@@ -134,7 +134,7 @@ The RSA-MD5 signature transform klass.
 
 *Defined as:* `xmlSecMSCryptoTransformRsaSha1GetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L162)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L162)
 
 The RSA-SHA1 signature transform klass.
 
@@ -144,7 +144,7 @@ The RSA-SHA1 signature transform klass.
 
 *Defined as:* `xmlSecMSCryptoTransformRsaSha256GetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L171)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L171)
 
 The RSA-SHA2-256 signature transform klass.
 
@@ -154,7 +154,7 @@ The RSA-SHA2-256 signature transform klass.
 
 *Defined as:* `xmlSecMSCryptoTransformRsaSha384GetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L180)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L180)
 
 The RSA-SHA2-384 signature transform klass.
 
@@ -164,7 +164,7 @@ The RSA-SHA2-384 signature transform klass.
 
 *Defined as:* `xmlSecMSCryptoTransformRsaSha512GetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L189)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L189)
 
 The RSA-SHA2-512 signature transform klass.
 
@@ -174,7 +174,7 @@ The RSA-SHA2-512 signature transform klass.
 
 *Defined as:* `xmlSecMSCryptoTransformRsaPkcs1GetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L198)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L198)
 
 The RSA PKCS1 key transport transform klass.
 
@@ -184,7 +184,7 @@ The RSA PKCS1 key transport transform klass.
 
 *Defined as:* `xmlSecMSCryptoTransformRsaOaepGetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L208)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L208)
 
 The RSA OAEP key transport klass (MSCrypto only).
 
@@ -196,7 +196,7 @@ The RSA OAEP key transport transform klass. MSCrypto only supports SHA1 for dige
 
 *Defined as:* `xmlSecMSCryptoTransformMd5GetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L224)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L224)
 
 The MD5 digest transform klass.
 
@@ -206,7 +206,7 @@ The MD5 digest transform klass.
 
 *Defined as:* `xmlSecMSCryptoTransformSha1GetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L240)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L240)
 
 The SHA1 digest transform klass.
 
@@ -216,7 +216,7 @@ The SHA1 digest transform klass.
 
 *Defined as:* `xmlSecMSCryptoTransformSha256GetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L255)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L255)
 
 The SHA2-256 digest transform klass.
 
@@ -226,7 +226,7 @@ The SHA2-256 digest transform klass.
 
 *Defined as:* `xmlSecMSCryptoTransformSha384GetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L270)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L270)
 
 The SHA2-384 digest transform klass.
 
@@ -236,7 +236,7 @@ The SHA2-384 digest transform klass.
 
 *Defined as:* `xmlSecMSCryptoTransformSha512GetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L285)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L285)
 
 The SHA2-512 digest transform klass.
 
@@ -246,7 +246,7 @@ The SHA2-512 digest transform klass.
 
 *Defined as:* `xmlSecMSCryptoTransformGostR3411_94GetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L300)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L300)
 
 The GOSTR3411_94 digest transform klass.
 
@@ -256,7 +256,7 @@ The GOSTR3411_94 digest transform klass.
 
 *Defined as:* `xmlSecMSCryptoTransformGostR3411_2012_256GetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L317)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L317)
 
 The GOST R 34.11-2012 256 digest transform klass.
 
@@ -266,7 +266,7 @@ The GOST R 34.11-2012 256 digest transform klass.
 
 *Defined as:* `xmlSecMSCryptoTransformGostR3411_2012_512GetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L324)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L324)
 
 The GOST R 34.11-2012 512 digest transform klass.
 
@@ -276,7 +276,7 @@ The GOST R 34.11-2012 512 digest transform klass.
 
 *Defined as:* `xmlSecMSCryptoKeyDataAesGetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L340)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L340)
 
 The AES key data klass.
 
@@ -286,7 +286,7 @@ The AES key data klass.
 
 *Defined as:* `xmlSecMSCryptoTransformAes128CbcGetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L349)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L349)
 
 The AES128 CBC cipher transform klass.
 
@@ -296,7 +296,7 @@ The AES128 CBC cipher transform klass.
 
 *Defined as:* `xmlSecMSCryptoTransformAes192CbcGetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L356)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L356)
 
 The AES192 CBC cipher transform klass.
 
@@ -306,7 +306,7 @@ The AES192 CBC cipher transform klass.
 
 *Defined as:* `xmlSecMSCryptoTransformAes256CbcGetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L363)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L363)
 
 The AES256 CBC cipher transform klass.
 
@@ -316,7 +316,7 @@ The AES256 CBC cipher transform klass.
 
 *Defined as:* `xmlSecMSCryptoTransformKWAes128GetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L370)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L370)
 
 The AES 128 key wrap transform klass.
 
@@ -326,7 +326,7 @@ The AES 128 key wrap transform klass.
 
 *Defined as:* `xmlSecMSCryptoTransformKWAes192GetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L377)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L377)
 
 The AES 192 key wrap transform klass.
 
@@ -336,7 +336,7 @@ The AES 192 key wrap transform klass.
 
 *Defined as:* `xmlSecMSCryptoTransformKWAes256GetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L384)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L384)
 
 The AES 256 key wrap transform klass.
 
@@ -346,7 +346,7 @@ The AES 256 key wrap transform klass.
 
 *Defined as:* `xmlSecMSCryptoKeyDataDesGetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L401)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L401)
 
 The DES key data klass.
 
@@ -356,7 +356,7 @@ The DES key data klass.
 
 *Defined as:* `xmlSecMSCryptoTransformDes3CbcGetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L408)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L408)
 
 The DES3 CBC cipher transform klass.
 
@@ -366,7 +366,7 @@ The DES3 CBC cipher transform klass.
 
 *Defined as:* `xmlSecMSCryptoTransformKWDes3GetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L415)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L415)
 
 The DES3 KW transform klass.
 
@@ -376,7 +376,7 @@ The DES3 KW transform klass.
 
 *Defined as:* `xmlSecMSCryptoKeyDataHmacGetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L432)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L432)
 
 The HMAC key klass.
 
@@ -386,7 +386,7 @@ The HMAC key klass.
 
 *Defined as:* `xmlSecMSCryptoTransformHmacMd5GetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L443)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L443)
 
 The HMAC with MD5 signature transform klass.
 
@@ -396,7 +396,7 @@ The HMAC with MD5 signature transform klass.
 
 *Defined as:* `xmlSecMSCryptoTransformHmacRipemd160GetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L453)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L453)
 
 The HMAC with RipeMD160 signature transform klass.
 
@@ -406,7 +406,7 @@ The HMAC with RipeMD160 signature transform klass.
 
 *Defined as:* `xmlSecMSCryptoTransformHmacSha1GetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L462)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L462)
 
 The HMAC with SHA1 signature transform klass.
 
@@ -416,7 +416,7 @@ The HMAC with SHA1 signature transform klass.
 
 *Defined as:* `xmlSecMSCryptoTransformHmacSha224GetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L471)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L471)
 
 The HMAC with SHA2-224 signature transform klass.
 
@@ -426,7 +426,7 @@ The HMAC with SHA2-224 signature transform klass.
 
 *Defined as:* `xmlSecMSCryptoTransformHmacSha256GetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L480)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L480)
 
 The HMAC with SHA2-256 signature transform klass.
 
@@ -436,7 +436,7 @@ The HMAC with SHA2-256 signature transform klass.
 
 *Defined as:* `xmlSecMSCryptoTransformHmacSha384GetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L489)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L489)
 
 The HMAC with SHA2-384 signature transform klass.
 
@@ -446,7 +446,7 @@ The HMAC with SHA2-384 signature transform klass.
 
 *Defined as:* `xmlSecMSCryptoTransformHmacSha512GetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L498)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L498)
 
 The HMAC with SHA2-512 signature transform klass.
 
@@ -460,7 +460,7 @@ The HMAC with SHA2-512 signature transform klass.
 xmlSecCryptoDLFunctionsPtr xmlSecCryptoGetFunctions_mscrypto(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L26)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L26)
 
 Gets MSCrypto specific functions table.
 
@@ -474,7 +474,7 @@ Gets MSCrypto specific functions table.
 int xmlSecMSCryptoInit(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L33)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L33)
 
 Initializes the MSCrypto crypto engine.
 
@@ -490,7 +490,7 @@ XMLSec library specific crypto engine initialization.
 int xmlSecMSCryptoShutdown(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L34)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L34)
 
 XMLSec library specific crypto engine shutdown.
 
@@ -504,7 +504,7 @@ XMLSec library specific crypto engine shutdown.
 int xmlSecMSCryptoKeysMngrInit(xmlSecKeysMngrPtr mngr);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L36)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L36)
 
 Adds MSCrypto specific key data stores.
 
@@ -525,7 +525,7 @@ Adds MSCrypto specific key data stores in keys manager.
 int xmlSecMSCryptoGenerateRandom(xmlSecBufferPtr buffer, xmlSecSize size);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L37)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L37)
 
 Generates `size` random bytes into `buffer`.
 
@@ -547,7 +547,7 @@ Generates `size` random bytes and puts result in `buffer`.
 void xmlSecMSCryptoErrorsDefaultCallback(const char *file, int line, const char *func, const char *errorObject, const char *errorSubject, int reason, const char *msg);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L40)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L40)
 
 The default errors reporting callback function. Just a pass through to the default callback.
 
@@ -569,7 +569,7 @@ The default errors reporting callback function. Just a pass through to the defau
 xmlSecKeyDataId xmlSecMSCryptoKeyDataDsaGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L60)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L60)
 
 The DSA key data klass.
 
@@ -583,7 +583,7 @@ The DSA key data klass.
 xmlSecTransformId xmlSecMSCryptoTransformDsaSha1GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L67)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L67)
 
 The DSA-SHA1 signature transform klass.
 
@@ -597,7 +597,7 @@ The DSA-SHA1 signature transform klass.
 xmlSecKeyDataId xmlSecMSCryptoKeyDataGost2001GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L83)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L83)
 
 The GOST2001 key data klass.
 
@@ -611,7 +611,7 @@ The GOST2001 key data klass.
 xmlSecTransformId xmlSecMSCryptoTransformGost2001GostR3411_94GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L91)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L91)
 
 The GOST2001-GOSTR3411_94 signature transform klass.
 
@@ -627,7 +627,7 @@ The GOST2001-GOSTR3411_94 signature transform klass.
 xmlSecKeyDataId xmlSecMSCryptoKeyDataGost2012_256GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L108)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L108)
 
 The GOST2012_256 key data klass.
 
@@ -641,7 +641,7 @@ The GOST2012_256 key data klass.
 xmlSecKeyDataId xmlSecMSCryptoKeyDataGost2012_512GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L115)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L115)
 
 The GOST2012_512 key data klass.
 
@@ -655,7 +655,7 @@ The GOST2012_512 key data klass.
 xmlSecTransformId xmlSecMSCryptoTransformGost2012_256GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L123)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L123)
 
 The GOST R 34.10-2012 signature transform klass.
 
@@ -669,7 +669,7 @@ The GOST R 34.10-2012 signature transform klass.
 xmlSecTransformId xmlSecMSCryptoTransformGost2012_512GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L131)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L131)
 
 The GOST R 34.10-2012 signature transform klass.
 
@@ -683,7 +683,7 @@ The GOST R 34.10-2012 signature transform klass.
 xmlSecKeyDataId xmlSecMSCryptoKeyDataRsaGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L147)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L147)
 
 The MSCrypto RSA CertKey data klass.
 
@@ -697,7 +697,7 @@ The MSCrypto RSA CertKey data klass.
 xmlSecTransformId xmlSecMSCryptoTransformRsaMd5GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L155)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L155)
 
 The RSA-MD5 signature transform klass.
 
@@ -711,7 +711,7 @@ The RSA-MD5 signature transform klass.
 xmlSecTransformId xmlSecMSCryptoTransformRsaSha1GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L164)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L164)
 
 The RSA-SHA1 signature transform klass.
 
@@ -725,7 +725,7 @@ The RSA-SHA1 signature transform klass.
 xmlSecTransformId xmlSecMSCryptoTransformRsaSha256GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L173)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L173)
 
 The RSA-SHA2-256 signature transform klass.
 
@@ -739,7 +739,7 @@ The RSA-SHA2-256 signature transform klass.
 xmlSecTransformId xmlSecMSCryptoTransformRsaSha384GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L182)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L182)
 
 The RSA-SHA2-384 signature transform klass.
 
@@ -753,7 +753,7 @@ The RSA-SHA2-384 signature transform klass.
 xmlSecTransformId xmlSecMSCryptoTransformRsaSha512GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L191)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L191)
 
 The RSA-SHA2-512 signature transform klass.
 
@@ -767,7 +767,7 @@ The RSA-SHA2-512 signature transform klass.
 xmlSecTransformId xmlSecMSCryptoTransformRsaPkcs1GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L200)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L200)
 
 The RSA-PKCS1 key transport transform klass.
 
@@ -781,7 +781,7 @@ The RSA-PKCS1 key transport transform klass.
 xmlSecTransformId xmlSecMSCryptoTransformRsaOaepGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L210)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L210)
 
 The RSA-OAEP key transport transform klass.
 
@@ -795,7 +795,7 @@ The RSA-OAEP key transport transform klass.
 xmlSecTransformId xmlSecMSCryptoTransformMd5GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L226)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L226)
 
 SHA-1 digest transform klass.
 
@@ -809,7 +809,7 @@ SHA-1 digest transform klass.
 xmlSecTransformId xmlSecMSCryptoTransformSha1GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L242)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L242)
 
 SHA-1 digest transform klass.
 
@@ -823,7 +823,7 @@ SHA-1 digest transform klass.
 xmlSecTransformId xmlSecMSCryptoTransformSha256GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L257)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L257)
 
 SHA-256 digest transform klass.
 
@@ -837,7 +837,7 @@ SHA-256 digest transform klass.
 xmlSecTransformId xmlSecMSCryptoTransformSha384GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L272)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L272)
 
 SHA-384 digest transform klass.
 
@@ -851,7 +851,7 @@ SHA-384 digest transform klass.
 xmlSecTransformId xmlSecMSCryptoTransformSha512GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L287)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L287)
 
 SHA-512 digest transform klass.
 
@@ -865,7 +865,7 @@ SHA-512 digest transform klass.
 xmlSecTransformId xmlSecMSCryptoTransformGostR3411_94GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L302)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L302)
 
 GOSTR3411_94 digest transform klass.
 
@@ -879,7 +879,7 @@ GOSTR3411_94 digest transform klass.
 xmlSecTransformId xmlSecMSCryptoTransformGostR3411_2012_256GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L319)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L319)
 
 GOSTR3411_2012_256 digest transform klass.
 
@@ -893,7 +893,7 @@ GOSTR3411_2012_256 digest transform klass.
 xmlSecTransformId xmlSecMSCryptoTransformGostR3411_2012_512GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L326)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L326)
 
 GOSTR3411_2012_512 digest transform klass.
 
@@ -907,7 +907,7 @@ GOSTR3411_2012_512 digest transform klass.
 xmlSecKeyDataId xmlSecMSCryptoKeyDataAesGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L342)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L342)
 
 The AES key data klass.
 
@@ -921,7 +921,7 @@ The AES key data klass.
 int xmlSecMSCryptoKeyDataAesSet(xmlSecKeyDataPtr data, const xmlSecByte *buf, xmlSecSize bufSize);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L343)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L343)
 
 Sets the value of AES key data.
 
@@ -942,7 +942,7 @@ Sets the value of AES key data.
 xmlSecTransformId xmlSecMSCryptoTransformAes128CbcGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L351)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L351)
 
 AES 128 CBC encryption transform klass.
 
@@ -956,7 +956,7 @@ AES 128 CBC encryption transform klass.
 xmlSecTransformId xmlSecMSCryptoTransformAes192CbcGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L358)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L358)
 
 AES 192 CBC encryption transform klass.
 
@@ -970,7 +970,7 @@ AES 192 CBC encryption transform klass.
 xmlSecTransformId xmlSecMSCryptoTransformAes256CbcGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L365)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L365)
 
 AES 256 CBC encryption transform klass.
 
@@ -984,7 +984,7 @@ AES 256 CBC encryption transform klass.
 xmlSecTransformId xmlSecMSCryptoTransformKWAes128GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L372)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L372)
 
 The AES-128 key wrapper transform klass.
 
@@ -998,7 +998,7 @@ The AES-128 key wrapper transform klass.
 xmlSecTransformId xmlSecMSCryptoTransformKWAes192GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L379)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L379)
 
 The AES-192 key wrapper transform klass.
 
@@ -1012,7 +1012,7 @@ The AES-192 key wrapper transform klass.
 xmlSecTransformId xmlSecMSCryptoTransformKWAes256GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L386)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L386)
 
 The AES-256 key wrapper transform klass.
 
@@ -1026,7 +1026,7 @@ The AES-256 key wrapper transform klass.
 xmlSecKeyDataId xmlSecMSCryptoKeyDataDesGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L403)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L403)
 
 The DES key data klass.
 
@@ -1040,7 +1040,7 @@ The DES key data klass.
 xmlSecTransformId xmlSecMSCryptoTransformDes3CbcGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L410)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L410)
 
 Triple DES CBC encryption transform klass.
 
@@ -1054,7 +1054,7 @@ Triple DES CBC encryption transform klass.
 xmlSecTransformId xmlSecMSCryptoTransformKWDes3GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L417)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L417)
 
 The Triple DES key wrapper transform klass.
 
@@ -1068,7 +1068,7 @@ The Triple DES key wrapper transform klass.
 xmlSecKeyDataId xmlSecMSCryptoKeyDataHmacGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L434)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L434)
 
 The HMAC key data klass.
 
@@ -1082,7 +1082,7 @@ The HMAC key data klass.
 int xmlSecMSCryptoKeyDataHmacSet(xmlSecKeyDataPtr data, const xmlSecByte *buf, xmlSecSize bufSize);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L435)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L435)
 
 Sets the value of HMAC key data.
 
@@ -1103,7 +1103,7 @@ Sets the value of HMAC key data.
 xmlSecTransformId xmlSecMSCryptoTransformHmacMd5GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L445)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L445)
 
 The HMAC-MD5 transform klass.
 
@@ -1117,7 +1117,7 @@ The HMAC-MD5 transform klass.
 xmlSecTransformId xmlSecMSCryptoTransformHmacRipemd160GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L455)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L455)
 
 The HMAC-RIPEMD160 transform klass.
 
@@ -1131,7 +1131,7 @@ The HMAC-RIPEMD160 transform klass.
 xmlSecTransformId xmlSecMSCryptoTransformHmacSha1GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L464)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L464)
 
 The HMAC-SHA1 transform klass.
 
@@ -1145,7 +1145,7 @@ The HMAC-SHA1 transform klass.
 xmlSecTransformId xmlSecMSCryptoTransformHmacSha224GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L473)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L473)
 
 The HMAC-SHA224 transform klass.
 
@@ -1159,7 +1159,7 @@ The HMAC-SHA224 transform klass.
 xmlSecTransformId xmlSecMSCryptoTransformHmacSha256GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L482)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L482)
 
 The HMAC-SHA256 transform klass.
 
@@ -1173,7 +1173,7 @@ The HMAC-SHA256 transform klass.
 xmlSecTransformId xmlSecMSCryptoTransformHmacSha384GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L491)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L491)
 
 The HMAC-SHA384 transform klass.
 
@@ -1187,7 +1187,7 @@ The HMAC-SHA384 transform klass.
 xmlSecTransformId xmlSecMSCryptoTransformHmacSha512GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/crypto.h#L500)
+*Source:* [include/xmlsec/mscrypto/crypto.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/crypto.h#L500)
 
 The HMAC-SHA512 transform klass.
 

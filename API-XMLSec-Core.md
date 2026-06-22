@@ -1,4 +1,4 @@
-# XML Security Core Library (1.3.11)
+# XML Security Core Library (1.3.12)
 
 **API Group:** `xmlsec_core`
 
@@ -18,19 +18,25 @@ API reference for the xmlsec core library.
 
 - [Error Reporting](API-XMLSec-Core-Errors)
 
-- [Generic List](API-XMLSec-Core-List)
-
 - [I/O](API-XMLSec-Core-Io)
-
-- [Key Data](API-XMLSec-Core-Keysdata)
 
 - [KeyInfo Processing](API-XMLSec-Core-Keyinfo)
 
 - [Keys](API-XMLSec-Core-Keys)
 
+- [Key Data](API-XMLSec-Core-Keysdata)
+
 - [Keys Manager](API-XMLSec-Core-KeysMngr)
 
+- [Generic List](API-XMLSec-Core-List)
+
 - [Memory Buffer Transform](API-XMLSec-Core-Membuf)
+
+- [XML Node Sets](API-XMLSec-Core-Nodeset)
+
+- [XML Parser](API-XMLSec-Core-Parser)
+
+- [XML Templates](API-XMLSec-Core-Templates)
 
 - [Transforms Engine](API-XMLSec-Core-Transforms)
 
@@ -38,12 +44,6 @@ API reference for the xmlsec core library.
 
 - [XML Encryption](API-XMLSec-Core-Xmlenc)
 
-- [XML Node Sets](API-XMLSec-Core-Nodeset)
-
-- [XML Parser](API-XMLSec-Core-Parser)
-
 - [XML Security Init/Shutdown](API-XMLSec-Core-Helpers)
-
-- [XML Templates](API-XMLSec-Core-Templates)
 
 - [XML Tree Utilities](API-XMLSec-Core-Xmltree)

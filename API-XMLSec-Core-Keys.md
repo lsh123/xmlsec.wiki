@@ -12,7 +12,7 @@ Crypto key object functions.
 
 *Defined as:* `0x00000001`
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L30)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L30)
 
 Key for signing.
 
@@ -22,7 +22,7 @@ Key for signing.
 
 *Defined as:* `0x00000002`
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L35)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L35)
 
 Key for signature verification.
 
@@ -32,7 +32,7 @@ Key for signature verification.
 
 *Defined as:* `0x00000004`
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L40)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L40)
 
 An encryption key.
 
@@ -42,7 +42,7 @@ An encryption key.
 
 *Defined as:* `0x00000008`
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L45)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L45)
 
 A decryption key.
 
@@ -52,7 +52,7 @@ A decryption key.
 
 *Defined as:* `0x00000010`
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L50)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L50)
 
 Deprecated. The key is used for key exchange.
 
@@ -62,7 +62,7 @@ Deprecated. The key is used for key exchange.
 
 *Defined as:* `0x00000020`
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L55)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L55)
 
 The key is used for key derivation.
 
@@ -72,9 +72,19 @@ The key is used for key derivation.
 
 *Defined as:* `0x00000040`
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L60)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L60)
 
 The key is used for key agreement.
+
+---
+
+### `xmlSecKeyUsageKeyEncapsulate`
+
+*Defined as:* `0x00000080`
+
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L65)
+
+The key is used for key encapsulation (KEM).
 
 ---
 
@@ -82,7 +92,7 @@ The key is used for key agreement.
 
 *Defined as:* `0xFFFFFFFF`
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L65)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L70)
 
 Key can be used in any way.
 
@@ -92,7 +102,7 @@ Key can be used in any way.
 
 *Defined as:* `xmlSecKeyUseWithPtrListGetKlass()`
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L105)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L110)
 
 The keys list klass.
 
@@ -104,7 +114,7 @@ The keys list klass.
          (( key )->value != NULL) && \
          ((( key )->value->id) != NULL))`
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L216)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L221)
 
 Macro. Returns 1 if `key` is valid.
 
@@ -121,7 +131,7 @@ Macro. Returns 1 if `key` is not NULL and `key->id` is not NULL or 0 otherwise.
 *Defined as:* `(xmlSecKeyIsValid(( key )) && \
         ((( key )->value->id) == ( keyId )))`
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L226)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L231)
 
 Macro. Returns 1 if `key's` id equals `keyId`.
 
@@ -138,7 +148,7 @@ Macro. Returns 1 if `key` is valid and `key's` id is equal to `keyId`.
 
 *Defined as:* `xmlSecKeyPtrListGetKlass()`
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L239)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L244)
 
 The keys list klass.
 
@@ -152,7 +162,7 @@ The keys list klass.
 typedef unsigned int xmlSecKeyUsage;
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L25)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L25)
 
 The key usage.
 
@@ -166,7 +176,7 @@ The key usage.
 int xmlSecKeyUseWithInitialize(xmlSecKeyUseWithPtr keyUseWith);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L74)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L79)
 
 Initializes `keyUseWith` object.
 
@@ -185,7 +195,7 @@ Initializes `keyUseWith` object.
 void xmlSecKeyUseWithFinalize(xmlSecKeyUseWithPtr keyUseWith);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L75)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L80)
 
 Finalizes `keyUseWith` object.
 
@@ -201,7 +211,7 @@ Finalizes `keyUseWith` object.
 void xmlSecKeyUseWithReset(xmlSecKeyUseWithPtr keyUseWith);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L76)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L81)
 
 Resets a keyUseWith to its initial state.
 
@@ -219,7 +229,7 @@ Resets the `keyUseWith` to its state after initialization.
 int xmlSecKeyUseWithCopy(xmlSecKeyUseWithPtr dst, xmlSecKeyUseWithPtr src);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L77)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L82)
 
 Copies information from `dst` to `src`.
 
@@ -239,7 +249,7 @@ Copies information from `dst` to `src`.
 xmlSecKeyUseWithPtr xmlSecKeyUseWithCreate(const xmlChar *application, const xmlChar *identifier);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L79)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L84)
 
 Creates a new xmlSecKeyUseWith object.
 
@@ -261,7 +271,7 @@ Creates new xmlSecKeyUseWith object. The caller is responsible for destroying re
 xmlSecKeyUseWithPtr xmlSecKeyUseWithDuplicate(xmlSecKeyUseWithPtr keyUseWith);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L81)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L86)
 
 Duplicates a keyUseWith object.
 
@@ -282,7 +292,7 @@ Duplicates `keyUseWith` object. The caller is responsible for destroying returne
 void xmlSecKeyUseWithDestroy(xmlSecKeyUseWithPtr keyUseWith);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L82)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L87)
 
 Destroys a keyUseWith object.
 
@@ -300,7 +310,7 @@ Destroys `keyUseWith` created with `xmlSecKeyUseWithCreate` or `xmlSecKeyUseWith
 int xmlSecKeyUseWithSet(xmlSecKeyUseWithPtr keyUseWith, const xmlChar *application, const xmlChar *identifier);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L83)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L88)
 
 Sets application and identifier in a keyUseWith object.
 
@@ -323,7 +333,7 @@ Sets `application` and `identifier` in the `keyUseWith`.
 void xmlSecKeyUseWithDebugDump(xmlSecKeyUseWithPtr keyUseWith, FILE *output);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L86)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L91)
 
 Prints keyUseWith debug information to a file.
 
@@ -342,7 +352,7 @@ Prints xmlSecKeyUseWith debug information to a file `output`.
 void xmlSecKeyUseWithDebugXmlDump(xmlSecKeyUseWithPtr keyUseWith, FILE *output);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L88)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L93)
 
 Prints keyUseWith debug information in XML format.
 
@@ -361,7 +371,7 @@ Prints xmlSecKeyUseWith debug information to a file `output` in XML format.
 xmlSecPtrListId xmlSecKeyUseWithPtrListGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L106)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L111)
 
 The key data list klass.
 
@@ -375,7 +385,7 @@ The key data list klass.
 int xmlSecKeyReqInitialize(xmlSecKeyReqPtr keyReq);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L129)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L134)
 
 Initializes a key requirements object.
 
@@ -396,7 +406,7 @@ Initialize key requirements object. Caller is responsible for cleaning it with `
 void xmlSecKeyReqFinalize(xmlSecKeyReqPtr keyReq);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L130)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L135)
 
 Cleans up a key requirements object.
 
@@ -414,7 +424,7 @@ Cleans the key requirements object initialized with `xmlSecKeyReqInitialize` fun
 void xmlSecKeyReqReset(xmlSecKeyReqPtr keyReq);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L131)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L136)
 
 Resets key requirements for a new key search.
 
@@ -432,7 +442,7 @@ Resets key requirements object for new key search.
 int xmlSecKeyReqCopy(xmlSecKeyReqPtr dst, xmlSecKeyReqPtr src);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L132)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L137)
 
 Copies key requirements between objects.
 
@@ -454,7 +464,7 @@ Copies key requirements from `src` object to `dst` object.
 int xmlSecKeyReqMatchKey(xmlSecKeyReqPtr keyReq, xmlSecKeyPtr key);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L134)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L139)
 
 Checks whether a key matches the given requirements.
 
@@ -476,7 +486,7 @@ Checks whether `key` matches key requirements `keyReq`.
 int xmlSecKeyReqMatchKeyValue(xmlSecKeyReqPtr keyReq, xmlSecKeyDataPtr value);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L136)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L141)
 
 Checks whether a key value matches the given requirements.
 
@@ -498,7 +508,7 @@ Checks whether `keyValue` matches key requirements `keyReq`.
 void xmlSecKeyReqDebugDump(xmlSecKeyReqPtr keyReq, FILE *output);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L138)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L143)
 
 Prints key requirements debug information.
 
@@ -517,7 +527,7 @@ Prints debug information about `keyReq` into `output`.
 void xmlSecKeyReqDebugXmlDump(xmlSecKeyReqPtr keyReq, FILE *output);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L140)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L145)
 
 Prints key requirements debug information in XML format.
 
@@ -536,7 +546,7 @@ Prints debug information about `keyReq` into `output` in XML format.
 xmlSecKeyPtr xmlSecKeyCreate(void);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L155)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L160)
 
 Allocates and initializes a new key object.
 
@@ -552,7 +562,7 @@ Allocates and initializes new key. Caller is responsible for freeing returned ob
 void xmlSecKeyDestroy(xmlSecKeyPtr key);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L156)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L161)
 
 Destroys a key object.
 
@@ -570,7 +580,7 @@ Destroys the key created using `xmlSecKeyCreate` function.
 void xmlSecKeyEmpty(xmlSecKeyPtr key);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L157)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L162)
 
 Clears the `key` data.
 
@@ -586,7 +596,7 @@ Clears the `key` data.
 xmlSecKeyPtr xmlSecKeyDuplicate(xmlSecKeyPtr key);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L158)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L163)
 
 Creates a duplicate of the given `key`.
 
@@ -605,7 +615,7 @@ Creates a duplicate of the given `key`.
 int xmlSecKeyCopy(xmlSecKeyPtr keyDst, xmlSecKeyPtr keySrc);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L159)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L164)
 
 Copies key data from `keySrc` to `keyDst`.
 
@@ -625,9 +635,9 @@ Copies key data from `keySrc` to `keyDst`.
 int xmlSecKeySwap(xmlSecKeyPtr key1, xmlSecKeyPtr key2);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L161)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L166)
 
-Swaps key data for `key1` and::key2.
+Swaps key data for `key1` and#key2.
 
 **Parameters:**
 
@@ -645,7 +655,7 @@ Swaps key data for `key1` and::key2.
 const xmlChar * xmlSecKeyGetName(xmlSecKeyPtr key);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L163)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L168)
 
 Gets the key name.
 
@@ -666,7 +676,7 @@ Gets key name (see also `xmlSecKeySetName` function).
 int xmlSecKeySetName(xmlSecKeyPtr key, const xmlChar *name);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L164)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L169)
 
 Sets the key name.
 
@@ -688,7 +698,7 @@ Sets key name (see also `xmlSecKeyGetName` function).
 int xmlSecKeySetNameEx(xmlSecKeyPtr key, const xmlChar *name, xmlSecSize nameSize);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L166)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L171)
 
 Sets the key name with a specific length.
 
@@ -711,7 +721,7 @@ Sets key name (see also `xmlSecKeyGetName` function).
 xmlSecKeyDataType xmlSecKeyGetType(xmlSecKeyPtr key);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L169)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L174)
 
 Gets `key` type.
 
@@ -730,7 +740,7 @@ Gets `key` type.
 xmlSecKeyDataPtr xmlSecKeyGetValue(xmlSecKeyPtr key);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L171)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L176)
 
 Gets the key value (crypto material).
 
@@ -751,7 +761,7 @@ Gets key value (see also `xmlSecKeySetValue` function).
 int xmlSecKeySetValue(xmlSecKeyPtr key, xmlSecKeyDataPtr value);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L172)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L177)
 
 Sets the key value (crypto material).
 
@@ -773,7 +783,7 @@ Sets key value (see also `xmlSecKeyGetValue` function).
 xmlSecSize xmlSecKeyGetSize(xmlSecKeyPtr key);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L175)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L180)
 
 Gets the key size in bits.
 
@@ -794,7 +804,7 @@ Gets key size (in bits). Also see `xmlSecKeyDataGetSize` function.
 xmlSecKeyDataPtr xmlSecKeyGetData(xmlSecKeyPtr key, xmlSecKeyDataId dataId);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L178)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L183)
 
 Gets key's data.
 
@@ -814,7 +824,7 @@ Gets key's data.
 xmlSecKeyDataPtr xmlSecKeyEnsureData(xmlSecKeyPtr key, xmlSecKeyDataId dataId);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L180)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L185)
 
 Ensures key data of the requested klass exists.
 
@@ -836,7 +846,7 @@ If necessary, creates key data of `dataId` klass and adds to `key`.
 int xmlSecKeyAdoptData(xmlSecKeyPtr key, xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L182)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L187)
 
 Adds key data to a key object (takes ownership).
 
@@ -858,7 +868,7 @@ Adds `data` to the `key`. The `data` object will be destroyed by `key`.
 void xmlSecKeyDebugDump(xmlSecKeyPtr key, FILE *output);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L185)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L190)
 
 Prints key information for debugging.
 
@@ -877,7 +887,7 @@ Prints the information about the `key` to the `output`.
 void xmlSecKeyDebugXmlDump(xmlSecKeyPtr key, FILE *output);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L187)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L192)
 
 Prints key information in XML format for debugging.
 
@@ -896,7 +906,7 @@ Prints the information about the `key` to the `output` in XML format.
 xmlSecKeyPtr xmlSecKeyGenerate(xmlSecKeyDataId dataId, xmlSecSize sizeBits, xmlSecKeyDataType type);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L189)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L194)
 
 Generates a new key of the requested klass and type.
 
@@ -919,7 +929,7 @@ Generates new key of requested klass `dataId` and `type`.
 xmlSecKeyPtr xmlSecKeyGenerateByName(const xmlChar *name, xmlSecSize sizeBits, xmlSecKeyDataType type);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L192)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L197)
 
 Generates a new key by klass name and type.
 
@@ -942,7 +952,7 @@ Generates new key of requested `klass` and `type`.
 int xmlSecKeyMatch(xmlSecKeyPtr key, const xmlChar *name, xmlSecKeyReqPtr keyReq);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L197)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L202)
 
 Checks whether a key matches the given criteria.
 
@@ -965,7 +975,7 @@ Checks whether the `key` matches the given criteria.
 xmlSecKeyPtr xmlSecKeyReadBuffer(xmlSecKeyDataId dataId, xmlSecBuffer *buffer);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L201)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L206)
 
 Reads a key value from a buffer.
 
@@ -987,7 +997,7 @@ Reads the key value of klass `dataId` from a buffer.
 xmlSecKeyPtr xmlSecKeyReadBinaryFile(xmlSecKeyDataId dataId, const char *filename);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L203)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L208)
 
 Reads a key value from a binary file.
 
@@ -1009,7 +1019,7 @@ Reads the key value of klass `dataId` from a binary file `filename`.
 xmlSecKeyPtr xmlSecKeyReadMemory(xmlSecKeyDataId dataId, const xmlSecByte *data, xmlSecSize dataSize);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L205)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L210)
 
 Reads a key value from a memory block.
 
@@ -1032,7 +1042,7 @@ Reads the key value of klass `dataId` from a memory block `data`.
 xmlSecPtrListId xmlSecKeyPtrListGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/keys.h#L240)
+*Source:* [include/xmlsec/keys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keys.h#L245)
 
 The keys list klass.
 

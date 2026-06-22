@@ -12,7 +12,7 @@ Keys store implementation for Microsoft Crypto API. MSCrypto keys store that use
 
 *Defined as:* `xmlSecMSCryptoKeysStoreGetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/keysstore.h#L26)
+*Source:* [include/xmlsec/mscrypto/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/keysstore.h#L26)
 
 A MSCrypto keys store klass id.
 
@@ -26,7 +26,7 @@ A MSCrypto keys store klass id.
 xmlSecKeyStoreId xmlSecMSCryptoKeysStoreGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/keysstore.h#L27)
+*Source:* [include/xmlsec/mscrypto/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/keysstore.h#L27)
 
 The MSCrypto list based keys store klass.
 
@@ -40,7 +40,7 @@ The MSCrypto list based keys store klass.
 int xmlSecMSCryptoKeysStoreAdoptKey(xmlSecKeyStorePtr store, xmlSecKeyPtr key);
 ```
 
-*Source:* [include/xmlsec/mscrypto/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/keysstore.h#L28)
+*Source:* [include/xmlsec/mscrypto/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/keysstore.h#L28)
 
 Adds `key` to the `store`.
 
@@ -60,7 +60,7 @@ Adds `key` to the `store`.
 int xmlSecMSCryptoKeysStoreLoad(xmlSecKeyStorePtr store, const char *uri, xmlSecKeysMngrPtr keysMngr);
 ```
 
-*Source:* [include/xmlsec/mscrypto/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/keysstore.h#L30)
+*Source:* [include/xmlsec/mscrypto/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/keysstore.h#L30)
 
 Reads keys from an XML file.
 
@@ -81,7 +81,7 @@ Reads keys from an XML file.
 int xmlSecMSCryptoKeysStoreSave(xmlSecKeyStorePtr store, const char *filename, xmlSecKeyDataType type);
 ```
 
-*Source:* [include/xmlsec/mscrypto/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/keysstore.h#L33)
+*Source:* [include/xmlsec/mscrypto/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/keysstore.h#L33)
 
 Writes keys from `store` to an XML file.
 

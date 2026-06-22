@@ -14,7 +14,7 @@ Private/public keys implementation for NSS.
 xmlSecKeyDataPtr xmlSecNssPKIAdoptKey(SECKEYPrivateKey *privkey, SECKEYPublicKey *pubkey);
 ```
 
-*Source:* [include/xmlsec/nss/pkikeys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/pkikeys.h#L23)
+*Source:* [include/xmlsec/nss/pkikeys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/pkikeys.h#L23)
 
 Build a KeyData object from the given Private Key and Public.
 
@@ -34,7 +34,7 @@ Key handles.
 SECKEYPublicKey * xmlSecNssPKIKeyDataGetPubKey(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/nss/pkikeys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/pkikeys.h#L26)
+*Source:* [include/xmlsec/nss/pkikeys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/pkikeys.h#L26)
 
 Gets the Public Key from the key data.
 
@@ -53,7 +53,7 @@ Gets the Public Key from the key data.
 SECKEYPrivateKey * xmlSecNssPKIKeyDataGetPrivKey(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/nss/pkikeys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/pkikeys.h#L28)
+*Source:* [include/xmlsec/nss/pkikeys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/pkikeys.h#L28)
 
 Gets the Private Key from the key data.
 
@@ -72,7 +72,7 @@ Gets the Private Key from the key data.
 KeyType xmlSecNssPKIKeyDataGetKeyType(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/nss/pkikeys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/pkikeys.h#L30)
+*Source:* [include/xmlsec/nss/pkikeys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/pkikeys.h#L30)
 
 Gets the Key Type from the key data.
 
@@ -91,7 +91,7 @@ Gets the Key Type from the key data.
 int xmlSecNssPKIKeyDataDuplicate(xmlSecKeyDataPtr dst, xmlSecKeyDataPtr src);
 ```
 
-*Source:* [include/xmlsec/nss/pkikeys.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/nss/pkikeys.h#L32)
+*Source:* [include/xmlsec/nss/pkikeys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/pkikeys.h#L32)
 
 Duplicates the keydata from src to dst.
 

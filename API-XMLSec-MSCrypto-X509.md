@@ -14,7 +14,7 @@ X509 certificates implementation for Microsoft Crypto API. X509 certificates imp
 
 *Defined as:* `xmlSecMSCryptoKeyDataX509GetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/x509.h#L28)
+*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/x509.h#L28)
 
 The MSCrypto X509 data klass.
 
@@ -24,7 +24,7 @@ The MSCrypto X509 data klass.
 
 *Defined as:* `xmlSecMSCryptoKeyDataRawX509CertGetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/x509.h#L51)
+*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/x509.h#L51)
 
 The MSCrypto raw X509 certificate klass.
 
@@ -34,7 +34,7 @@ The MSCrypto raw X509 certificate klass.
 
 *Defined as:* `xmlSecMSCryptoX509StoreGetKlass()`
 
-*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/x509.h#L58)
+*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/x509.h#L58)
 
 The MSCrypto X509 store klass.
 
@@ -48,7 +48,7 @@ The MSCrypto X509 store klass.
 xmlSecKeyDataId xmlSecMSCryptoKeyDataX509GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/x509.h#L30)
+*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/x509.h#L30)
 
 The MSCrypto X509 key data klass.
 
@@ -64,7 +64,7 @@ The MSCrypto X509 key data klass ([http://www.w3.org/TR/xmldsig-core/#sec-X509Da
 void * xmlSecMSCryptoKeyDataX509GetKeyCert(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/x509.h#L32)
+*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/x509.h#L32)
 
 Gets the certificate from which the key was extracted.
 
@@ -83,7 +83,7 @@ Gets the certificate from which the key was extracted.
 int xmlSecMSCryptoKeyDataX509AdoptKeyCert(xmlSecKeyDataPtr data, void *cert);
 ```
 
-*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/x509.h#L33)
+*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/x509.h#L33)
 
 Sets the key's certificate in `data`.
 
@@ -103,7 +103,7 @@ Sets the key's certificate in `data`.
 int xmlSecMSCryptoKeyDataX509AdoptCert(xmlSecKeyDataPtr data, void *cert);
 ```
 
-*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/x509.h#L35)
+*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/x509.h#L35)
 
 Adds certificate to the X509 key data.
 
@@ -123,7 +123,7 @@ Adds certificate to the X509 key data.
 void * xmlSecMSCryptoKeyDataX509GetCert(xmlSecKeyDataPtr data, xmlSecSize pos);
 ```
 
-*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/x509.h#L37)
+*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/x509.h#L37)
 
 Gets a certificate from X509 key data.
 
@@ -143,7 +143,7 @@ Gets a certificate from X509 key data.
 xmlSecSize xmlSecMSCryptoKeyDataX509GetCertsSize(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/x509.h#L39)
+*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/x509.h#L39)
 
 Gets the number of certificates in `data`.
 
@@ -162,7 +162,7 @@ Gets the number of certificates in `data`.
 int xmlSecMSCryptoKeyDataX509AdoptCrl(xmlSecKeyDataPtr data, PCCRL_CONTEXT crl);
 ```
 
-*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/x509.h#L41)
+*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/x509.h#L41)
 
 Adds CRL to the X509 key data.
 
@@ -182,7 +182,7 @@ Adds CRL to the X509 key data.
 PCCRL_CONTEXT xmlSecMSCryptoKeyDataX509GetCrl(xmlSecKeyDataPtr data, xmlSecSize pos);
 ```
 
-*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/x509.h#L43)
+*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/x509.h#L43)
 
 Gets a CRL from X509 key data.
 
@@ -202,7 +202,7 @@ Gets a CRL from X509 key data.
 xmlSecSize xmlSecMSCryptoKeyDataX509GetCrlsSize(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/x509.h#L45)
+*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/x509.h#L45)
 
 Gets the number of CRLs in `data`.
 
@@ -221,7 +221,7 @@ Gets the number of CRLs in `data`.
 xmlSecKeyDataId xmlSecMSCryptoKeyDataRawX509CertGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/x509.h#L53)
+*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/x509.h#L53)
 
 The raw X509 certificates key data klass.
 
@@ -235,7 +235,7 @@ The raw X509 certificates key data klass.
 xmlSecKeyDataStoreId xmlSecMSCryptoX509StoreGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/x509.h#L60)
+*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/x509.h#L60)
 
 The MSCrypto X509 certificates store klass.
 
@@ -251,7 +251,7 @@ The MSCrypto X509 certificates key data store klass.
 int xmlSecMSCryptoX509StoreAdoptCert(xmlSecKeyDataStorePtr store, void *cert, xmlSecKeyDataType type);
 ```
 
-*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/x509.h#L62)
+*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/x509.h#L62)
 
 Adds trusted or untrusted certificate to the store.
 
@@ -274,7 +274,7 @@ Adds trusted (root) or untrusted certificate to the store.
 int xmlSecMSCryptoX509StoreAdoptKeyStore(xmlSecKeyDataStorePtr store, void *keyStore);
 ```
 
-*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/x509.h#L66)
+*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/x509.h#L66)
 
 Adds `keyStore` to the list of key stores.
 
@@ -294,7 +294,7 @@ Adds `keyStore` to the list of key stores.
 int xmlSecMSCryptoX509StoreAdoptTrustedStore(xmlSecKeyDataStorePtr store, void *trustedStore);
 ```
 
-*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/x509.h#L69)
+*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/x509.h#L69)
 
 Adds `trustedStore` to the trusted certs list.
 
@@ -316,7 +316,7 @@ Adds `trustedStore` to the list of trusted certs stores.
 int xmlSecMSCryptoX509StoreAdoptUntrustedStore(xmlSecKeyDataStorePtr store, void *untrustedStore);
 ```
 
-*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/x509.h#L72)
+*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/x509.h#L72)
 
 Adds `trustedStore` to the untrusted certs list.
 
@@ -338,7 +338,7 @@ Adds `trustedStore` to the list of un-trusted certs stores.
 void xmlSecMSCryptoX509StoreEnableSystemTrustedCerts(xmlSecKeyDataStorePtr store, int val);
 ```
 
-*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/mscrypto/x509.h#L75)
+*Source:* [include/xmlsec/mscrypto/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/x509.h#L75)
 
 Enables/disables the system trusted certs.
 

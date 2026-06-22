@@ -14,7 +14,7 @@ Dynamic crypto-engine library loading functions.
 int xmlSecCryptoDLFunctionsRegisterKeyDataAndTransforms(xmlSecCryptoDLFunctionsPtr functions);
 ```
 
-*Source:* [include/xmlsec/dl.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/dl.h#L38)
+*Source:* [include/xmlsec/dl.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/dl.h#L38)
 
 Registers key data and transforms from the crypto back-end.
 
@@ -35,7 +35,7 @@ Registers the key data and transforms provided by the crypto back-end.
 int xmlSecCryptoDLInit(void);
 ```
 
-*Source:* [include/xmlsec/dl.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/dl.h#L48)
+*Source:* [include/xmlsec/dl.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/dl.h#L48)
 
 Initializes the dynamic library loading engine.
 
@@ -51,7 +51,7 @@ Initializes dynamic loading engine. This is an internal function and should not 
 int xmlSecCryptoDLShutdown(void);
 ```
 
-*Source:* [include/xmlsec/dl.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/dl.h#L49)
+*Source:* [include/xmlsec/dl.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/dl.h#L49)
 
 Shuts down the dynamic library loading engine.
 
@@ -67,7 +67,7 @@ Shutdowns dynamic loading engine. This is an internal function and should not be
 int xmlSecCryptoDLLoadLibrary(const xmlChar *crypto);
 ```
 
-*Source:* [include/xmlsec/dl.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/dl.h#L51)
+*Source:* [include/xmlsec/dl.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/dl.h#L51)
 
 Loads a crypto library.
 
@@ -88,7 +88,7 @@ Loads the xmlsec-$crypto library. This function is NOT thread safe, application 
 xmlSecCryptoDLFunctionsPtr xmlSecCryptoDLGetLibraryFunctions(const xmlChar *crypto);
 ```
 
-*Source:* [include/xmlsec/dl.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/dl.h#L52)
+*Source:* [include/xmlsec/dl.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/dl.h#L52)
 
 Loads a crypto library and returns its function table.
 
@@ -109,7 +109,7 @@ Loads the xmlsec-$crypto library and gets global crypto functions/transforms/key
 int xmlSecCryptoDLUnloadLibrary(const xmlChar *crypto);
 ```
 
-*Source:* [include/xmlsec/dl.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/dl.h#L53)
+*Source:* [include/xmlsec/dl.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/dl.h#L53)
 
 Unloads a crypto library.
 
@@ -130,7 +130,7 @@ Unloads the xmlsec-$crypto library. All pointers to this library functions table
 int xmlSecCryptoDLSetFunctions(xmlSecCryptoDLFunctionsPtr functions);
 ```
 
-*Source:* [include/xmlsec/dl.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/dl.h#L55)
+*Source:* [include/xmlsec/dl.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/dl.h#L55)
 
 Sets global crypto function table.
 
@@ -151,7 +151,7 @@ Sets global crypto functions/transforms/keys data/keys store table.
 xmlSecCryptoDLFunctionsPtr xmlSecCryptoDLGetFunctions(void);
 ```
 
-*Source:* [include/xmlsec/dl.h](https://github.com/lsh123/xmlsec/blob/1.3.11/include/xmlsec/dl.h#L56)
+*Source:* [include/xmlsec/dl.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/dl.h#L56)
 
 Gets global crypto function table.
 
