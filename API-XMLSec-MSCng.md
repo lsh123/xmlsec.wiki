@@ -1,4 +1,4 @@
-# XML Security Library for Microsoft CNG (1.3.12)
+# XML Security Library for Microsoft CNG (1.3.13)
 
 **API Group:** `xmlsec_mscng`
 
@@ -6,12 +6,12 @@ API reference for the xmlsec-mscng back-end (Microsoft Cryptography API: Next Ge
 
 ## Sub-groups
 
-- [MsCng Application Helpers](API-XMLSec-MSCng-App)
+- [MSCng Application Helpers](API-XMLSec-MSCng-App)
 
 - [MsCng Certificate Keys](API-XMLSec-MSCng-CertKeys)
 
-- [MsCng Crypto Engine](API-XMLSec-MSCng-Crypto)
+- [MSCng Crypto Engine](API-XMLSec-MSCng-Crypto)
 
-- [MsCng Keys Store](API-XMLSec-MSCng-KeysStore)
+- [MSCng Keys Store](API-XMLSec-MSCng-KeysStore)
 
 - [MsCng X.509 Support](API-XMLSec-MSCng-X509)

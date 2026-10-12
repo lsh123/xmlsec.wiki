@@ -12,13 +12,13 @@ XML tree functions.
 
 *Defined as:* `(((node)) ? ((const char*)((node)->name)) : NULL)`
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L33)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L32)
 
 Macro. Returns node's name.
 
 **Parameters:**
 
-- `node` — the pointer to node.
+- `node` — the pointer to the node.
 
 ---
 
@@ -28,11 +28,11 @@ Macro. Returns node's name.
        (('a' <= (c)) && ((c) <= 'f')) || \
        (('A' <= (c)) && ((c) <= 'F')) ) ? 1 : 0)`
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L134)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L133)
 
 Returns 1 if the character is a hex digit.
 
-Macro. Returns 1 if `is` a hex digit or 0 other wise. 
+Macro. Returns 1 if `c` is a hex digit or 0 otherwise. 
 
 **Parameters:**
 
@@ -44,7 +44,7 @@ Macro. Returns 1 if `is` a hex digit or 0 other wise.
 
 *Defined as:* `xmlSecFromHex(ch)`
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L144)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L143)
 
 Deprecated. Returns the hex value of a character.
 
@@ -52,7 +52,7 @@ Deprecated. Macro. Returns the hex value of the `ch`.
 
 **Parameters:**
 
-- `ch` — the character,
+- `ch` — the character.
 
 ---
 
@@ -68,13 +68,15 @@ Deprecated. Macro. Returns the hex value of the `ch`.
                 )                                                               \
         ))`
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L150)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L151)
 
 Macro. Returns the hex value of the `ch`.
 
+Macro. Returns the hex value of the `ch`. Any character that is not a hex digit (0-9, a-f, A-F) silently yields 0. 
+
 **Parameters:**
 
-- `ch` — the character,
+- `ch` — the character.
 
 ---
 
@@ -82,35 +84,37 @@ Macro. Returns the hex value of the `ch`.
 
 *Defined as:* `((xmlSecByte)((xmlSecFromHex(ch1) << 4) | (xmlSecFromHex(ch2))))`
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L167)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L168)
 
 Returns the hex value of a two-character pair.
 
-Macro. Returns the hex value of the pair (`c1` `c2`). 
+Macro. Returns the hex value of the pair (`ch1` `ch2`). 
 
 **Parameters:**
 
-- `ch1` — the first character,
-- `ch2` — the second character,
+- `ch1` — the first character.
+- `ch2` — the second character.
 
 ---
 
 ### `xmlSecToHex`
 
-*Defined as:* `((xmlChar)(                                                     \
-            ((0 <= (vv)) && ((vv) <= 9)) ? (vv) + '0' :                 \
-                (                                                       \
-                    ((10 <= (vv)) && ((vv) <= 15)) ? (vv) + 'A' : 0     \
-                )                                                       \
+*Defined as:* `((xmlChar)(                                                         \
+            ((0 <= (vv)) && ((vv) <= 9)) ? (vv) + '0' :                     \
+                (                                                           \
+                    ((10 <= (vv)) && ((vv) <= 15)) ? (vv) + 'A' - 10 : 0    \
+                )                                                           \
         ))`
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L173)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L176)
 
 Macro. Returns the hex character of the `vv`.
 
+Macro. Returns the hex character of the `vv`. Values outside the 0..15 range yield 0 (NUL). 
+
 **Parameters:**
 
-- `vv` — the value,
+- `vv` — the value.
 
 ---
 
@@ -122,9 +126,9 @@ Macro. Returns the hex character of the `vv`.
 typedef int(* xmlSecTreeWalkCallback) (xmlNodePtr cur, void *data))(xmlNodePtr cur, void *data);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L120)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L119)
 
-for XML tree walk.
+Callback invoked for XML tree walk.
 
 **Parameters:**
 
@@ -142,7 +146,7 @@ for XML tree walk.
 typedef const xmlSecQName2IntegerInfo* xmlSecQName2IntegerInfoConstPtr;
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L203)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L208)
 
 Pointer to constant QName <-> Integer conversion.
 
@@ -156,7 +160,7 @@ Pointer to constant QName <-> Integer conversion definition.
 typedef unsigned int xmlSecBitMask;
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L255)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L260)
 
 Bitmask datatype.
 
@@ -168,7 +172,7 @@ Bitmask datatype.
 typedef const xmlSecQName2BitMaskInfo* xmlSecQName2BitMaskInfoConstPtr;
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L272)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L279)
 
 Pointer to constant QName <-> Bitmask conversion.
 
@@ -184,7 +188,7 @@ Pointer to constant QName <-> Bitmask conversion definition.
 const xmlChar * xmlSecGetDefaultLineFeed(void);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L36)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L35)
 
 Gets the current default linefeed.
 
@@ -198,7 +202,7 @@ Gets the current default linefeed.
 void xmlSecSetDefaultLineFeed(const xmlChar *linefeed);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L37)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L36)
 
 Sets the current default linefeed.
 
@@ -216,7 +220,7 @@ The caller must ensure that the linefeed string exists for the lifetime of the p
 const xmlChar * xmlSecGetNodeNsHref(const xmlNodePtr cur);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L39)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L38)
 
 Gets the node's namespace href.
 
@@ -235,11 +239,11 @@ Gets the node's namespace href.
 xmlChar * xmlSecGetNodeContentAndTrim(const xmlNodePtr cur);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L40)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L39)
 
 Reads and trims XML node content.
 
-Reads `cur` node content and trims it (both sides). 
+Reads `cur` node content and trims it (both sides). The returned string is newly allocated and must be freed by the caller with xmlFree. 
 
 **Parameters:**
 
@@ -256,7 +260,7 @@ Reads `cur` node content and trims it (both sides).
 int xmlSecGetNodeContentAsSize(const xmlNodePtr cur, xmlSecSize defValue, xmlSecSize *res);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L41)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L40)
 
 Reads node content and converts it to an `xmlSecSize`.
 
@@ -279,7 +283,7 @@ Reads `cur` node content and converts it to `xmlSecSize` value.
 int xmlSecGetNodeContentAsHex(const xmlNodePtr cur, xmlSecBufferPtr res);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L44)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L43)
 
 Reads node content and hex-decodes it into a buffer.
 
@@ -301,7 +305,7 @@ Reads `cur` node content (whitespace-trimmed), hex-decodes it, and stores the re
 int xmlSecSetNodeContentAsHex(xmlNodePtr node, const xmlSecByte *data, xmlSecSize size);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L46)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L45)
 
 Hex-encodes data and sets it as node content.
 
@@ -324,7 +328,7 @@ Hex-encodes `data` and stores the result as node content for `node`.
 int xmlSecCheckNodeName(const xmlNodePtr cur, const xmlChar *name, const xmlChar *ns);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L49)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L48)
 
 Checks if a node has the given name and namespace.
 
@@ -333,7 +337,7 @@ Checks that the node has a given name and a given namespace href.
 **Parameters:**
 
 - `cur` — the pointer to an XML node.
-- `name` — the name,
+- `name` — the name.
 - `ns` — the namespace href.
 
 
@@ -347,7 +351,7 @@ Checks that the node has a given name and a given namespace href.
 xmlNodePtr xmlSecGetNextElementNode(xmlNodePtr cur);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L52)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L51)
 
 Searches for the next element node.
 
@@ -366,7 +370,7 @@ Searches for the next element node.
 xmlNodePtr xmlSecFindSibling(const xmlNodePtr cur, const xmlChar *name, const xmlChar *ns);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L53)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L52)
 
 Searches a node and its next siblings by name and namespace.
 
@@ -389,7 +393,7 @@ Searches `cur` and the next siblings of the `cur` node having given name and nam
 xmlNodePtr xmlSecFindChild(const xmlNodePtr parent, const xmlChar *name, const xmlChar *ns);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L56)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L55)
 
 Finds a direct child node by name and namespace.
 
@@ -412,11 +416,11 @@ Searches a direct child of the `parent` node having given name and namespace hre
 xmlNodePtr xmlSecFindParent(const xmlNodePtr cur, const xmlChar *name, const xmlChar *ns);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L59)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L58)
 
-Searches ancestor nodes by name and namespace.
+Searches a node and its ancestors by name and namespace.
 
-Searches the ancestors axis of the `cur` node for a node having given name and namespace href. 
+Searches the `cur` node itself and its ancestors (up to the document root, inclusive) for a node having given name and namespace href. 
 
 **Parameters:**
 
@@ -435,11 +439,11 @@ Searches the ancestors axis of the `cur` node for a node having given name and n
 xmlNodePtr xmlSecFindNode(const xmlNodePtr parent, const xmlChar *name, const xmlChar *ns);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L62)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L61)
 
-Searches child nodes by name and namespace.
+Searches for a node by name and namespace.
 
-Searches all children of the `parent` node having given name and namespace href. 
+Searches the `parent` node, all of its following siblings, and their entire subtrees for a node having the given name and namespace href. 
 
 **Parameters:**
 
@@ -458,7 +462,7 @@ Searches all children of the `parent` node having given name and namespace href.
 xmlNodePtr xmlSecAddChild(xmlNodePtr parent, const xmlChar *name, const xmlChar *ns);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L65)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L64)
 
 Adds a new child element with the given name and namespace.
 
@@ -481,7 +485,7 @@ Adds a child to the node `parent` with given `name` and namespace `ns`.
 xmlNodePtr xmlSecEnsureEmptyChild(xmlNodePtr parent, const xmlChar *name, const xmlChar *ns);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L68)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L67)
 
 Finds or creates an empty child element by name and namespace.
 
@@ -504,7 +508,7 @@ Searches a direct child of the `parent` node having given name and namespace hre
 xmlNodePtr xmlSecAddChildNode(xmlNodePtr parent, xmlNodePtr child);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L71)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L70)
 
 Adds `child` node to the `parent` node.
 
@@ -512,7 +516,7 @@ Adds `child` node to the `parent` node.
 
 - `parent` — the pointer to an XML node.
 - `child` — the new node.
-
+Note: in case of failure, the `parent` node might be left in an inconsistent state.
 
 **Returns:** pointer to the new node or NULL if an error occurs.
 
@@ -524,7 +528,7 @@ Adds `child` node to the `parent` node.
 xmlNodePtr xmlSecAddNextSibling(xmlNodePtr node, const xmlChar *name, const xmlChar *ns);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L73)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L72)
 
 Adds a new next-sibling element with the given name and namespace.
 
@@ -547,7 +551,7 @@ Adds next sibling to the node `node` with given `name` and namespace `ns`.
 xmlNodePtr xmlSecAddPrevSibling(xmlNodePtr node, const xmlChar *name, const xmlChar *ns);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L76)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L75)
 
 Adds a new previous-sibling element with the given name and namespace.
 
@@ -570,11 +574,13 @@ Adds prev sibling to the node `node` with given `name` and namespace `ns`.
 int xmlSecReplaceNode(xmlNodePtr node, xmlNodePtr newNode);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L80)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L79)
 
 Swaps a node with a new node in the XML tree.
 
-Swaps the `node` and `newNode` in the XML tree. 
+Swaps the `node` and `newNode` in the XML tree. Both the old and the new node must have the same node type.
+
+Note: on error, the state of the `newNode` is undefined and the caller should not make any assumptions about it. The recommended way is to release it with xmlUnlinkNode(newNode); xmlFreeNode(newNode); immediately.
 
 **Parameters:**
 
@@ -592,11 +598,13 @@ Swaps the `node` and `newNode` in the XML tree.
 int xmlSecReplaceNodeAndReturn(xmlNodePtr node, xmlNodePtr newNode, xmlNodePtr *replaced);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L82)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L81)
 
 Swaps a node with another and optionally returns the replaced node.
 
-Swaps the `node` and `newNode` in the XML tree. 
+Swaps the `node` and `newNode` in the XML tree. Both the old and the new node must have the same node type.
+
+Note: on error, the state of the `newNode` is undefined and the caller should not make any assumptions about it. The recommended way is to release it with xmlUnlinkNode(newNode); xmlFreeNode(newNode); immediately.
 
 **Parameters:**
 
@@ -615,9 +623,13 @@ Swaps the `node` and `newNode` in the XML tree.
 int xmlSecReplaceContent(xmlNodePtr node, xmlNodePtr newNode);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L86)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L85)
 
 Swaps the content of `node` and `newNode`.
+
+Swaps the content of `node` and `newNode`.
+
+Note: on error, the state of the `newNode` is undefined and the caller should not make any assumptions about it. The recommended way is to release it with xmlUnlinkNode(newNode); xmlFreeNode(newNode); immediately.
 
 **Parameters:**
 
@@ -635,9 +647,13 @@ Swaps the content of `node` and `newNode`.
 int xmlSecReplaceContentAndReturn(xmlNodePtr node, xmlNodePtr newNode, xmlNodePtr *replaced);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L88)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L87)
 
 Swaps the content of `node` and `newNode`, optionally returning replaced nodes.
+
+Swaps the content of `node` and `newNode`, optionally returning replaced nodes.
+
+Note: on error, the state of the `newNode` is undefined and the caller should not make any assumptions about it. The recommended way is to release it with xmlUnlinkNode(newNode); xmlFreeNode(newNode); immediately.
 
 **Parameters:**
 
@@ -656,7 +672,7 @@ Swaps the content of `node` and `newNode`, optionally returning replaced nodes.
 int xmlSecReplaceNodeBuffer(xmlNodePtr node, const xmlSecByte *buffer, xmlSecSize size);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L92)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L91)
 
 Replaces a node with parsed XML data from a buffer.
 
@@ -679,7 +695,7 @@ Swaps the `node` and the parsed XML data from the `buffer` in the XML tree.
 int xmlSecReplaceNodeBufferAndReturn(xmlNodePtr node, const xmlSecByte *buffer, xmlSecSize size, xmlNodePtr *replaced);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L95)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L94)
 
 Replaces a node with parsed XML data from a buffer, optionally returning replaced nodes.
 
@@ -703,7 +719,7 @@ Swaps the `node` and the parsed XML data from the `buffer` in the XML tree.
 int xmlSecNodeEncodeAndSetContent(xmlNodePtr node, const xmlChar *buffer);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L100)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L99)
 
 Encodes special characters in a buffer and sets it as node content.
 
@@ -725,7 +741,7 @@ Encodes "special" characters in the `buffer` and sets the result as the node con
 void xmlSecAddIDs(xmlDocPtr doc, xmlNodePtr node, const xmlChar **ids);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L103)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L102)
 
 Registers ID attributes from a node subtree in the document's ID table.
 
@@ -745,7 +761,7 @@ Walks thru all children of the `node` and adds all attributes from the `ids` lis
 xmlDocPtr xmlSecCreateTree(const xmlChar *rootNodeName, const xmlChar *rootNodeNs);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L106)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L105)
 
 Creates a new XML document with a single root node.
 
@@ -767,7 +783,7 @@ Creates a new XML tree with one root node `rootNodeName`.
 int xmlSecIsEmptyNode(xmlNodePtr node);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L108)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L107)
 
 Checks whether a node is empty (whitespace only).
 
@@ -788,11 +804,11 @@ Checks whether the `node` is empty (i.e. has only whitespaces children).
 int xmlSecIsEmptyString(const xmlChar *str);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L109)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L108)
 
 Checks whether a string contains only whitespace.
 
-Checks whether the `str` is empty (i.e. has only whitespaces children). 
+Checks whether the `str` is empty (i.e. contains only whitespace characters). 
 
 **Parameters:**
 
@@ -809,7 +825,7 @@ Checks whether the `str` is empty (i.e. has only whitespaces children).
 xmlChar * xmlSecGetQName(xmlNodePtr node, const xmlChar *href, const xmlChar *local);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L110)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L109)
 
 Creates a QName string from a namespace href and a local name.
 
@@ -832,7 +848,7 @@ Creates QName (prefix:local) from `href` and `local` in the context of the `node
 int xmlSecDepthFirstTreeWalk(xmlNodePtr node, xmlSecTreeWalkCallback callback, void *data);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L122)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L121)
 
 Walks thru the XML tree and calls a callback for each node.
 
@@ -855,7 +871,7 @@ Walks thru the XML tree starting from `node` and calls `callback` for each node.
 int xmlSecPrintXmlString(FILE *fd, const xmlChar *str);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L126)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L125)
 
 Encodes an XML string and writes it to a file descriptor.
 
@@ -867,7 +883,7 @@ Encodes the `str` (e.g. replaces '&' with '&') and writes it to `fd`.
 - `str` — the string
 
 
-**Returns:** he number of bytes transmitted or a negative value if an error occurs.
+**Returns:** the number of characters written or a negative value if an error occurs.
 
 ---
 
@@ -877,7 +893,7 @@ Encodes the `str` (e.g. replaces '&' with '&') and writes it to `fd`.
 xmlSecQName2IntegerInfoConstPtr xmlSecQName2IntegerGetInfo(xmlSecQName2IntegerInfoConstPtr info, int intValue);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L205)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L210)
 
 Maps integer `intValue` to a QName prefix.
 
@@ -897,11 +913,11 @@ Maps integer `intValue` to a QName prefix.
 int xmlSecQName2IntegerGetInteger(xmlSecQName2IntegerInfoConstPtr info, const xmlChar *qnameHref, const xmlChar *qnameLocalPart, int *intValue);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L208)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L213)
 
 Maps a QName to an integer value.
 
-Maps qname qname to an integer and returns it in `intValue`. 
+Maps a qname to an integer and returns it in `intValue`. 
 
 **Parameters:**
 
@@ -911,7 +927,7 @@ Maps qname qname to an integer and returns it in `intValue`.
 - `intValue` — the pointer to result integer value.
 
 
-**Returns:** 0 on success or a negative value if an error occurs,
+**Returns:** 0 on success or a negative value if an error occurs.
 
 ---
 
@@ -921,7 +937,7 @@ Maps qname qname to an integer and returns it in `intValue`.
 int xmlSecQName2IntegerGetIntegerFromString(xmlSecQName2IntegerInfoConstPtr info, xmlNodePtr node, const xmlChar *qname, int *intValue);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L212)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L217)
 
 Converts a QName string to an integer value.
 
@@ -935,7 +951,7 @@ Converts `qname` into integer in context of `node`.
 - `intValue` — the pointer to result integer value.
 
 
-**Returns:** 0 on success or a negative value if an error occurs,
+**Returns:** 0 on success or a negative value if an error occurs.
 
 ---
 
@@ -945,11 +961,11 @@ Converts `qname` into integer in context of `node`.
 xmlChar * xmlSecQName2IntegerGetStringFromInteger(xmlSecQName2IntegerInfoConstPtr info, xmlNodePtr node, int intValue);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L217)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L222)
 
 Creates a QName string from an integer value.
 
-Creates qname string for `intValue` in context of given `node`. Caller is responsible for freeing returned string with `xmlFree`. 
+Creates qname string for `intValue` in context of given `node`. Caller is responsible for freeing returned string with xmlFree(). 
 
 **Parameters:**
 
@@ -958,7 +974,7 @@ Creates qname string for `intValue` in context of given `node`. Caller is respon
 - `intValue` — the integer value.
 
 
-**Returns:** pointer to newly allocated string on success or NULL if an error occurs,
+**Returns:** pointer to newly allocated string on success or NULL if an error occurs.
 
 ---
 
@@ -968,7 +984,7 @@ Creates qname string for `intValue` in context of given `node`. Caller is respon
 int xmlSecQName2IntegerNodeRead(xmlSecQName2IntegerInfoConstPtr info, xmlNodePtr node, int *intValue);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L221)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L226)
 
 Reads a node's content and converts it to an integer using QName mapping.
 
@@ -981,7 +997,7 @@ Reads the content of `node` and converts it to an integer using mapping from `in
 - `intValue` — the pointer to result integer value.
 
 
-**Returns:** 0 on success or a negative value if an error occurs,
+**Returns:** 0 on success or a negative value if an error occurs.
 
 ---
 
@@ -991,7 +1007,7 @@ Reads the content of `node` and converts it to an integer using mapping from `in
 int xmlSecQName2IntegerNodeWrite(xmlSecQName2IntegerInfoConstPtr info, xmlNodePtr node, const xmlChar *nodeName, const xmlChar *nodeNs, int intValue);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L224)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L229)
 
 Creates a child node holding a QName string for an integer value.
 
@@ -1004,9 +1020,9 @@ Creates new child node in `node` and sets its value to `intValue`.
 - `nodeName` — the child node name.
 - `nodeNs` — the child node namespace.
 - `intValue` — the integer value.
+Note: if xmlNodeSetContent() fails, the child node created by `xmlSecAddChild()` is left in the tree (not unlinked or freed).
 
-
-**Returns:** 0 on success or a negative value if an error occurs,
+**Returns:** 0 on success or a negative value if an error occurs.
 
 ---
 
@@ -1016,11 +1032,11 @@ Creates new child node in `node` and sets its value to `intValue`.
 int xmlSecQName2IntegerAttributeRead(xmlSecQName2IntegerInfoConstPtr info, xmlNodePtr node, const xmlChar *attrName, int *intValue);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L229)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L234)
 
 Reads an attribute's QName value and converts it to an integer.
 
-Gets the value of `attrName` atrtibute from `node` and converts it to integer according to `info`. 
+Gets the value of `attrName` attribute from `node` and converts it to integer according to `info`. 
 
 **Parameters:**
 
@@ -1030,7 +1046,7 @@ Gets the value of `attrName` atrtibute from `node` and converts it to integer ac
 - `intValue` — the pointer to result integer value.
 
 
-**Returns:** 0 on success or a negative value if an error occurs,
+**Returns:** 0 on success or a negative value if an error occurs.
 
 ---
 
@@ -1040,7 +1056,7 @@ Gets the value of `attrName` atrtibute from `node` and converts it to integer ac
 int xmlSecQName2IntegerAttributeWrite(xmlSecQName2IntegerInfoConstPtr info, xmlNodePtr node, const xmlChar *attrName, int intValue);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L233)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L238)
 
 Converts an integer to a QName and sets it as an attribute value.
 
@@ -1054,7 +1070,7 @@ Converts `intValue` to a qname and sets it to the value of attribute `attrName` 
 - `intValue` — the integer value.
 
 
-**Returns:** 0 on success or a negative value if an error occurs,
+**Returns:** 0 on success or a negative value if an error occurs.
 
 ---
 
@@ -1064,7 +1080,7 @@ Converts `intValue` to a qname and sets it to the value of attribute `attrName` 
 void xmlSecQName2IntegerDebugDump(xmlSecQName2IntegerInfoConstPtr info, int intValue, const xmlChar *name, FILE *output);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L237)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L242)
 
 Prints `intValue` into `output`.
 
@@ -1083,7 +1099,7 @@ Prints `intValue` into `output`.
 void xmlSecQName2IntegerDebugXmlDump(xmlSecQName2IntegerInfoConstPtr info, int intValue, const xmlChar *name, FILE *output);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L241)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L246)
 
 Prints `intValue` into `output` in XML format.
 
@@ -1102,7 +1118,7 @@ Prints `intValue` into `output` in XML format.
 xmlSecQName2BitMaskInfoConstPtr xmlSecQName2BitMaskGetInfo(xmlSecQName2BitMaskInfoConstPtr info, xmlSecBitMask mask);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L274)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L281)
 
 Converts `mask` to qname.
 
@@ -1122,19 +1138,19 @@ Converts `mask` to qname.
 int xmlSecQName2BitMaskGetBitMask(xmlSecQName2BitMaskInfoConstPtr info, const xmlChar *qnameLocalPart, const xmlChar *qnameHref, xmlSecBitMask *mask);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L277)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L284)
 
 Converts `qnameLocalPart` to `mask`.
 
 **Parameters:**
 
 - `info` — the qname<->bit mask mapping information.
-- `qnameHref` — the qname Href value.
 - `qnameLocalPart` — the qname LocalPart value.
+- `qnameHref` — the qname Href value.
 - `mask` — the pointer to result mask.
 
 
-**Returns:** 0 on success or a negative value if an error occurs,
+**Returns:** 0 on success or a negative value if an error occurs.
 
 ---
 
@@ -1144,7 +1160,7 @@ Converts `qnameLocalPart` to `mask`.
 int xmlSecQName2BitMaskNodesRead(xmlSecQName2BitMaskInfoConstPtr info, xmlNodePtr *node, const xmlChar *nodeName, const xmlChar *nodeNs, int stopOnUnknown, xmlSecBitMask *mask);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L281)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L288)
 
 Reads QName elements and accumulates their values into a bit mask.
 
@@ -1160,7 +1176,7 @@ Reads <`nodeNs:` and puts the result bit mask into `mask`. When function exits, 
 - `mask` — the pointer to result mask.
 
 
-**Returns:** 0 on success or a negative value if an error occurs,
+**Returns:** 0 on success or a negative value if an error occurs.
 
 ---
 
@@ -1170,21 +1186,21 @@ Reads <`nodeNs:` and puts the result bit mask into `mask`. When function exits, 
 int xmlSecQName2BitMaskGetBitMaskFromString(xmlSecQName2BitMaskInfoConstPtr info, xmlNodePtr node, const xmlChar *qname, xmlSecBitMask *mask);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L287)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L294)
 
 Converts a QName string to a bit mask value.
 
-Converts `qname` into integer in context of `node`. 
+Converts `qname` into a bit mask value in context of `node`. 
 
 **Parameters:**
 
-- `info` — the qname<->integer mapping information.
+- `info` — the qname<->bit mask mapping information.
 - `node` — the pointer to node.
 - `qname` — the qname string.
-- `mask` — the pointer to result msk value.
+- `mask` — the pointer to result mask value.
 
 
-**Returns:** 0 on success or a negative value if an error occurs,
+**Returns:** 0 on success or a negative value if an error occurs.
 
 ---
 
@@ -1194,7 +1210,7 @@ Converts `qname` into integer in context of `node`.
 xmlChar * xmlSecQName2BitMaskGetStringFromBitMask(xmlSecQName2BitMaskInfoConstPtr info, xmlNodePtr node, xmlSecBitMask mask);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L292)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L299)
 
 Creates a QName string from a bit mask value.
 
@@ -1202,12 +1218,12 @@ Creates qname string for `mask` in context of given `node`. Caller is responsibl
 
 **Parameters:**
 
-- `info` — the qname<->integer mapping information.
+- `info` — the qname<->bit mask mapping information.
 - `node` — the pointer to node.
 - `mask` — the mask.
 
 
-**Returns:** pointer to newly allocated string on success or NULL if an error occurs,
+**Returns:** pointer to newly allocated string on success or NULL if an error occurs.
 
 ---
 
@@ -1217,7 +1233,7 @@ Creates qname string for `mask` in context of given `node`. Caller is responsibl
 int xmlSecQName2BitMaskNodesWrite(xmlSecQName2BitMaskInfoConstPtr info, xmlNodePtr node, const xmlChar *nodeName, const xmlChar *nodeNs, xmlSecBitMask mask);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L296)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L303)
 
 Writes bit mask values as QName child elements.
 
@@ -1230,9 +1246,9 @@ Writes <`nodeNs:` with values from `mask` to `node`.
 - `nodeName` — the mask nodes name.
 - `nodeNs` — the mask nodes namespace.
 - `mask` — the bit mask.
+Note: if xmlNodeSetContent() fails, the child node created by `xmlSecAddChild()` is left in the tree (not unlinked or freed).
 
-
-**Returns:** 0 on success or a negative value if an error occurs,
+**Returns:** 0 on success or a negative value if an error occurs.
 
 ---
 
@@ -1242,7 +1258,7 @@ Writes <`nodeNs:` with values from `mask` to `node`.
 void xmlSecQName2BitMaskDebugDump(xmlSecQName2BitMaskInfoConstPtr info, xmlSecBitMask mask, const xmlChar *name, FILE *output);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L301)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L308)
 
 Prints debug information about a bit mask.
 
@@ -1263,7 +1279,7 @@ Prints debug information about `mask` to `output`.
 void xmlSecQName2BitMaskDebugXmlDump(xmlSecQName2BitMaskInfoConstPtr info, xmlSecBitMask mask, const xmlChar *name, FILE *output);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L305)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L312)
 
 Prints debug information about a bit mask in XML format.
 
@@ -1281,10 +1297,10 @@ Prints debug information about `mask` to `output` in XML format.
 ### `xmlSecWin32ConvertLocaleToUnicode`
 
 ```c
-wchar_t * xmlSecWin32ConvertLocaleToUnicode(const char *str);
+LPWSTR xmlSecWin32ConvertLocaleToUnicode(const char *str);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L317)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L324)
 
 Converts input string from current system locale to Unicode.
 
@@ -1300,10 +1316,10 @@ Converts input string from current system locale to Unicode.
 ### `xmlSecWin32ConvertUtf8ToUnicode`
 
 ```c
-wchar_t * xmlSecWin32ConvertUtf8ToUnicode(const xmlChar *str);
+LPWSTR xmlSecWin32ConvertUtf8ToUnicode(const xmlChar *str);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L319)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L326)
 
 Converts input string from UTF8 to Unicode.
 
@@ -1319,10 +1335,10 @@ Converts input string from UTF8 to Unicode.
 ### `xmlSecWin32ConvertUnicodeToUtf8`
 
 ```c
-xmlChar * xmlSecWin32ConvertUnicodeToUtf8(const \ wchar_t *str);
+xmlChar * xmlSecWin32ConvertUnicodeToUtf8(LPCWSTR str);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L320)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L327)
 
 Converts input string from Unicode to UTF8.
 
@@ -1341,7 +1357,7 @@ Converts input string from Unicode to UTF8.
 xmlChar * xmlSecWin32ConvertLocaleToUtf8(const char *str);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L322)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L329)
 
 Converts input string from locale to UTF8.
 
@@ -1360,7 +1376,7 @@ Converts input string from locale to UTF8.
 char * xmlSecWin32ConvertUtf8ToLocale(const xmlChar *str);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L323)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L330)
 
 Converts input string from UTF8 to locale.
 
@@ -1376,10 +1392,10 @@ Converts input string from UTF8 to locale.
 ### `xmlSecWin32ConvertTstrToUtf8`
 
 ```c
-xmlChar * xmlSecWin32ConvertTstrToUtf8(const \ char *str);
+xmlChar * xmlSecWin32ConvertTstrToUtf8(LPCTSTR str);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L325)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L332)
 
 Converts a TSTR string (locale or Unicode) to UTF-8.
 
@@ -1397,10 +1413,10 @@ Converts input string from TSTR (locale or Unicode) to UTF8.
 ### `xmlSecWin32ConvertUtf8ToTstr`
 
 ```c
-char * xmlSecWin32ConvertUtf8ToTstr(const xmlChar *str);
+LPTSTR xmlSecWin32ConvertUtf8ToTstr(const xmlChar *str);
 ```
 
-*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmltree.h#L326)
+*Source:* [include/xmlsec/xmltree.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmltree.h#L333)
 
 Converts a UTF-8 string to TSTR (locale or Unicode).
 

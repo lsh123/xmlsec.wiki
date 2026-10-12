@@ -16,9 +16,9 @@ X509 key data implementation.
 
 *Defined as:* `STACK_OF(X509)`
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/openssl/x509.h#L27)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/openssl/x509.h#L27)
 
-Macro. To make docbook happy.
+Stack of X509 certificates. DEPRECATED. Use STACK_OF(X509) directly.
 
 ---
 
@@ -26,9 +26,9 @@ Macro. To make docbook happy.
 
 *Defined as:* `STACK_OF(X509_CRL)`
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/openssl/x509.h#L32)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/openssl/x509.h#L33)
 
-Macro. To make docbook happy.
+Stack of X509 CRLs. DEPRECATED. Use STACK_OF(X509_CRL) directly.
 
 ---
 
@@ -36,7 +36,7 @@ Macro. To make docbook happy.
 
 *Defined as:* `xmlSecOpenSSLKeyDataX509GetKlass()`
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/openssl/x509.h#L37)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/openssl/x509.h#L38)
 
 The OpenSSL X509 data klass.
 
@@ -46,7 +46,7 @@ The OpenSSL X509 data klass.
 
 *Defined as:* `xmlSecOpenSSLKeyDataRawX509CertGetKlass()`
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/openssl/x509.h#L63)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/openssl/x509.h#L64)
 
 The OpenSSL raw X509 certificate klass.
 
@@ -56,7 +56,7 @@ The OpenSSL raw X509 certificate klass.
 
 *Defined as:* `xmlSecOpenSSLX509StoreGetKlass()`
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/openssl/x509.h#L70)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/openssl/x509.h#L71)
 
 The OpenSSL X509 store klass.
 
@@ -70,7 +70,7 @@ The OpenSSL X509 store klass.
 xmlSecKeyDataId xmlSecOpenSSLKeyDataX509GetKlass(void);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/openssl/x509.h#L39)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/openssl/x509.h#L40)
 
 The OpenSSL X509 key data klass.
 
@@ -86,7 +86,7 @@ The OpenSSL X509 key data klass ([http://www.w3.org/TR/xmldsig-core/#sec-X509Dat
 X509 * xmlSecOpenSSLKeyDataX509GetKeyCert(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/openssl/x509.h#L41)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/openssl/x509.h#L42)
 
 Gets the certificate from which the key was extracted.
 
@@ -95,7 +95,7 @@ Gets the certificate from which the key was extracted.
 - `data` — the pointer to X509 key data.
 
 
-**Returns:** the key's certificate or NULL if key data was not used for key extraction or an error occurs.
+**Returns:** a borrowed pointer to the key's certificate, or NULL if key data was not used for key extraction or an error occurs; the caller must NOT free it.
 
 ---
 
@@ -105,15 +105,17 @@ Gets the certificate from which the key was extracted.
 int xmlSecOpenSSLKeyDataX509AdoptKeyCert(xmlSecKeyDataPtr data, X509 *cert);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/openssl/x509.h#L42)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/openssl/x509.h#L43)
 
-Adds certificate to the X509 key data and sets the it as the key's.
+Adds certificate to the X509 key data and sets it as the key's certificate.
+
+On success, ownership of `cert` transfers to xmlsec; on failure the caller retains ownership. This function DOES NOT check if the key matches the key cert (use `xmlSecOpenSSLAppKeyCertLoadBIO` that performs this check). 
 
 **Parameters:**
 
 - `data` — the pointer to X509 key data.
 - `cert` — the pointer to OpenSSL X509 certificate.
-certificate in `data`. On success, the `data` owns the cert. This function DOES NOT check if the key matches the key cert (use `xmlSecOpenSSLAppKeyCertLoadBIO` that performs this check).
+
 
 **Returns:** 0 on success or a negative value if an error occurs.
 
@@ -125,11 +127,11 @@ certificate in `data`. On success, the `data` owns the cert. This function DOES 
 int xmlSecOpenSSLKeyDataX509AdoptCert(xmlSecKeyDataPtr data, X509 *cert);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/openssl/x509.h#L45)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/openssl/x509.h#L46)
 
 Adds certificate to the X509 key data.
 
-Adds certificate to the X509 key data. On success, the `data` owns the cert. 
+On success, ownership of `cert` transfers to xmlsec; on failure the caller retains ownership. 
 
 **Parameters:**
 
@@ -147,7 +149,7 @@ Adds certificate to the X509 key data. On success, the `data` owns the cert.
 X509 * xmlSecOpenSSLKeyDataX509GetCert(xmlSecKeyDataPtr data, xmlSecSize pos);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/openssl/x509.h#L47)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/openssl/x509.h#L48)
 
 Gets a certificate from X509 key data.
 
@@ -157,7 +159,7 @@ Gets a certificate from X509 key data.
 - `pos` — the desired certificate position.
 
 
-**Returns:** the pointer to certificate or NULL if `pos` is larger than the number of certificates in `data` or an error occurs.
+**Returns:** a borrowed pointer to the certificate, or NULL if `pos` is larger than the number of certificates in `data` or an error occurs; the caller must NOT free it.
 
 ---
 
@@ -167,7 +169,7 @@ Gets a certificate from X509 key data.
 xmlSecSize xmlSecOpenSSLKeyDataX509GetCertsSize(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/openssl/x509.h#L49)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/openssl/x509.h#L50)
 
 Gets the number of certificates in `data`.
 
@@ -176,7 +178,7 @@ Gets the number of certificates in `data`.
 - `data` — the pointer to X509 key data.
 
 
-**Returns:** te number of certificates in `data`.
+**Returns:** the number of certificates in `data`.
 
 ---
 
@@ -186,9 +188,11 @@ Gets the number of certificates in `data`.
 int xmlSecOpenSSLKeyDataX509AdoptCrl(xmlSecKeyDataPtr data, X509_CRL *crl);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/openssl/x509.h#L51)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/openssl/x509.h#L52)
 
 Adds CRL to the X509 key data.
+
+On success, ownership of `crl` transfers to xmlsec; on failure the caller retains ownership. 
 
 **Parameters:**
 
@@ -206,7 +210,7 @@ Adds CRL to the X509 key data.
 X509_CRL * xmlSecOpenSSLKeyDataX509GetCrl(xmlSecKeyDataPtr data, xmlSecSize pos);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/openssl/x509.h#L53)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/openssl/x509.h#L54)
 
 Gets a CRL from X509 key data.
 
@@ -216,7 +220,7 @@ Gets a CRL from X509 key data.
 - `pos` — the desired CRL position.
 
 
-**Returns:** the pointer to CRL or NULL if `pos` is larger than the number of CRLs in `data` or an error occurs.
+**Returns:** a borrowed pointer to the CRL, or NULL if `pos` is larger than the number of CRLs in `data` or an error occurs; the caller must NOT free it.
 
 ---
 
@@ -226,7 +230,7 @@ Gets a CRL from X509 key data.
 xmlSecSize xmlSecOpenSSLKeyDataX509GetCrlsSize(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/openssl/x509.h#L55)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/openssl/x509.h#L56)
 
 Gets the number of CRLs in `data`.
 
@@ -235,7 +239,7 @@ Gets the number of CRLs in `data`.
 - `data` — the pointer to X509 key data.
 
 
-**Returns:** te number of CRLs in `data`.
+**Returns:** the number of CRLs in `data`.
 
 ---
 
@@ -245,7 +249,7 @@ Gets the number of CRLs in `data`.
 xmlSecKeyDataPtr xmlSecOpenSSLX509CertGetKey(X509 *cert);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/openssl/x509.h#L57)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/openssl/x509.h#L58)
 
 Extracts public key from the `cert`.
 
@@ -254,7 +258,7 @@ Extracts public key from the `cert`.
 - `cert` — the certificate.
 
 
-**Returns:** public key value or NULL if an error occurs.
+**Returns:** a new key data that the caller owns and must destroy with `xmlSecKeyDataDestroy()`, or NULL if an error occurs.
 
 ---
 
@@ -264,7 +268,7 @@ Extracts public key from the `cert`.
 xmlSecKeyDataId xmlSecOpenSSLKeyDataRawX509CertGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/openssl/x509.h#L65)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/openssl/x509.h#L66)
 
 The raw X509 certificates key data klass.
 
@@ -278,21 +282,35 @@ The raw X509 certificates key data klass.
 xmlSecKeyDataStoreId xmlSecOpenSSLX509StoreGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/openssl/x509.h#L73)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/openssl/x509.h#L73)
 
-The OpenSSL X509 certificates key data store klass.
+The OpenSSL X509 certificates store klass.
 
-**Returns:** the store klass.
+The OpenSSL X509 certificates key data store klass. 
+
+**Returns:** pointer to OpenSSL X509 certificates key data store klass.
 
 ---
 
 ### `xmlSecOpenSSLX509StoreVerify`
 
 ```c
-X509 * xmlSecOpenSSLX509StoreVerify(xmlSecKeyDataStorePtr store, STACK_OF(X509) *certs, STACK_OF(X509_CRL) *crls, xmlSecKeyInfoCtx *keyInfoCtx);
+X509 * xmlSecOpenSSLX509StoreVerify(xmlSecKeyDataStorePtr store, STACK_OF(X509) *certs, STACK_OF(X509_CRL) *crls, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/openssl/x509.h#L74)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/openssl/x509.h#L75)
+
+Verifies the given certificates list against the store.
+
+**Parameters:**
+
+- `store` — the pointer to the X509 key data store.
+- `certs` — the untrusted certificates stack.
+- `crls` — the CRLs stack.
+- `keyInfoCtx` — the pointer to the <dsig:KeyInfo/> element processing context.
+
+
+**Returns:** a borrowed pointer to the first verified certificate, or NULL if an error occurs; the caller must NOT free it.
 
 ---
 
@@ -302,23 +320,21 @@ X509 * xmlSecOpenSSLX509StoreVerify(xmlSecKeyDataStorePtr store, STACK_OF(X509) 
 int xmlSecOpenSSLX509StoreVerifyKey(xmlSecKeyDataStorePtr store, xmlSecKeyPtr key, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/openssl/x509.h#L78)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/openssl/x509.h#L79)
 
-Verifies `key` with the keys manager `mngr` created with `xmlSecCryptoAppDefaultKeysMngrInit`.
+Verifies `key` against the X509 store.
 
 **Parameters:**
 
-- `store` — the pointer to X509 key data store klass.
-- `key` — the pointer to key.
-- `keyInfoCtx` — the key info context for verification.
-function:
+- `store` — the pointer to the X509 key data store.
+- `key` — the pointer to the key.
+- `keyInfoCtx` — the pointer to the <dsig:KeyInfo/> element processing context.
+The function:
 
-- Checks that key certificate is present
-- Checks that key certificate is valid
+- Checks that the key certificate is present
+- Checks that the key certificate is valid
 
-Adds `key` to the keys manager `mngr` created with `xmlSecCryptoAppDefaultKeysMngrInit` function.
-
-**Returns:** 1 if key is verified, 0 otherwise, or a negative value if an error occurs.
+**Returns:** 1 if the key is verified, 0 otherwise, or a negative value if an error occurs.
 
 ---
 
@@ -328,7 +344,7 @@ Adds `key` to the keys manager `mngr` created with `xmlSecCryptoAppDefaultKeysMn
 int xmlSecOpenSSLX509StoreVerifyCrl(xmlSecKeyDataStorePtr store, X509_CRL *crl, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/openssl/x509.h#L81)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/openssl/x509.h#L82)
 
 Verifies `crl` by checking:
 
@@ -352,11 +368,11 @@ Verifies `crl` by checking:
 int xmlSecOpenSSLX509StoreAdoptCert(xmlSecKeyDataStorePtr store, X509 *cert, xmlSecKeyDataType type);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/openssl/x509.h#L84)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/openssl/x509.h#L85)
 
 Adds cert to the trusted or untrusted store.
 
-Adds trusted (root) or untrusted certificate to the store. 
+On success, ownership of `cert` transfers to the store; on failure the caller retains ownership. 
 
 **Parameters:**
 
@@ -375,9 +391,11 @@ Adds trusted (root) or untrusted certificate to the store.
 int xmlSecOpenSSLX509StoreAdoptCrl(xmlSecKeyDataStorePtr store, X509_CRL *crl);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/openssl/x509.h#L87)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/openssl/x509.h#L88)
 
 Adds X509 CRL to the store.
+
+On success, ownership of `crl` transfers to the store; on failure the caller retains ownership. 
 
 **Parameters:**
 
@@ -395,7 +413,7 @@ Adds X509 CRL to the store.
 int xmlSecOpenSSLX509StoreAddCertsPath(xmlSecKeyDataStorePtr store, const char *path);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/openssl/x509.h#L89)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/openssl/x509.h#L90)
 
 Adds all certs in the `path` to the list of trusted certs.
 
@@ -415,7 +433,7 @@ in `store`.
 int xmlSecOpenSSLX509StoreAddCertsFile(xmlSecKeyDataStorePtr store, const char *filename);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/openssl/x509.h#L91)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/openssl/x509.h#L92)
 
 Adds all certs in the file to the list of trusted certs.
 
@@ -432,10 +450,10 @@ in `store`. It is possible for the file to contain multiple certs.
 ### `xmlSecOpenSSLX509StoreFindCert`
 
 ```c
-X509 * xmlSecOpenSSLX509StoreFindCert(xmlSecKeyDataStorePtr store, xmlChar *subjectName, xmlChar *issuerName, xmlChar *issuerSerial, xmlChar *ski, xmlSecKeyInfoCtx *keyInfoCtx);
+X509 * xmlSecOpenSSLX509StoreFindCert(xmlSecKeyDataStorePtr store, xmlChar *subjectName, xmlChar *issuerName, xmlChar *issuerSerial, xmlChar *ski, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/openssl/x509.h#L99)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/openssl/x509.h#L100)
 
 Deprecated. Searches `store` for a certificate that matches given criteria.
 
@@ -449,17 +467,17 @@ Deprecated. Searches `store` for a certificate that matches given criteria.
 - `keyInfoCtx` — the pointer to <dsig:KeyInfo/> element processing context.
 
 
-**Returns:** pointer to found certificate or NULL if certificate is not found or an error occurs.
+**Returns:** a borrowed pointer to the found certificate, or NULL if certificate is not found or an error occurs; the caller must NOT free it.
 
 ---
 
 ### `xmlSecOpenSSLX509StoreFindCert_ex`
 
 ```c
-X509 * xmlSecOpenSSLX509StoreFindCert_ex(xmlSecKeyDataStorePtr store, xmlChar *subjectName, xmlChar *issuerName, xmlChar *issuerSerial, xmlSecByte *ski, xmlSecSize skiSize, xmlSecKeyInfoCtx *keyInfoCtx);
+X509 * xmlSecOpenSSLX509StoreFindCert_ex(xmlSecKeyDataStorePtr store, xmlChar *subjectName, xmlChar *issuerName, xmlChar *issuerSerial, xmlSecByte *ski, xmlSecSize skiSize, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/openssl/x509.h#L105)
+*Source:* [include/xmlsec/openssl/x509.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/openssl/x509.h#L106)
 
 Deprecated. Searches `store` for a certificate that matches given criteria.
 
@@ -474,6 +492,6 @@ Deprecated. Searches `store` for a certificate that matches given criteria.
 - `keyInfoCtx` — the pointer to <dsig:KeyInfo/> element processing context.
 
 
-**Returns:** pointer to found certificate or NULL if certificate is not found or an error occurs.
+**Returns:** a borrowed pointer to the found certificate, or NULL if certificate is not found or an error occurs; the caller must NOT free it.
 
 ---

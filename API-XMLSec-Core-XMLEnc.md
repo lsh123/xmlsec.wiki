@@ -8,45 +8,85 @@ XML Encryption support. [XML Encryption](http://www.w3.org/TR/xmlenc-core) imple
 
 ## Macros
 
-### `XMLSEC_ENC_RETURN_REPLACED_NODE`
+### `xmlEncCtxModeEncryptedData`
+
+*Defined as:* `xmlSecEncCtxModeEncryptedData`
+
+*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmlenc.h#L40)
+
+Deprecated. Use xmlSecEncCtxModeEncryptedData instead.
+
+---
+
+### `xmlEncCtxModeEncryptedKey`
+
+*Defined as:* `xmlSecEncCtxModeEncryptedKey`
+
+*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmlenc.h#L43)
+
+Deprecated. Use xmlSecEncCtxModeEncryptedKey instead.
+
+---
+
+### `xmlEncCtxMode`
+
+*Defined as:* `xmlSecEncCtxMode`
+
+*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmlenc.h#L47)
+
+Deprecated. Use `xmlSecEncCtxMode` instead.
+
+---
+
+### `XMLSEC_ENC_FLAGS_RETURN_REPLACED_NODE`
 
 *Defined as:* `0x00000001`
 
-*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmlenc.h#L53)
+*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmlenc.h#L66)
 
 If set, the replaced node will be returned in replacedNodeList.
 
-If this flag is set, then the replaced node will be returned in the replacedNodeList
+If this flag is set, then the replaced node will be returned in the replacedNodeList.
+
+---
+
+### `XMLSEC_ENC_RETURN_REPLACED_NODE`
+
+*Defined as:* `XMLSEC_ENC_FLAGS_RETURN_REPLACED_NODE`
+
+*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmlenc.h#L69)
+
+Deprecated. Use XMLSEC_ENC_FLAGS_RETURN_REPLACED_NODE instead.
 
 ---
 
 ## Enumerations
 
-### `xmlEncCtxMode`
+### `xmlSecEncCtxMode`
 
-*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmlenc.h#L33)
+*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmlenc.h#L34)
 
 The xmlSecEncCtx mode.
 
 | Value | Initializer | Description |
 |-------|-------------|-------------|
-| `xmlEncCtxModeEncryptedData` | `= 0` |  |
-| `xmlEncCtxModeEncryptedKey` | `` |  |
+| `xmlSecEncCtxModeEncryptedData` | `0` | the <enc:EncryptedData/> element processing. |
+| `xmlSecEncCtxModeEncryptedKey` | `` | the <enc:EncryptedKey/> element processing. |
 
 ---
 
 ### `xmlSecEncFailureReason`
 
-*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmlenc.h#L44)
+*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmlenc.h#L57)
 
 XML Encryption processing failure reason.
 
-XML Encryption processing failure reason. The application should use the returned value from the encrypt/decrypt functions first.
+XML Encryption processing failure reason. The application should use the returned value from the encrypt/decrypt functions to find out whether the operation succeeded or failed first; on failure the specific reason is stored in the failureReason field of `_xmlSecEncCtx`.
 
 | Value | Initializer | Description |
 |-------|-------------|-------------|
-| `xmlSecEncFailureReasonUnknown` | `= 0` |  |
-| `xmlSecEncFailureReasonKeyNotFound` | `` |  |
+| `xmlSecEncFailureReasonUnknown` | `0` | the failure reason is unknown. |
+| `xmlSecEncFailureReasonKeyNotFound` | `` | the key is not found. |
 
 ---
 
@@ -58,7 +98,7 @@ XML Encryption processing failure reason. The application should use the returne
 xmlSecEncCtxPtr xmlSecEncCtxCreate(xmlSecKeysMngrPtr keysMngr);
 ```
 
-*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmlenc.h#L96)
+*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmlenc.h#L112)
 
 Creates an enc:EncryptedData processing context.
 
@@ -79,7 +119,7 @@ Creates <enc:EncryptedData/> element processing context. The caller is responsib
 void xmlSecEncCtxDestroy(xmlSecEncCtxPtr encCtx);
 ```
 
-*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmlenc.h#L97)
+*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmlenc.h#L113)
 
 Destroys an enc:EncryptedData processing context.
 
@@ -97,11 +137,11 @@ Destroy context object created with `xmlSecEncCtxCreate` function.
 int xmlSecEncCtxInitialize(xmlSecEncCtxPtr encCtx, xmlSecKeysMngrPtr keysMngr);
 ```
 
-*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmlenc.h#L98)
+*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmlenc.h#L114)
 
 Initializes an enc:EncryptedData processing context.
 
-Initializes <enc:EncryptedData/> element processing context. The caller is responsible for cleaning up returned object by calling `xmlSecEncCtxFinalize` function.
+Initializes <enc:EncryptedData/> element processing context. The caller is responsible for cleaning it up by calling `xmlSecEncCtxFinalize` function.
 
 **Parameters:**
 
@@ -119,7 +159,7 @@ Initializes <enc:EncryptedData/> element processing context. The caller is respo
 void xmlSecEncCtxFinalize(xmlSecEncCtxPtr encCtx);
 ```
 
-*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmlenc.h#L100)
+*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmlenc.h#L116)
 
 Cleans up `encCtx` object.
 
@@ -135,11 +175,11 @@ Cleans up `encCtx` object.
 int xmlSecEncCtxCopyUserPref(xmlSecEncCtxPtr dst, xmlSecEncCtxPtr src);
 ```
 
-*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmlenc.h#L101)
+*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmlenc.h#L117)
 
 Copies user preferences from src to dst context.
 
-Copies user preference from `src` context to `dst`. 
+Copies user preferences from `src` context to `dst` context. 
 
 **Parameters:**
 
@@ -157,7 +197,7 @@ Copies user preference from `src` context to `dst`.
 void xmlSecEncCtxReset(xmlSecEncCtxPtr encCtx);
 ```
 
-*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmlenc.h#L103)
+*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmlenc.h#L119)
 
 Resets the context, keeping user settings.
 
@@ -175,7 +215,7 @@ Resets `encCtx` object, user settings are not touched.
 int xmlSecEncCtxBinaryEncrypt(xmlSecEncCtxPtr encCtx, xmlNodePtr tmpl, const xmlSecByte *data, xmlSecSize dataSize);
 ```
 
-*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmlenc.h#L104)
+*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmlenc.h#L120)
 
 Encrypts `data` according to template `tmpl`.
 
@@ -197,11 +237,13 @@ Encrypts `data` according to template `tmpl`.
 int xmlSecEncCtxXmlEncrypt(xmlSecEncCtxPtr encCtx, xmlNodePtr tmpl, xmlNodePtr node);
 ```
 
-*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmlenc.h#L108)
+*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmlenc.h#L124)
 
 Encrypts a node according to the template.
 
 Encrypts `node` according to template `tmpl`. If requested, `node` is replaced with result <enc:EncryptedData/> node.
+
+Note: on error, the state of the `tmpl` is undefined and the caller should not make any assumptions about it. The recommended way is to release it with xmlUnlinkNode(tmpl); xmlFreeNode(tmpl); immediately.
 
 **Parameters:**
 
@@ -220,7 +262,7 @@ Encrypts `node` according to template `tmpl`. If requested, `node` is replaced w
 int xmlSecEncCtxUriEncrypt(xmlSecEncCtxPtr encCtx, xmlNodePtr tmpl, const xmlChar *uri);
 ```
 
-*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmlenc.h#L111)
+*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmlenc.h#L127)
 
 Encrypts data from a URI according to the template.
 
@@ -243,7 +285,7 @@ Encrypts data from `uri` according to template `tmpl`.
 int xmlSecEncCtxDecrypt(xmlSecEncCtxPtr encCtx, xmlNodePtr node);
 ```
 
-*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmlenc.h#L114)
+*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmlenc.h#L130)
 
 Decrypts a node, replacing it if necessary.
 
@@ -265,7 +307,7 @@ Decrypts `node` and if necessary replaces `node` with decrypted data.
 xmlSecBufferPtr xmlSecEncCtxDecryptToBuffer(xmlSecEncCtxPtr encCtx, xmlNodePtr node);
 ```
 
-*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmlenc.h#L116)
+*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmlenc.h#L132)
 
 Decrypts `node` data to the result.
 
@@ -275,7 +317,7 @@ Decrypts `node` data to the result.
 - `node` — the pointer to <enc:EncryptedData/> node.
 
 
-**Returns:** a buffer with key on success or NULL if an error occurs.
+**Returns:** a buffer with the decrypted data on success or NULL if an error occurs.
 
 ---
 
@@ -285,7 +327,7 @@ Decrypts `node` data to the result.
 void xmlSecEncCtxDebugDump(xmlSecEncCtxPtr encCtx, FILE *output);
 ```
 
-*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmlenc.h#L118)
+*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmlenc.h#L134)
 
 Prints debug information about the context.
 
@@ -304,7 +346,7 @@ Prints the debug information about `encCtx` to `output`.
 void xmlSecEncCtxDebugXmlDump(xmlSecEncCtxPtr encCtx, FILE *output);
 ```
 
-*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmlenc.h#L120)
+*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmlenc.h#L136)
 
 Prints debug information about the context in XML format.
 
@@ -323,32 +365,32 @@ Prints the debug information about `encCtx` to `output` in XML format.
 xmlSecKeyPtr xmlSecEncCtxDerivedKeyGenerate(xmlSecEncCtxPtr encCtx, xmlSecKeyDataId keyId, xmlNodePtr node, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmlenc.h#L123)
+*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmlenc.h#L139)
 
 Generates (derives) a key from the DerivedKey node.
 
 Generates (derives) key from `node` ([https://www.w3.org/TR/xmlenc-core1/#sec-DerivedKey](https://www.w3.org/TR/xmlenc-core1/#sec-DerivedKey)): 
 
 ```c
-<elementname="DerivedKey"type="xenc11:DerivedKeyType"/>
-<complexTypename="DerivedKeyType">
-<sequence>
-<elementref="xenc11:KeyDerivationMethod"minOccurs="0"/>
-<elementref="xenc:ReferenceList"minOccurs="0"/>
-<elementname="DerivedKeyName"type="string"minOccurs="0"/>
-<elementname="MasterKeyName"type="string"minOccurs="0"/>
-</sequence>
-<attributename="Recipient"type="string"use="optional"/>
-<attributename=&quot;Id&quot;type="ID"use="optional"/>
-<attributename="Type"type="anyURI"use="optional"/>
+<element name="DerivedKey" type="xenc11:DerivedKeyType"/>
+<complexType name="DerivedKeyType">
+    <sequence>
+        <element ref="xenc11:KeyDerivationMethod" minOccurs="0"/>
+        <element ref="xenc:ReferenceList" minOccurs="0"/>
+        <element name="DerivedKeyName" type="string" minOccurs="0"/>
+        <element name="MasterKeyName" type="string" minOccurs="0"/>
+    </sequence>
+    <attribute name="Recipient" type="string" use="optional"/>
+    <attribute name=&quot;Id&quot; type="ID" use="optional"/>
+    <attribute name="Type" type="anyURI" use="optional"/>
 </complexType>
 
-<elementname="KeyDerivationMethod"type="xenc:KeyDerivationMethodType"/>
-<complexTypename="KeyDerivationMethodType">
-<sequence>
-<anynamespace="##any"minOccurs="0"maxOccurs="unbounded"/>
-</sequence>
-<attributename="Algorithm"type="anyURI"use="required"/>
+<element name="KeyDerivationMethod" type="xenc:KeyDerivationMethodType"/>
+<complexType name="KeyDerivationMethodType">
+    <sequence>
+        <any namespace="##any" minOccurs="0" maxOccurs="unbounded"/>
+    </sequence>
+    <attribute name="Algorithm" type="anyURI" use="required"/>
 </complexType>
 ```
 
@@ -370,7 +412,7 @@ Generates (derives) key from `node` ([https://www.w3.org/TR/xmlenc-core1/#sec-De
 xmlSecKeyPtr xmlSecEncCtxAgreementMethodGenerate(xmlSecEncCtxPtr encCtx, xmlSecKeyDataId keyId, xmlNodePtr node, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmlenc.h#L129)
+*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmlenc.h#L145)
 
 Generates a key from the AgreementMethod node.
 
@@ -394,7 +436,7 @@ Generates (derives) key from `node` ([https://www.w3.org/TR/xmlenc-core1/#sec-Ag
 int xmlSecEncCtxAgreementMethodXmlWrite(xmlSecEncCtxPtr encCtx, xmlNodePtr node, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmlenc.h#L134)
+*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmlenc.h#L150)
 
 Writes the AgreementMethod XML content into the node.
 
@@ -417,7 +459,7 @@ Writes the AgreementMethod XML content for the given `encCtx` into `node`.
 xmlSecKeyPtr xmlSecEncCtxEncapsulationMechanismGenerate(xmlSecEncCtxPtr encCtx, xmlSecKeyDataId keyId, xmlNodePtr node, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmlenc.h#L138)
+*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmlenc.h#L154)
 
 Generates a key from the EncapsulationMechanism node.
 
@@ -441,7 +483,7 @@ Generates (decapsulates) a key from `node:`
 int xmlSecEncCtxEncapsulationMechanismXmlWrite(xmlSecEncCtxPtr encCtx, xmlNodePtr node, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmlenc.h#L143)
+*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmlenc.h#L159)
 
 Writes the EncapsulationMechanism XML content into the node.
 
@@ -464,7 +506,7 @@ Writes the EncapsulationMechanism XML content for the given `encCtx` into `node`
 const char * xmlSecEncCtxGetFailureReasonString(xmlSecEncFailureReason failureReason);
 ```
 
-*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/xmlenc.h#L147)
+*Source:* [include/xmlsec/xmlenc.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/xmlenc.h#L163)
 
 Gets failure reason as a string.
 

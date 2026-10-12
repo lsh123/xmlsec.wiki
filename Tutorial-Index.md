@@ -1,6 +1,6 @@
 # XML Security Library Tutorial
 
-This tutorial explains how to use XML Security Library to perform
+This tutorial explains how to use the XML Security Library to perform
 XML Digital Signature and XML Encryption operations. For the complete
 API reference, see the [XML Security Library API Reference](API-Index).
 For code examples, see the [XML Security Library Examples](Examples-Index).
@@ -11,9 +11,9 @@ For code examples, see the [XML Security Library Examples](Examples-Index).
 * [Building the library](Tutorial-Install) — Building and installing
 the XML Security Library
 * [Compiling your application](Tutorial-Compiling-And-Linking) — Compiling
-and linking your application with XML Security Library
+and linking your application with the XML Security Library
 * [Initialization and shutdown](Tutorial-Init-And-Shutdown) — Initializing and
-shutting down the XML Security library and its dependencies
+shutting down the XML Security Library and its dependencies
 * [Signing and encrypting documents](Tutorial-Sign-And-Encrypt) — Signing XML
 documents and encrypting data using templates
 * [Creating dynamic templates](Tutorial-Creating-Templates) — Programmatically
@@ -22,7 +22,7 @@ constructing signature and encryption templates
 signatures and decrypting encrypted documents
 * [Keys](Tutorial-Using-Keys) — Key structure and key data objects
 * [Keys manager](Tutorial-Using-KeysMngr) — Managing keys with the built-in store,
-using keys manager for operations, and implementing custom stores
+using the keys manager for operations, and implementing custom stores
 * [Using X509 certificates](Tutorial-Using-X509-Certs) — Signing and verifying with
 X509 certificates
 * [Using context objects](Tutorial-Using-Contexts) — Controlling operations and
@@ -50,8 +50,8 @@ xmlsec-gnutls, xmlsec-gcrypt, xmlsec-nss, ...).
 ![The library structure and dependencies](images/structure.png)
 
 The core library has no dependencies on any crypto library and
-implements all engines as well as all non-crypto transforms (XML
-parser, C14N transforms, XPath and XSLT transforms, ...). The XML
+implements all non-crypto transforms (XML parser, C14N transforms,
+XPath and XSLT transforms, ...). The XML
 Security Crypto library implements crypto transforms, crypto key data,
 and key data stores. An application links against a particular XML
 Security Crypto library (or even multiple libraries), but the

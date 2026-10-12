@@ -2,8 +2,6 @@
 
 **API Group:** `xmlsec_core_base64`
 
-Base64 encoding/decoding functions and transform implementation.
-
 Base64 encoding/decoding functions.
 
 ## Macros
@@ -12,9 +10,11 @@ Base64 encoding/decoding functions.
 
 *Defined as:* `64`
 
-*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/base64.h#L26)
+*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/base64.h#L27)
 
-The default maximum base64 encoded line size.
+The initial default base64 encoded line size.
+
+The initial default base64 encoded line size; it can be changed at runtime with `xmlSecBase64SetDefaultLineSize()`.
 
 ---
 
@@ -26,9 +26,12 @@ The default maximum base64 encoded line size.
 int xmlSecBase64GetDefaultLineSize(void);
 ```
 
-*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/base64.h#L28)
+*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/base64.h#L29)
 
 Gets the current default line size.
+
+**Note:** Not thread-safe: the value is a process-wide global, set it before concurrent use of the base64 APIs (see xmlSecBase64SetDefaultLineSize).
+
 
 **Returns:** The current default line size.
 
@@ -40,13 +43,16 @@ Gets the current default line size.
 void xmlSecBase64SetDefaultLineSize(int columns);
 ```
 
-*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/base64.h#L29)
+*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/base64.h#L30)
 
 Sets the current default line size.
 
+**Note:** Not thread-safe: the value is a process-wide global. Call this function before any concurrent use of the base64 encode/decode APIs (e.g. during application initialization) and do not change it while other threads may be encoding.
+
+
 **Parameters:**
 
-- `columns` — number of columns
+- `columns` — number of columns; use 0 for no line breaks or a value greater than 1.
 
 ---
 
@@ -56,14 +62,14 @@ Sets the current default line size.
 xmlSecBase64CtxPtr xmlSecBase64CtxCreate(int encode, int columns);
 ```
 
-*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/base64.h#L37)
+*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/base64.h#L38)
 
 Allocates and initializes new base64 context.
 
 **Parameters:**
 
 - `encode` — the encode/decode flag (1 - encode, 0 - decode).
-- `columns` — the max line length.
+- `columns` — the max line length; use 0 for no line breaks or a value greater than 1.
 
 
 **Returns:** a pointer to newly created xmlSecBase64Ctx structure or NULL if an error occurs.
@@ -76,7 +82,7 @@ Allocates and initializes new base64 context.
 void xmlSecBase64CtxDestroy(xmlSecBase64CtxPtr ctx);
 ```
 
-*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/base64.h#L39)
+*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/base64.h#L40)
 
 Destroys base64 context.
 
@@ -92,15 +98,15 @@ Destroys base64 context.
 int xmlSecBase64CtxInitialize(xmlSecBase64CtxPtr ctx, int encode, int columns);
 ```
 
-*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/base64.h#L40)
+*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/base64.h#L41)
 
 Initializes new base64 context.
 
 **Parameters:**
 
-- `ctx` — the pointer to xmlSecBase64Ctx structure,
+- `ctx` — the pointer to xmlSecBase64Ctx structure.
 - `encode` — the encode/decode flag (1 - encode, 0 - decode)
-- `columns` — the max line length.
+- `columns` — the max line length; use 0 for no line breaks or a value greater than 1.
 
 
 **Returns:** 0 on success and a negative value otherwise.
@@ -113,13 +119,13 @@ Initializes new base64 context.
 void xmlSecBase64CtxFinalize(xmlSecBase64CtxPtr ctx);
 ```
 
-*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/base64.h#L43)
+*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/base64.h#L44)
 
 Frees all the resources allocated by `ctx`.
 
 **Parameters:**
 
-- `ctx` — the pointer to xmlSecBase64Ctx structure,
+- `ctx` — the pointer to xmlSecBase64Ctx structure.
 
 ---
 
@@ -129,7 +135,7 @@ Frees all the resources allocated by `ctx`.
 int xmlSecBase64CtxUpdate_ex(xmlSecBase64CtxPtr ctx, const xmlSecByte *in, xmlSecSize inSize, xmlSecByte *out, xmlSecSize outSize, xmlSecSize *outWritten);
 ```
 
-*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/base64.h#L44)
+*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/base64.h#L45)
 
 Encodes or decodes the next piece of data from input buffer.
 
@@ -155,7 +161,7 @@ Encodes or decodes the next piece of data from input buffer.
 int xmlSecBase64CtxFinal_ex(xmlSecBase64CtxPtr ctx, xmlSecByte *out, xmlSecSize outSize, xmlSecSize *outWritten);
 ```
 
-*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/base64.h#L50)
+*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/base64.h#L51)
 
 Finishes encoding or decoding and returns the result.
 
@@ -179,7 +185,7 @@ Encodes or decodes the last piece of data stored in the context and finalizes th
 xmlChar * xmlSecBase64Encode(const xmlSecByte *in, xmlSecSize inSize, int columns);
 ```
 
-*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/base64.h#L56)
+*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/base64.h#L57)
 
 Encodes data to a base64 string.
 
@@ -189,7 +195,7 @@ Encodes the data from input buffer and allocates the string for the result. The 
 
 - `in` — the input buffer.
 - `inSize` — the input buffer size.
-- `columns` — the output max line length (if 0 then no line breaks would be inserted)
+- `columns` — the output max line length; use 0 for no line breaks or a value greater than 1.
 
 
 **Returns:** newly allocated string with base64 encoded data or NULL if an error occurs.
@@ -202,17 +208,17 @@ Encodes the data from input buffer and allocates the string for the result. The 
 int xmlSecBase64Decode_ex(const xmlChar *str, xmlSecByte *out, xmlSecSize outSize, xmlSecSize *outWritten);
 ```
 
-*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/base64.h#L59)
+*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/base64.h#L60)
 
 Decodes a base64 encoded string into the output buffer.
 
-Decodes input base64 encoded string and puts result into the output buffer. 
+Decodes the base64 encoded string `str` into `out`. The input must be a NUL-terminated string. 
 
 **Parameters:**
 
-- `str` — the input buffer with base64 encoded string
-- `out` — the output buffer
-- `outSize` — the output buffer size
+- `str` — the NUL-terminated base64 encoded string to decode.
+- `out` — the output buffer.
+- `outSize` — the size of the output buffer.
 - `outWritten` — the pointer to store the number of bytes written into the output.
 
 
@@ -226,15 +232,15 @@ Decodes input base64 encoded string and puts result into the output buffer.
 int xmlSecBase64DecodeInPlace(xmlChar *str, xmlSecSize *outWritten);
 ```
 
-*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/base64.h#L63)
+*Source:* [include/xmlsec/base64.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/base64.h#L64)
 
-Decodes a base64 encoded string in-place.
+Decodes a base64 encoded string in place.
 
-Decodes input base64 encoded string from `str` "in-place" (i.e. puts results into `str` buffer). 
+Decodes the base64 encoded string `str` in place (i.e. puts the result into the `str` buffer). The input must be a NUL-terminated string. 
 
 **Parameters:**
 
-- `str` — the input/output buffer
+- `str` — the NUL-terminated base64 encoded string to decode in place.
 - `outWritten` — the pointer to store the number of bytes written into the output.
 
 

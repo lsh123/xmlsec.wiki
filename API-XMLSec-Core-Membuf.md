@@ -12,7 +12,7 @@ Memory buffer transform functions.
 
 *Defined as:* `xmlSecTransformMemBufGetKlass()`
 
-*Source:* [include/xmlsec/membuf.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/membuf.h#L30)
+*Source:* [include/xmlsec/membuf.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/membuf.h#L28)
 
 The Memory Buffer transform klass.
 
@@ -26,7 +26,7 @@ The Memory Buffer transform klass.
 xmlSecTransformId xmlSecTransformMemBufGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/membuf.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/membuf.h#L32)
+*Source:* [include/xmlsec/membuf.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/membuf.h#L30)
 
 The memory buffer transform (used to store the data that go through it).
 
@@ -40,7 +40,7 @@ The memory buffer transform (used to store the data that go through it).
 xmlSecBufferPtr xmlSecTransformMemBufGetBuffer(xmlSecTransformPtr transform);
 ```
 
-*Source:* [include/xmlsec/membuf.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/membuf.h#L33)
+*Source:* [include/xmlsec/membuf.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/membuf.h#L31)
 
 Gets the pointer to memory buffer transform buffer.
 

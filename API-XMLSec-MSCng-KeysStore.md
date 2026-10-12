@@ -1,8 +1,8 @@
-# MsCng Keys Store
+# MSCng Keys Store
 
 **API Group:** `xmlsec_mscng_keysstore`
 
-MsCng-specific key store implementation.
+MSCng-specific key store implementation.
 
 Keys store implementation for Microsoft Cryptography API: Next Generation (CNG).
 
@@ -12,9 +12,9 @@ Keys store implementation for Microsoft Cryptography API: Next Generation (CNG).
 
 *Defined as:* `xmlSecMSCngKeysStoreGetKlass()`
 
-*Source:* [include/xmlsec/mscng/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscng/keysstore.h#L21)
+*Source:* [include/xmlsec/mscng/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscng/keysstore.h#L22)
 
-A MSCng keys store klass id.
+An MSCng keys store klass id.
 
 ---
 
@@ -26,11 +26,11 @@ A MSCng keys store klass id.
 xmlSecKeyStoreId xmlSecMSCngKeysStoreGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/mscng/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscng/keysstore.h#L23)
+*Source:* [include/xmlsec/mscng/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscng/keysstore.h#L24)
 
-The MSCng list based keys store klass.
+The MSCng keys store klass.
 
-**Returns:** MSCng list based keys store klass.
+**Returns:** MSCng keys store klass.
 
 ---
 
@@ -40,13 +40,13 @@ The MSCng list based keys store klass.
 int xmlSecMSCngKeysStoreAdoptKey(xmlSecKeyStorePtr store, xmlSecKeyPtr key);
 ```
 
-*Source:* [include/xmlsec/mscng/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscng/keysstore.h#L24)
+*Source:* [include/xmlsec/mscng/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscng/keysstore.h#L25)
 
 Adds `key` to the `store`.
 
 **Parameters:**
 
-- `store` — the pointer to MSCng keys store.
+- `store` — the pointer to the MSCng keys store.
 - `key` — the pointer to key.
 
 
@@ -60,13 +60,13 @@ Adds `key` to the `store`.
 int xmlSecMSCngKeysStoreLoad(xmlSecKeyStorePtr store, const char *uri, xmlSecKeysMngrPtr keysMngr);
 ```
 
-*Source:* [include/xmlsec/mscng/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscng/keysstore.h#L26)
+*Source:* [include/xmlsec/mscng/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscng/keysstore.h#L27)
 
 Reads keys from an XML file.
 
 **Parameters:**
 
-- `store` — the pointer to MSCng keys store.
+- `store` — the pointer to the MSCng keys store.
 - `uri` — the filename.
 - `keysMngr` — the pointer to associated keys manager.
 
@@ -81,13 +81,13 @@ Reads keys from an XML file.
 int xmlSecMSCngKeysStoreSave(xmlSecKeyStorePtr store, const char *filename, xmlSecKeyDataType type);
 ```
 
-*Source:* [include/xmlsec/mscng/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscng/keysstore.h#L29)
+*Source:* [include/xmlsec/mscng/keysstore.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscng/keysstore.h#L30)
 
 Writes keys from `store` to an XML file.
 
 **Parameters:**
 
-- `store` — the pointer to MSCng keys store.
+- `store` — the pointer to the MSCng keys store.
 - `filename` — the filename.
 - `type` — the saved keys type (public, private, ...).
 

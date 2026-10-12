@@ -7,27 +7,27 @@
 <dsig:KeyInfo/> node parser functions. [KeyInfo](https://www.w3.org/TR/xmldsig-core/#sec-KeyInfo) is an optional element that enables the recipient(s) to obtain the key needed to validate the signature. KeyInfo may contain keys, names, certificates and other public key management information, such as in-band key distribution or key agreement data. Schema Definition:
 
 ```c
-<elementname="KeyInfo"type="ds:KeyInfoType"/>
-<complexTypename="KeyInfoType"mixed="true">
-<choicemaxOccurs="unbounded">
-<elementref="ds:KeyName"/>
-<elementref="ds:KeyValue"/>
-<elementref="ds:RetrievalMethod"/>
-<elementref="ds:X509Data"/>
-<elementref="ds:PGPData"/>
-<elementref="ds:SPKIData"/>
-<elementref="ds:MgmtData"/>
-<anyprocessContents="lax"namespace="##other"/>
-<!--(1,1)elementsfrom(0,unbounded)namespaces-->
-</choice>
-<attributename=&quot;Id&quot;type="ID"use="optional"/>
+<element name="KeyInfo" type="ds:KeyInfoType"/>
+<complexType name="KeyInfoType" mixed="true">
+  <choice maxOccurs="unbounded">
+     <element ref="ds:KeyName"/>
+     <element ref="ds:KeyValue"/>
+     <element ref="ds:RetrievalMethod"/>
+     <element ref="ds:X509Data"/>
+     <element ref="ds:PGPData"/>
+     <element ref="ds:SPKIData"/>
+     <element ref="ds:MgmtData"/>
+     <any processContents="lax" namespace="##other"/>
+     <!-- (1,1) elements from (0,unbounded) namespaces -->
+  </choice>
+  <attribute name=&quot;Id&quot; type="ID" use="optional"/>
 </complexType>
 ``` DTD: 
 
 ```c
-<!ELEMENTKeyInfo(#PCDATA|KeyName|KeyValue|RetrievalMethod|
-X509Data|PGPData|SPKIData|MgmtData%KeyInfo.ANY;)*>
-<!ATTLISTKeyInfoIdID#IMPLIED>
+<!ELEMENT KeyInfo (#PCDATA|KeyName|KeyValue|RetrievalMethod|
+                   X509Data|PGPData|SPKIData|MgmtData %KeyInfo.ANY;)* >
+<!ATTLIST KeyInfo  Id  ID   #IMPLIED >
 ```
 
 ## Macros
@@ -36,7 +36,7 @@ X509Data|PGPData|SPKIData|MgmtData%KeyInfo.ANY;)*>
 
 *Defined as:* `0x00000001`
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L52)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L55)
 
 Continue reading KeyInfo after key is found.
 
@@ -48,7 +48,7 @@ If flag is set then we will continue reading <dsig:KeyInfo /> element even when 
 
 *Defined as:* `0x00000002`
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L59)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L62)
 
 Abort on unknown KeyInfo child element.
 
@@ -60,11 +60,11 @@ If flag is set then we abort if an unknown <dsig:KeyInfo /> child is found.
 
 *Defined as:* `0x00000004`
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L66)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L69)
 
-Abort on unknown KeyName content.
+Deprecated. Abort on unknown KeyName content.
 
-If flags is set then we abort if an unknown key name (content of <dsig:KeyName /> element) is found.
+Deprecated, do not use. If flag is set then we abort if an unknown key name (content of <dsig:KeyName /> element) is found.
 
 ---
 
@@ -72,11 +72,11 @@ If flags is set then we abort if an unknown key name (content of <dsig:KeyName /
 
 *Defined as:* `0x00000008`
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L73)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L76)
 
 Abort on unknown KeyValue child element.
 
-If flags is set then we abort if an unknown <dsig:KeyValue /> child is found.
+If flag is set then we abort if an unknown <dsig:KeyValue /> child is found.
 
 ---
 
@@ -84,7 +84,7 @@ If flags is set then we abort if an unknown <dsig:KeyValue /> child is found.
 
 *Defined as:* `0x00000010`
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L80)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L83)
 
 Abort on unknown RetrievalMethod href.
 
@@ -96,11 +96,11 @@ If flag is set then we abort if an unknown href attribute of <dsig:RetrievalMeth
 
 *Defined as:* `0x00000020`
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L87)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L90)
 
 Abort when href doesn't match actual key data type.
 
-If flag is set then we abort if an href attribute <dsig:RetrievalMethod /> element does not match the real key data type.
+If flag is set then we abort if an href attribute of <dsig:RetrievalMethod /> element does not match the real key data type.
 
 ---
 
@@ -108,11 +108,11 @@ If flag is set then we abort if an href attribute <dsig:RetrievalMethod /> eleme
 
 *Defined as:* `0x00000100`
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L94)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L97)
 
 Abort on unknown X509Data child element.
 
-If flags is set then we abort if an unknown <dsig:X509Data /> child is found.
+If flag is set then we abort if an unknown <dsig:X509Data /> child is found.
 
 ---
 
@@ -120,7 +120,7 @@ If flags is set then we abort if an unknown <dsig:X509Data /> child is found.
 
 *Defined as:* `0x00000200`
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L101)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L104)
 
 Load certificates/CRLs without verification.
 
@@ -132,7 +132,7 @@ If flag is set then we'll load certificates or CRLs from <dsig:X509Data /> eleme
 
 *Defined as:* `0x00000400`
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L109)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L112)
 
 Stop on unresolved X509 certificate reference.
 
@@ -144,7 +144,7 @@ If flag is set then we'll stop when we could not resolve reference to certificat
 
 *Defined as:* `0x00000800`
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L116)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L119)
 
 Stop when X509Data returns no verified certificate.
 
@@ -152,15 +152,27 @@ If the flag is set then we'll stop when <dsig:X509Data /> element processing doe
 
 ---
 
-### `XMLSEC_KEYINFO_FLAGS_ENCKEY_DONT_STOP_ON_FAILED_DECRYPTION`
+### `XMLSEC_KEYINFO_FLAGS_ENCKEY_STOP_ON_FAILED_DECRYPTION`
 
 *Defined as:* `0x00001000`
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L123)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L128)
 
-Stop when EncryptedKey element processing fails.
+Stop when key recovery from an encrypted key element fails.
 
-If the flag is set then we'll stop when <enc:EncryptedKey /> element processing fails.
+If the flag is set then we'll stop when key recovery fails while processing <enc:EncryptedKey />, <enc11:DerivedKey />, <enc:AgreementMethod /> or <as:EncapsulationMechanism /> elements. Other processing errors always cause an abort regardless of this flag.
+
+---
+
+### `XMLSEC_KEYINFO_FLAGS_ENCKEY_DONT_STOP_ON_FAILED_DECRYPTION`
+
+*Defined as:* `XMLSEC_KEYINFO_FLAGS_ENCKEY_STOP_ON_FAILED_DECRYPTION`
+
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L135)
+
+Deprecated. Use XMLSEC_KEYINFO_FLAGS_ENCKEY_STOP_ON_FAILED_DECRYPTION instead.
+
+Deprecated, do not use. The old name ("DONT_STOP") contradicted the actual behavior (set = stop); it is kept only for source compatibility and maps to the same value.
 
 ---
 
@@ -168,11 +180,11 @@ If the flag is set then we'll stop when <enc:EncryptedKey /> element processing 
 
 *Defined as:* `0x00002000`
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L130)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L143)
 
 Stop when an empty node is found.
 
-If the flag is set then we'll stop when we found an empty node. Otherwise we just ignore it.
+If the flag is set then we'll stop when we find an empty node. Otherwise we just ignore it.
 
 ---
 
@@ -180,11 +192,11 @@ If the flag is set then we'll stop when we found an empty node. Otherwise we jus
 
 *Defined as:* `0x00004000`
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L136)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L149)
 
 Skip strict checking of certificates and CRLs.
 
-If the flag is set then we'll skip strict checking of certs and CRLs
+If the flag is set then we'll skip strict checking of certs and CRLs.
 
 ---
 
@@ -192,7 +204,7 @@ If the flag is set then we'll skip strict checking of certs and CRLs
 
 *Defined as:* `0x00008000`
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L145)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L158)
 
 Try any key matching requirements, not just referenced keys.
 
@@ -204,11 +216,11 @@ If the flag is set then we'll try to find any key that matches requirements (e.g
 
 *Defined as:* `0x00010000`
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L151)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L164)
 
 Skip time checks of certificates and CRLs.
 
-If the flag is set then we'll skip time checks of certs and CRLs
+If the flag is set then we'll skip time checks of certs and CRLs.
 
 ---
 
@@ -216,7 +228,7 @@ If the flag is set then we'll skip time checks of certs and CRLs
 
 *Defined as:* `xmlSecKeyDataNameGetKlass()`
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L216)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L231)
 
 The dsig:KeyName processing class.
 
@@ -226,7 +238,7 @@ The dsig:KeyName processing class.
 
 *Defined as:* `xmlSecKeyDataValueGetKlass()`
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L222)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L237)
 
 The dsig:KeyValue processing class.
 
@@ -236,7 +248,7 @@ The dsig:KeyValue processing class.
 
 *Defined as:* `xmlSecKeyDataRetrievalMethodGetKlass()`
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L228)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L243)
 
 The dsig:RetrievalMethod processing class.
 
@@ -246,7 +258,7 @@ The dsig:RetrievalMethod processing class.
 
 *Defined as:* `xmlSecKeyDataKeyInfoReferenceGetKlass()`
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L234)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L249)
 
 The dsig11:KeyInfoReference processing class.
 
@@ -256,7 +268,7 @@ The dsig11:KeyInfoReference processing class.
 
 *Defined as:* `xmlSecKeyDataEncryptedKeyGetKlass()`
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L241)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L256)
 
 The enc:EncryptedKey element processing class.
 
@@ -266,7 +278,7 @@ The enc:EncryptedKey element processing class.
 
 *Defined as:* `xmlSecKeyDataAgreementMethodGetKlass()`
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L247)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L262)
 
 The enc:AgreementMethod processing class.
 
@@ -276,7 +288,7 @@ The enc:AgreementMethod processing class.
 
 *Defined as:* `xmlSecKeyDataDerivedKeyGetKlass()`
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L253)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L268)
 
 The enc11:DerivedKey processing class.
 
@@ -286,7 +298,7 @@ The enc11:DerivedKey processing class.
 
 *Defined as:* `xmlSecKeyDataEncapsulationMechanismGetKlass()`
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L260)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L275)
 
 The as:EncapsulationMechanism processing class.
 
@@ -296,7 +308,7 @@ The as:EncapsulationMechanism processing class.
 
 ### `xmlSecKeyInfoMode`
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L42)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L45)
 
 The KeyInfo context operation mode.
 
@@ -304,8 +316,8 @@ The xmlSecKeyInfoCtx operation mode (read or write).
 
 | Value | Initializer | Description |
 |-------|-------------|-------------|
-| `xmlSecKeyInfoModeRead` | `= 0` |  |
-| `xmlSecKeyInfoModeWrite` | `` |  |
+| `xmlSecKeyInfoModeRead` | `0` | read <dsig:KeyInfo /> element. |
+| `xmlSecKeyInfoModeWrite` | `` | write <dsig:KeyInfo /> element. |
 
 ---
 
@@ -317,7 +329,7 @@ The xmlSecKeyInfoCtx operation mode (read or write).
 int xmlSecKeyInfoNodeRead(xmlNodePtr keyInfoNode, xmlSecKeyPtr key, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L31)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L34)
 
 Reads and parses a KeyInfo node to extract key data.
 
@@ -340,7 +352,7 @@ Parses the <dsig:KeyInfo/> element `keyInfoNode`, extracts the key data and stor
 int xmlSecKeyInfoNodeWrite(xmlNodePtr keyInfoNode, xmlSecKeyPtr key, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L34)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L37)
 
 Writes a key into a KeyInfo node template.
 
@@ -363,7 +375,7 @@ Writes the `key` into the <dsig:KeyInfo/> element template `keyInfoNode`.
 xmlSecKeyInfoCtxPtr xmlSecKeyInfoCtxCreate(xmlSecKeysMngrPtr keysMngr);
 ```
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L200)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L215)
 
 Allocates and initializes a KeyInfo processing context.
 
@@ -384,7 +396,7 @@ Allocates and initializes <dsig:KeyInfo/> element processing context. Caller is 
 void xmlSecKeyInfoCtxDestroy(xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L201)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L216)
 
 Destroys a KeyInfo processing context.
 
@@ -402,7 +414,7 @@ Destroys `keyInfoCtx` object created with `xmlSecKeyInfoCtxCreate` function.
 int xmlSecKeyInfoCtxInitialize(xmlSecKeyInfoCtxPtr keyInfoCtx, xmlSecKeysMngrPtr keysMngr);
 ```
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L202)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L217)
 
 Initializes a KeyInfo processing context.
 
@@ -424,7 +436,7 @@ Initializes <dsig:KeyInfo/> element processing context. Caller is responsible fo
 void xmlSecKeyInfoCtxFinalize(xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L204)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L219)
 
 Cleans up a KeyInfo processing context.
 
@@ -442,7 +454,7 @@ Cleans up the `keyInfoCtx` initialized with `xmlSecKeyInfoCtxInitialize` functio
 void xmlSecKeyInfoCtxReset(xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L205)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L220)
 
 Resets the KeyInfo context state.
 
@@ -460,7 +472,7 @@ Resets the `keyInfoCtx` state. User settings are not changed.
 int xmlSecKeyInfoCtxCopyUserPref(xmlSecKeyInfoCtxPtr dst, xmlSecKeyInfoCtxPtr src);
 ```
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L206)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L221)
 
 Copies user preferences between KeyInfo contexts.
 
@@ -482,11 +494,11 @@ Copies user preferences from `src` context to `dst` context.
 int xmlSecKeyInfoCtxCreateEncCtx(xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L208)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L223)
 
 Creates an encryption context for KeyInfo processing.
 
-Creates encryption context form processing <enc:EncryptedKey/> child of <dsig:KeyInfo/> element. 
+Creates encryption context for processing <enc:EncryptedKey/> child of <dsig:KeyInfo/> element. 
 
 **Parameters:**
 
@@ -503,7 +515,7 @@ Creates encryption context form processing <enc:EncryptedKey/> child of <dsig:Ke
 void xmlSecKeyInfoCtxDebugDump(xmlSecKeyInfoCtxPtr keyInfoCtx, FILE *output);
 ```
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L209)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L224)
 
 Prints KeyInfo context state for debugging.
 
@@ -522,7 +534,7 @@ Prints user settings and current context state to `output`.
 void xmlSecKeyInfoCtxDebugXmlDump(xmlSecKeyInfoCtxPtr keyInfoCtx, FILE *output);
 ```
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L211)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L226)
 
 Prints KeyInfo context state in XML format for debugging.
 
@@ -541,7 +553,7 @@ Prints user settings and current context state in XML format to `output`.
 xmlSecKeyDataId xmlSecKeyDataNameGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L217)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L232)
 
 Gets the KeyName element key data klass.
 
@@ -559,7 +571,7 @@ The KeyName element contains a string value (in which white space is significant
 xmlSecKeyDataId xmlSecKeyDataValueGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L223)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L238)
 
 Gets the KeyValue element key data klass.
 
@@ -577,7 +589,7 @@ The KeyValue element contains a single public key that may be useful in validati
 xmlSecKeyDataId xmlSecKeyDataRetrievalMethodGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L229)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L244)
 
 Gets the RetrievalMethod element key data klass.
 
@@ -595,7 +607,7 @@ RetrievalMethod uses the same syntax and dereferencing behavior as Reference's U
 xmlSecKeyDataId xmlSecKeyDataKeyInfoReferenceGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L235)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L250)
 
 Gets the KeyInfoReference element key data klass.
 
@@ -606,17 +618,17 @@ KeyInfoReference uses the same syntax and dereferencing behavior as Reference's 
 The result of dereferencing a KeyInfoReference MUST be a KeyInfo element, or an XML document with a KeyInfo element as the root.
 
 ```c
-<!--targetNamespace="http://www.w3.org/2009/xmldsig11#"-->
-<elementname="KeyInfoReference"type="dsig11:KeyInfoReferenceType"/>
-<complexTypename="KeyInfoReferenceType">
-<attributename="URI"type="anyURI"use="required"/>
-<attributename=&quot;Id&quot;type="ID"use="optional"/>
+<!-- targetNamespace="http://www.w3.org/2009/xmldsig11#" -->
+<element name="KeyInfoReference" type="dsig11:KeyInfoReferenceType"/>
+<complexType name="KeyInfoReferenceType">
+    <attribute name="URI" type="anyURI" use="required"/>
+    <attribute name=&quot;Id&quot; type="ID" use="optional"/>
 </complexType>
 ```
 
 [https://www.w3.org/TR/xmldsig-core1/#sec-KeyInfoReference](https://www.w3.org/TR/xmldsig-core1/#sec-KeyInfoReference)
 
-**Returns:** the<dsig11:KeyInfoReference/> element processing key data klass.
+**Returns:** the <dsig11:KeyInfoReference/> element processing key data klass.
 
 ---
 
@@ -626,7 +638,7 @@ The result of dereferencing a KeyInfoReference MUST be a KeyInfo element, or an 
 xmlSecKeyDataId xmlSecKeyDataEncryptedKeyGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L242)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L257)
 
 Gets the EncryptedKey element key data klass.
 
@@ -644,7 +656,7 @@ The EncryptedKey element is used to transport encryption keys from the originato
 xmlSecKeyDataId xmlSecKeyDataAgreementMethodGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L248)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L263)
 
 Gets the AgreementMethod element key data klass.
 
@@ -662,15 +674,15 @@ A Key Agreement algorithm provides for the derivation of a shared secret key bas
 xmlSecKeyDataId xmlSecKeyDataDerivedKeyGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L254)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L269)
 
 Gets the DerivedKey element key data klass.
 
-The<enc11:DerivedKey/> element key data klass ([https://www.w3.org/TR/xmlenc-core1/#sec-DerivedKey](https://www.w3.org/TR/xmlenc-core1/#sec-DerivedKey))
+The <enc11:DerivedKey/> element key data klass ([https://www.w3.org/TR/xmlenc-core1/#sec-DerivedKey](https://www.w3.org/TR/xmlenc-core1/#sec-DerivedKey))
 
 The DerivedKey element is used to transport information about a derived key from the originator to recipient(s). It may be used as a stand-alone XML document, be placed within an application document, or appear inside an EncryptedData or Signature element as a child of a ds:KeyInfo element. The key value itself is never sent by the originator. Rather, the originator provides information to the recipient(s) by which the recipient(s) can derive the same key value. When the key has been derived the resulting octets are made available to the EncryptionMethod or SignatureMethod algorithm without any additional processing.
 
-**Returns:** the<enc11:DerivedKey/> element processing key data klass.
+**Returns:** the <enc11:DerivedKey/> element processing key data klass.
 
 ---
 
@@ -680,7 +692,7 @@ The DerivedKey element is used to transport information about a derived key from
 xmlSecKeyDataId xmlSecKeyDataEncapsulationMechanismGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/keyinfo.h#L261)
+*Source:* [include/xmlsec/keyinfo.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/keyinfo.h#L276)
 
 Gets the EncapsulationMechanism element key data klass.
 

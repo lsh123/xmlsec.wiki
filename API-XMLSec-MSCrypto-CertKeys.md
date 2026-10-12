@@ -1,8 +1,8 @@
-# MsCrypto Certificate Keys
+# MSCrypto Certificate Keys
 
 **API Group:** `xmlsec_mscrypto_certkeys`
 
-Certificate-based key handling for the MsCrypto back-end.
+Certificate-based key handling for the MSCrypto back-end.
 
 Certificate keys support functions for Microsoft Crypto API.
 
@@ -11,17 +11,17 @@ Certificate keys support functions for Microsoft Crypto API.
 ### `xmlSecMSCryptoKeyDataGetCert`
 
 ```c
-void * xmlSecMSCryptoKeyDataGetCert(xmlSecKeyDataPtr data);
+PCCERT_CONTEXT xmlSecMSCryptoKeyDataGetCert(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/mscrypto/certkeys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/certkeys.h#L23)
+*Source:* [include/xmlsec/mscrypto/certkeys.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/certkeys.h#L22)
 
-Native MSCrypto certificate retrieval from xmlsec keydata. The.
+Native MSCrypto certificate retrieval from xmlsec keydata.
 
 **Parameters:**
 
 - `data` — the key data to retrieve certificate from.
-returned PCCERT_CONTEXT must not be released by the caller.
+Returned PCCERT_CONTEXT must not be released by the caller.
 
 **Returns:** PCCERT_CONTEXT on success or NULL otherwise.
 
@@ -30,18 +30,18 @@ returned PCCERT_CONTEXT must not be released by the caller.
 ### `xmlSecMSCryptoKeyDataGetKey`
 
 ```c
-void * xmlSecMSCryptoKeyDataGetKey(xmlSecKeyDataPtr data, xmlSecKeyDataType type);
+HCRYPTKEY xmlSecMSCryptoKeyDataGetKey(xmlSecKeyDataPtr data, xmlSecKeyDataType type);
 ```
 
-*Source:* [include/xmlsec/mscrypto/certkeys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/certkeys.h#L24)
+*Source:* [include/xmlsec/mscrypto/certkeys.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/certkeys.h#L23)
 
-Native MSCrypto key retrieval from xmlsec keydata. The.
+Native MSCrypto key retrieval from xmlsec keydata.
 
 **Parameters:**
 
-- `data` — the key data to retrieve certificate from.
-- `type` — type of key requested (public/private)
-returned HKEY must not be destroyed by the caller.
+- `data` — the key data to retrieve the key from.
+- `type` — type of key requested (public/private); currently ignored, the key is returned regardless of the requested type.
+Returned HKEY must not be destroyed by the caller.
 
 **Returns:** HKEY on success or NULL otherwise.
 
@@ -50,17 +50,19 @@ returned HKEY must not be destroyed by the caller.
 ### `xmlSecMSCryptoKeyDataGetDecryptKey`
 
 ```c
-void * xmlSecMSCryptoKeyDataGetDecryptKey(xmlSecKeyDataPtr data);
+HCRYPTKEY xmlSecMSCryptoKeyDataGetDecryptKey(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/mscrypto/certkeys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/certkeys.h#L26)
+*Source:* [include/xmlsec/mscrypto/certkeys.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/certkeys.h#L25)
 
-Native MSCrypto decrypt key retrieval from xmlsec keydata. The.
+Native MSCrypto decrypt key retrieval from xmlsec keydata.
 
 **Parameters:**
 
 - `data` — the key data pointer
-returned HKEY must not be destroyed by the caller.
+Returned HKEY must be destroyed by the caller using CryptDestroyKey.
+
+The keyspec recorded in the key data (ctx->dwKeySpec) is used to retrieve the user key: certificate-based and generated key pairs are acquired/created as AT_SIGNATURE, so hardcoding AT_KEYEXCHANGE made decrypt/keywrap retrieval fail with "wrong key type" on CSPs that enforce aiKeyAlg. When no keyspec was recorded, the legacy AT_KEYEXCHANGE default is kept.
 
 **Returns:** HKEY on success or NULL otherwise.
 
@@ -69,17 +71,17 @@ returned HKEY must not be destroyed by the caller.
 ### `xmlSecMSCryptoCertDup`
 
 ```c
-void * xmlSecMSCryptoCertDup(void *pCert);
+PCCERT_CONTEXT xmlSecMSCryptoCertDup(PCCERT_CONTEXT pCert);
 ```
 
-*Source:* [include/xmlsec/mscrypto/certkeys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/certkeys.h#L27)
+*Source:* [include/xmlsec/mscrypto/certkeys.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/certkeys.h#L26)
 
 Duplicates the `pCert`.
 
 **Parameters:**
 
 - `pCert` — the pointer to cert.
-
+The returned PCCERT_CONTEXT must be released by the caller with CertFreeCertificateContext.
 
 **Returns:** pointer to newly created PCCERT_CONTEXT object or NULL if an error occurs.
 
@@ -88,10 +90,10 @@ Duplicates the `pCert`.
 ### `xmlSecMSCryptoCertAdopt`
 
 ```c
-xmlSecKeyDataPtr xmlSecMSCryptoCertAdopt(void *pCert, xmlSecKeyDataType type);
+xmlSecKeyDataPtr xmlSecMSCryptoCertAdopt(PCCERT_CONTEXT pCert, xmlSecKeyDataType type);
 ```
 
-*Source:* [include/xmlsec/mscrypto/certkeys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/certkeys.h#L28)
+*Source:* [include/xmlsec/mscrypto/certkeys.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/certkeys.h#L27)
 
 Creates key data value from the cert.
 
@@ -99,7 +101,7 @@ Creates key data value from the cert.
 
 - `pCert` — the pointer to cert.
 - `type` — the expected key type.
-
+On success, the function takes ownership of the certificate context; the caller must not free it afterwards. On failure the function does not take ownership and the caller must free `pCert`.
 
 **Returns:** pointer to newly created xmlsec key or NULL if an error occurs.
 
@@ -108,10 +110,10 @@ Creates key data value from the cert.
 ### `xmlSecMSCryptoKeyDataGetMSCryptoProvider`
 
 ```c
-void * xmlSecMSCryptoKeyDataGetMSCryptoProvider(xmlSecKeyDataPtr data);
+HCRYPTPROV xmlSecMSCryptoKeyDataGetMSCryptoProvider(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/mscrypto/certkeys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/certkeys.h#L31)
+*Source:* [include/xmlsec/mscrypto/certkeys.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/certkeys.h#L30)
 
 Gets crypto provider handle.
 
@@ -120,17 +122,17 @@ Gets crypto provider handle.
 - `data` — the key data
 
 
-**Returns:** the crypto provider handler or 0 if there is an error.
+**Returns:** the crypto provider handle or 0 if there is an error.
 
 ---
 
 ### `xmlSecMSCryptoKeyDataGetMSCryptoKeySpec`
 
 ```c
-unsigned long xmlSecMSCryptoKeyDataGetMSCryptoKeySpec(xmlSecKeyDataPtr data);
+DWORD xmlSecMSCryptoKeyDataGetMSCryptoKeySpec(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/mscrypto/certkeys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/certkeys.h#L32)
+*Source:* [include/xmlsec/mscrypto/certkeys.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/certkeys.h#L31)
 
 Gets key spec info.
 
@@ -149,14 +151,14 @@ Gets key spec info.
 PCRYPT_KEY_PROV_INFO xmlSecMSCryptoKeyDataGetMSCryptoProviderInfo(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/mscrypto/certkeys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/certkeys.h#L33)
+*Source:* [include/xmlsec/mscrypto/certkeys.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/certkeys.h#L32)
 
 Gets key provider info.
 
 **Parameters:**
 
 - `data` — the key data
-
+The returned buffer is allocated by the library and must be freed by the caller with xmlFree.
 
 **Returns:** the key provider info.
 

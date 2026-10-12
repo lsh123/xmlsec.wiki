@@ -15,7 +15,7 @@ Encrypts an XML document using a session key wrapped with an RSA key from the ke
 /**
  * @brief XML Security Library example: Encrypting an XML file with a session key and a dynamically created template.
  * @details Encrypts an XML file using a dynamically created template and a session
- * DES key (encrypted with an RSA key).
+ * Triple DES key (encrypted with an RSA key).
  *
  * Usage:
  *
@@ -54,16 +54,19 @@ Encrypts an XML document using a session key wrapped with an RSA key from the ke
 #include <xmlsec/xmlenc.h>
 #include <xmlsec/templates.h>
 #include <xmlsec/crypto.h>
+#include <xmlsec/dl.h>
 
-xmlSecKeysMngrPtr load_rsa_keys(char* key_file);
+xmlSecKeysMngrPtr load_rsa_keys(const char* key_file);
 int encrypt_file(xmlSecKeysMngrPtr mngr, const char* xml_file, const char* key_name);
 
 int
 main(int argc, char **argv) {
-    xmlSecKeysMngrPtr mngr;
+    int xmlsec_initialized = 0;
+    xmlSecKeysMngrPtr mngr = NULL;
 #ifndef XMLSEC_NO_XSLT
     xsltSecurityPrefsPtr xsltSecPrefs = NULL;
 #endif /* XMLSEC_NO_XSLT */
+    int res = -1;
 
     assert(argv);
 
@@ -81,6 +84,10 @@ main(int argc, char **argv) {
 #ifndef XMLSEC_NO_XSLT
     /* disable all XSLT file and network access */
     xsltSecPrefs = xsltNewSecurityPrefs();
+    if(xsltSecPrefs == NULL) {
+        fprintf(stderr, "Error: failed to create the xslt security prefs\n");
+        goto done;
+    }
     xsltSetSecurityPrefs(xsltSecPrefs,  XSLT_SECPREF_READ_FILE,        xsltSecurityForbid);
     xsltSetSecurityPrefs(xsltSecPrefs,  XSLT_SECPREF_WRITE_FILE,       xsltSecurityForbid);
     xsltSetSecurityPrefs(xsltSecPrefs,  XSLT_SECPREF_CREATE_DIRECTORY, xsltSecurityForbid);
@@ -92,13 +99,13 @@ main(int argc, char **argv) {
     /* Init XMLSec */
     if(xmlSecInit() < 0) {
         fprintf(stderr, "Error: xmlsec initialization failed.\n");
-        return(-1);
+        goto done;
     }
 
     /* Check loaded library version */
     if(xmlSecCheckVersion() != 1) {
         fprintf(stderr, "Error: loaded xmlsec library version is not compatible.\n");
-        return(-1);
+        goto done;
     }
 
     /* Load default crypto engine if we are supporting dynamic
@@ -111,54 +118,56 @@ main(int argc, char **argv) {
         fprintf(stderr, "Error: unable to load default xmlsec-crypto library. Make sure\n"
                         "that you have it installed and check shared libraries path\n"
                         "(LD_LIBRARY_PATH and/or LTDL_LIBRARY_PATH) environment variables.\n");
-        return(-1);
+        goto done;
     }
 #endif /* XMLSEC_CRYPTO_DYNAMIC_LOADING */
 
     /* Init crypto library */
     if(xmlSecCryptoAppInit(NULL) < 0) {
         fprintf(stderr, "Error: crypto initialization failed.\n");
-        return(-1);
+        goto done;
     }
 
     /* Init xmlsec-crypto library */
     if(xmlSecCryptoInit() < 0) {
         fprintf(stderr, "Error: xmlsec-crypto initialization failed.\n");
-        return(-1);
+        goto done;
     }
+    xmlsec_initialized = 1;
 
     /* create keys manager and load keys */
     mngr = load_rsa_keys(argv[2]);
     if(mngr == NULL) {
-        return(-1);
+        goto done;
     }
 
     /* we use key filename as key name here */
     if(encrypt_file(mngr, argv[1], argv[2]) < 0) {
+        goto done;
+    }
+    res = 0; /* success */
+
+done:
+    /* destroy keys manager */
+    if(mngr != NULL) {
         xmlSecKeysMngrDestroy(mngr);
-        return(-1);
     }
 
-    /* destroy keys manager */
-    xmlSecKeysMngrDestroy(mngr);
+    /* shutdown xmlsec-crypto library and xmlsec itself */
+    if (xmlsec_initialized != 0) {
+        xmlSecCryptoShutdown();
+        xmlSecCryptoAppShutdown();
+        xmlSecShutdown();
+    }
 
-    /* Shutdown xmlsec-crypto library */
-    xmlSecCryptoShutdown();
-
-    /* Shutdown crypto library */
-    xmlSecCryptoAppShutdown();
-
-    /* Shutdown XMLSec */
-    xmlSecShutdown();
-
-    /* Shutdown LibXSLT / LibXML2*/
+    /* shutdown LibXSLT / LibXML2 */
 #ifndef XMLSEC_NO_XSLT
     xsltFreeSecurityPrefs(xsltSecPrefs);
     xsltCleanupGlobals();
 #endif /* XMLSEC_NO_XSLT */
     xmlCleanupParser();
 
-    return(0);
+    return(res);
 }
 
 /**
@@ -171,7 +180,7 @@ main(int argc, char **argv) {
  * occurs.
  */
 xmlSecKeysMngrPtr
-load_rsa_keys(char* key_file) {
+load_rsa_keys(const char* key_file) {
     xmlSecKeysMngrPtr mngr;
     xmlSecKeyPtr key;
 
@@ -192,17 +201,17 @@ load_rsa_keys(char* key_file) {
         return(NULL);
     }
 
-    /* load private RSA key */
+    /* load public or private RSA key */
     key = xmlSecCryptoAppKeyLoadEx(key_file, xmlSecKeyDataTypePublic | xmlSecKeyDataTypePrivate, xmlSecKeyDataFormatPem, NULL, NULL, NULL);
     if(key == NULL) {
-        fprintf(stderr,"Error: failed to load rsa key from file \"%s\"\n", key_file);
+        fprintf(stderr, "Error: failed to load rsa key from file \"%s\"\n", key_file);
         xmlSecKeysMngrDestroy(mngr);
         return(NULL);
     }
 
     /* set the key name to the file name; this is only an example */
     if(xmlSecKeySetName(key, BAD_CAST key_file) < 0) {
-        fprintf(stderr,"Error: failed to set key name for key from \"%s\"\n", key_file);
+        fprintf(stderr, "Error: failed to set key name for key from \"%s\"\n", key_file);
         xmlSecKeyDestroy(key);
         xmlSecKeysMngrDestroy(mngr);
         return(NULL);
@@ -212,7 +221,7 @@ load_rsa_keys(char* key_file) {
      * for destroying key
      */
     if(xmlSecCryptoAppDefaultKeysMngrAdoptKey(mngr, key) < 0) {
-        fprintf(stderr,"Error: failed to add key from \"%s\" to keys manager\n", key_file);
+        fprintf(stderr, "Error: failed to add key from \"%s\" to keys manager\n", key_file);
         xmlSecKeyDestroy(key);
         xmlSecKeysMngrDestroy(mngr);
         return(NULL);
@@ -222,11 +231,11 @@ load_rsa_keys(char* key_file) {
 }
 
 /**
- * @brief Encrypts an XML file using a session DES key and RSA key transport.
- * @details Encrypts #xml_file using a dynamically created template, a session DES key,
+ * @brief Encrypts an XML file using a session Triple DES key and RSA key transport.
+ * @details Encrypts #xml_file using a dynamically created template, a session Triple DES key,
  * and an RSA key from the keys manager.
  * @param mngr the pointer to keys manager.
- * @param xml_file the encryption template file name.
+ * @param xml_file the XML file name.
  * @param key_name the RSA key name.
  * @return 0 on success or a negative value if an error occurs.
  */
@@ -244,9 +253,13 @@ encrypt_file(xmlSecKeysMngrPtr mngr, const char* xml_file, const char* key_name)
     assert(xml_file);
     assert(key_name);
 
-    /* load template */
+    /* load XML file */
+#if LIBXML_VERSION >= 21300
+    doc = xmlReadFile(xml_file, NULL, XML_PARSE_PEDANTIC | XML_PARSE_NONET | XML_PARSE_NOENT | XML_PARSE_NO_XXE);
+#else /* LIBXML_VERSION >= 21300 */
     doc = xmlReadFile(xml_file, NULL, XML_PARSE_PEDANTIC | XML_PARSE_NONET | XML_PARSE_NOENT);
-    if ((doc == NULL) || (xmlDocGetRootElement(doc) == NULL)){
+#endif /* LIBXML_VERSION >= 21300 */
+    if ((doc == NULL) || (xmlDocGetRootElement(doc) == NULL)) {
         fprintf(stderr, "Error: unable to parse file \"%s\"\n", xml_file);
         goto done;
     }
@@ -278,7 +291,7 @@ encrypt_file(xmlSecKeysMngrPtr mngr, const char* xml_file, const char* key_name)
                                     xmlSecTransformRsaPkcs1Id,
                                     NULL, NULL, NULL);
     if(encKeyNode == NULL) {
-        fprintf(stderr, "Error: failed to add key info\n");
+        fprintf(stderr, "Error: failed to add EncryptedKey node\n");
         goto done;
     }
 
@@ -304,20 +317,20 @@ encrypt_file(xmlSecKeysMngrPtr mngr, const char* xml_file, const char* key_name)
     /* create encryption context */
     encCtx = xmlSecEncCtxCreate(mngr);
     if(encCtx == NULL) {
-        fprintf(stderr,"Error: failed to create encryption context\n");
+        fprintf(stderr, "Error: failed to create encryption context\n");
         goto done;
     }
 
     /* generate a Triple DES key */
     encCtx->encKey = xmlSecKeyGenerate(xmlSecKeyDataDesId, 192, xmlSecKeyDataTypeSession);
     if(encCtx->encKey == NULL) {
-        fprintf(stderr,"Error: failed to generate session des key\n");
+        fprintf(stderr, "Error: failed to generate session des key\n");
         goto done;
     }
 
     /* encrypt the data */
     if(xmlSecEncCtxXmlEncrypt(encCtx, encDataNode, xmlDocGetRootElement(doc)) < 0) {
-        fprintf(stderr,"Error: encryption failed\n");
+        fprintf(stderr, "Error: encryption failed\n");
         goto done;
     }
 
@@ -325,7 +338,10 @@ encrypt_file(xmlSecKeysMngrPtr mngr, const char* xml_file, const char* key_name)
     encDataNode = NULL;
 
     /* print encrypted data with document to stdout */
-    xmlDocDump(stdout, doc);
+    if(xmlDocDump(stdout, doc) < 0) {
+        fprintf(stderr, "Error: failed to write the encrypted document to stdout\n");
+        goto done;
+    }
 
     /* success */
     res = 0;
@@ -338,6 +354,7 @@ done:
     }
 
     if(encDataNode != NULL) {
+        xmlUnlinkNode(encDataNode);
         xmlFreeNode(encDataNode);
     }
 

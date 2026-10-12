@@ -1,4 +1,4 @@
-# XML Security Core Library (1.3.12)
+# XML Security Core Library (1.3.13)
 
 **API Group:** `xmlsec_core`
 
@@ -13,6 +13,8 @@ API reference for the xmlsec core library.
 - [Big Numbers](API-XMLSec-Core-Bn)
 
 - [Dynamic Buffer](API-XMLSec-Core-Buffer)
+
+- [Crypto Back-End Selection](API-XMLSec-Core-Crypto)
 
 - [Dynamic Loading](API-XMLSec-Core-Dl)
 
@@ -40,9 +42,11 @@ API reference for the xmlsec core library.
 
 - [Transforms Engine](API-XMLSec-Core-Transforms)
 
-- [XML Digital Signatures](API-XMLSec-Core-Xmldsig)
+- [X509 Data](API-XMLSec-Core-X509)
 
-- [XML Encryption](API-XMLSec-Core-Xmlenc)
+- [XML Digital Signatures](API-XMLSec-Core-XMLDSig)
+
+- [XML Encryption](API-XMLSec-Core-XMLEnc)
 
 - [XML Security Init/Shutdown](API-XMLSec-Core-Helpers)
 

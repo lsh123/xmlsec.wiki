@@ -1,12 +1,24 @@
-# MsCng Application Helpers
+# MSCng Application Helpers
 
 **API Group:** `xmlsec_mscng_app`
 
-High-level application helpers for the MsCng back-end.
+High-level application helpers for the MSCng back-end.
 
 Application support functions for MSCng.
 
 Common functions for the xmlsec1 command-line utility for the Microsoft Cryptography API: Next Generation (CNG).
+
+## Macros
+
+### `xmlSecMSCngAppGetCertStoreName`
+
+*Defined as:* `xmlSecMSCngAppGetLocalMachineCertStoreName`
+
+*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscng/app.h#L44)
+
+Deprecated alias for xmlSecMSCngAppGetLocalMachineCertStoreName.
+
+---
 
 ## Functions
 
@@ -16,7 +28,7 @@ Common functions for the xmlsec1 command-line utility for the Microsoft Cryptogr
 int xmlSecMSCngAppInit(const char *config);
 ```
 
-*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscng/app.h#L28)
+*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscng/app.h#L27)
 
 Initializes the MSCng crypto engine.
 
@@ -24,7 +36,7 @@ General crypto engine initialization. This function is used by the XMLSec comman
 
 **Parameters:**
 
-- `config` — the path to MSCng configuration (unused).
+- `config` — the cert store name (or a <user>:<machine> pair of names) parsed by xmlSecMSCngAppParseConfig, or NULL.
 
 
 **Returns:** 0 on success or a negative value otherwise.
@@ -37,7 +49,7 @@ General crypto engine initialization. This function is used by the XMLSec comman
 int xmlSecMSCngAppShutdown(void);
 ```
 
-*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscng/app.h#L29)
+*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscng/app.h#L28)
 
 Shuts down the MSCng crypto engine.
 
@@ -47,19 +59,31 @@ General crypto engine shutdown. This function is used by the XMLSec command-line
 
 ---
 
-### `xmlSecMSCngAppGetCertStoreName`
+### `xmlSecMSCngAppGetCurrentUserCertStoreName`
 
 ```c
-const char * xmlSecMSCngAppGetCertStoreName(void);
+LPCTSTR xmlSecMSCngAppGetCurrentUserCertStoreName(void);
 ```
 
-*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscng/app.h#L30)
+*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscng/app.h#L38)
 
-Gets the MSCng certs store name.
+Gets the MSCng cert store name for the current user.
 
-Gets the MS Cng certs store name set by `xmlSecMSCngAppInit` function.
+**Returns:** the cert store name set by `xmlSecMSCngAppInit` or NULL if it was not set. The returned string is owned by the library and is freed by `xmlSecMSCngAppShutdown`; do not free it. Copy it before shutdown if it is needed afterwards.
 
-**Returns:** the MS Cng certs name used by xmlsec-mscng.
+---
+
+### `xmlSecMSCngAppGetLocalMachineCertStoreName`
+
+```c
+LPCTSTR xmlSecMSCngAppGetLocalMachineCertStoreName(void);
+```
+
+*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscng/app.h#L39)
+
+Gets the MSCng cert store name for the local machine.
+
+**Returns:** the cert store name set by `xmlSecMSCngAppInit` or NULL if it was not set. The returned string is owned by the library and is freed by `xmlSecMSCngAppShutdown`; do not free it. Copy it before shutdown if it is needed afterwards.
 
 ---
 
@@ -69,7 +93,7 @@ Gets the MS Cng certs store name set by `xmlSecMSCngAppInit` function.
 int xmlSecMSCngAppDefaultKeysMngrInit(xmlSecKeysMngrPtr mngr);
 ```
 
-*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscng/app.h#L37)
+*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscng/app.h#L51)
 
 Initializes the default key manager for MSCng.
 
@@ -90,7 +114,7 @@ Initializes `mngr` with simple keys store `xmlSecSimpleKeysStoreId` and a defaul
 int xmlSecMSCngAppDefaultKeysMngrAdoptKey(xmlSecKeysMngrPtr mngr, xmlSecKeyPtr key);
 ```
 
-*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscng/app.h#L38)
+*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscng/app.h#L52)
 
 Adds `key` to the keys manager.
 
@@ -112,16 +136,14 @@ Adds `key` to the keys manager `mngr` created with `xmlSecMSCngAppDefaultKeysMng
 int xmlSecMSCngAppDefaultKeysMngrVerifyKey(xmlSecKeysMngrPtr mngr, xmlSecKeyPtr key, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscng/app.h#L40)
+*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscng/app.h#L54)
 
 Verifies `key` using the keys manager.
 
-Verifies `key` with the keys manager `mngr` created with `xmlSecCryptoAppDefaultKeysMngrInit` function:
+Verifies `key` with the keys manager `mngr` created with `xmlSecMSCngAppDefaultKeysMngrInit` function:
 
 - Checks that key certificate is present
 - Checks that key certificate is valid
-
-Adds `key` to the keys manager `mngr` created with `xmlSecCryptoAppDefaultKeysMngrInit` function.
 
 **Parameters:**
 
@@ -140,7 +162,7 @@ Adds `key` to the keys manager `mngr` created with `xmlSecCryptoAppDefaultKeysMn
 int xmlSecMSCngAppDefaultKeysMngrLoad(xmlSecKeysMngrPtr mngr, const char *uri);
 ```
 
-*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscng/app.h#L43)
+*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscng/app.h#L57)
 
 Loads the XML keys file into the keys manager.
 
@@ -162,7 +184,7 @@ Loads XML keys file from `uri` to the keys manager `mngr` created with `xmlSecMS
 int xmlSecMSCngAppDefaultKeysMngrSave(xmlSecKeysMngrPtr mngr, const char *filename, xmlSecKeyDataType type);
 ```
 
-*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscng/app.h#L45)
+*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscng/app.h#L59)
 
 Saves keys from `mngr` to XML keys file.
 
@@ -183,7 +205,7 @@ Saves keys from `mngr` to XML keys file.
 int xmlSecMSCngAppKeysMngrCertLoad(xmlSecKeysMngrPtr mngr, const char *filename, xmlSecKeyDataFormat format, xmlSecKeyDataType type);
 ```
 
-*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscng/app.h#L49)
+*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscng/app.h#L63)
 
 Reads a cert from a file and adds to the key store.
 
@@ -194,7 +216,7 @@ Reads cert from `filename` and adds to the list of trusted or known untrusted ce
 - `mngr` — the keys manager.
 - `filename` — the certificate file.
 - `format` — the certificate file format.
-- `type` — the flag that indicates is the certificate in `filename` trusted or not.
+- `type` — the flag that indicates if the certificate in `filename` is trusted or not.
 
 
 **Returns:** 0 on success or a negative value otherwise.
@@ -207,7 +229,7 @@ Reads cert from `filename` and adds to the list of trusted or known untrusted ce
 int xmlSecMSCngAppKeysMngrCertLoadMemory(xmlSecKeysMngrPtr mngr, const xmlSecByte *data, xmlSecSize dataSize, xmlSecKeyDataFormat format, xmlSecKeyDataType type);
 ```
 
-*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscng/app.h#L53)
+*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscng/app.h#L67)
 
 Reads cert from buffer and adds to the key store.
 
@@ -218,7 +240,7 @@ Reads cert from `data` and adds to the list of trusted or known untrusted certs 
 - `mngr` — the pointer to keys manager.
 - `data` — the certificate data.
 - `dataSize` — the certificate data size.
-- `format` — the certificate format (PEM or DER).
+- `format` — the certificate format (DER).
 - `type` — the certificate type (trusted/untrusted).
 
 
@@ -232,7 +254,7 @@ Reads cert from `data` and adds to the list of trusted or known untrusted certs 
 int xmlSecMSCngAppKeysMngrCrlLoad(xmlSecKeysMngrPtr mngr, const char *filename, xmlSecKeyDataFormat format);
 ```
 
-*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscng/app.h#L59)
+*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscng/app.h#L73)
 
 Reads CRLs from a file and adds to the store.
 
@@ -255,7 +277,7 @@ Reads crls from `filename` and adds to the list of crls in `store`.
 int xmlSecMSCngAppKeysMngrCrlLoadMemory(xmlSecKeysMngrPtr mngr, const xmlSecByte *data, xmlSecSize dataSize, xmlSecKeyDataFormat format);
 ```
 
-*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscng/app.h#L62)
+*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscng/app.h#L76)
 
 Reads CRLs from memory and adds to the store.
 
@@ -266,7 +288,7 @@ Reads crls from `data` and adds to the list of crls in `store`.
 - `mngr` — the pointer to keys manager.
 - `data` — the CRL data.
 - `dataSize` — the CRL data size.
-- `format` — the CRL format (PEM or DER).
+- `format` — the CRL format (DER).
 
 
 **Returns:** 0 on success or a negative value otherwise.
@@ -279,7 +301,7 @@ Reads crls from `data` and adds to the list of crls in `store`.
 int xmlSecMSCngAppKeysMngrCrlLoadAndVerify(xmlSecKeysMngrPtr mngr, const char *filename, xmlSecKeyDataFormat format, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscng/app.h#L66)
+*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscng/app.h#L80)
 
 Loads and verifies a CRL from a file.
 
@@ -289,7 +311,7 @@ Atomically loads and verifies a CRL from `filename`.
 
 - `mngr` — the keys manager.
 - `filename` — the CRL filename.
-- `format` — the CRL format (PEM or DER).
+- `format` — the CRL format (DER).
 - `keyInfoCtx` — the key info context for verification parameters.
 
 
@@ -303,18 +325,18 @@ Atomically loads and verifies a CRL from `filename`.
 xmlSecKeyPtr xmlSecMSCngAppKeyLoadEx(const char *filename, xmlSecKeyDataType type, xmlSecKeyDataFormat format, const char *pwd, void *pwdCallback, void *pwdCallbackCtx);
 ```
 
-*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscng/app.h#L78)
+*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscng/app.h#L92)
 
 Reads a key from a file.
 
 **Parameters:**
 
 - `filename` — the key filename.
-- `type` — the expected key type.
+- `type` — the expected key type. Not used by the MSCng back-end and ignored.
 - `format` — the key file format.
 - `pwd` — the key file password.
-- `pwdCallback` — the key password callback.
-- `pwdCallbackCtx` — the user context for password callback.
+- `pwdCallback` — the key password callback. Not supported by the MSCng back-end and ignored; the password must be supplied via `pwd`.
+- `pwdCallbackCtx` — the user context for password callback. Not supported by the MSCng back-end and ignored.
 
 
 **Returns:** pointer to the key or NULL if an error occurs.
@@ -327,7 +349,7 @@ Reads a key from a file.
 xmlSecKeyPtr xmlSecMSCngAppKeyLoadMemory(const xmlSecByte *data, xmlSecSize dataSize, xmlSecKeyDataFormat format, const char *pwd, void *pwdCallback, void *pwdCallbackCtx);
 ```
 
-*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscng/app.h#L84)
+*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscng/app.h#L98)
 
 Reads a key from the binary `data`.
 
@@ -337,8 +359,8 @@ Reads a key from the binary `data`.
 - `dataSize` — the key binary data size.
 - `format` — the key data format.
 - `pwd` — the key data password.
-- `pwdCallback` — the key password callback.
-- `pwdCallbackCtx` — the user context for password callback.
+- `pwdCallback` — the key password callback. Not supported by the MSCng back-end and ignored; the password must be supplied via `pwd`.
+- `pwdCallbackCtx` — the user context for password callback. Not supported by the MSCng back-end and ignored.
 
 
 **Returns:** pointer to the key or NULL if an error occurs.
@@ -351,7 +373,7 @@ Reads a key from the binary `data`.
 xmlSecKeyPtr xmlSecMSCngAppPkcs12Load(const char *filename, const char *pwd, void *pwdCallback, void *pwdCallbackCtx);
 ```
 
-*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscng/app.h#L91)
+*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscng/app.h#L105)
 
 Reads key and certificates from PKCS12 file.
 
@@ -360,9 +382,9 @@ Reads a key and all associated certificates from the PKCS12 file. For uniformity
 **Parameters:**
 
 - `filename` — the PKCS12 key filename.
-- `pwd` — the PKCS12 file password.
-- `pwdCallback` — the password callback.
-- `pwdCallbackCtx` — the user context for password callback.
+- `pwd` — the PKCS12 file password (UTF-8 encoded).
+- `pwdCallback` — the password callback. Not supported by the MSCng back-end and ignored; the password must be supplied via `pwd`.
+- `pwdCallbackCtx` — the user context for password callback. Not supported by the MSCng back-end and ignored.
 
 
 **Returns:** pointer to the key or NULL if an error occurs.
@@ -375,7 +397,7 @@ Reads a key and all associated certificates from the PKCS12 file. For uniformity
 xmlSecKeyPtr xmlSecMSCngAppPkcs12LoadMemory(const xmlSecByte *data, xmlSecSize dataSize, const char *pwd, void *pwdCallback, void *pwdCallbackCtx);
 ```
 
-*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscng/app.h#L95)
+*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscng/app.h#L109)
 
 Reads key and certs from PKCS12 binary data.
 
@@ -385,9 +407,9 @@ Reads a key and all associated certificates from the PKCS12 binary data. For uni
 
 - `data` — the key binary data.
 - `dataSize` — the key binary data size.
-- `pwd` — the PKCS12 password.
-- `pwdCallback` — the password callback.
-- `pwdCallbackCtx` — the user context for password callback.
+- `pwd` — the PKCS12 password (UTF-8 encoded).
+- `pwdCallback` — the password callback. Not supported by the MSCng back-end and ignored; the password must be supplied via `pwd`.
+- `pwdCallbackCtx` — the user context for password callback. Not supported by the MSCng back-end and ignored.
 
 
 **Returns:** pointer to the key or NULL if an error occurs.
@@ -400,7 +422,7 @@ Reads a key and all associated certificates from the PKCS12 binary data. For uni
 int xmlSecMSCngAppKeyCertLoad(xmlSecKeyPtr key, const char *filename, xmlSecKeyDataFormat format);
 ```
 
-*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscng/app.h#L100)
+*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscng/app.h#L114)
 
 Reads the certificate from a file and adds to key.
 
@@ -423,7 +445,7 @@ Reads the certificate from `filename` and adds it to key.
 int xmlSecMSCngAppKeyCertLoadMemory(xmlSecKeyPtr key, const xmlSecByte *data, xmlSecSize dataSize, xmlSecKeyDataFormat format);
 ```
 
-*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscng/app.h#L103)
+*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscng/app.h#L117)
 
 Reads the certificate from memory and adds to key.
 
@@ -447,7 +469,7 @@ Reads the certificate from memory buffer and adds it to key.
 void * xmlSecMSCngAppGetDefaultPwdCallback(void);
 ```
 
-*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscng/app.h#L109)
+*Source:* [include/xmlsec/mscng/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscng/app.h#L123)
 
 Gets default password callback.
 

@@ -14,15 +14,17 @@ Private/public keys implementation for NSS.
 xmlSecKeyDataPtr xmlSecNssPKIAdoptKey(SECKEYPrivateKey *privkey, SECKEYPublicKey *pubkey);
 ```
 
-*Source:* [include/xmlsec/nss/pkikeys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/pkikeys.h#L23)
+*Source:* [include/xmlsec/nss/pkikeys.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/nss/pkikeys.h#L22)
 
-Build a KeyData object from the given Private Key and Public.
+Build a KeyData object from the given Private Key and Public Key handles.
+
+On success, ownership of the `privkey` and `pubkey` handles transfers to the returned key data (the caller must not release them); on a NULL return the caller retains ownership and must release the handles itself. 
 
 **Parameters:**
 
 - `privkey` — the NSS Private Key handle
 - `pubkey` — the NSS Public Key handle
-Key handles.
+
 
 **Returns:** pointer to KeyData object or NULL if an error occurs.
 
@@ -34,9 +36,11 @@ Key handles.
 SECKEYPublicKey * xmlSecNssPKIKeyDataGetPubKey(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/nss/pkikeys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/pkikeys.h#L26)
+*Source:* [include/xmlsec/nss/pkikeys.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/nss/pkikeys.h#L25)
 
 Gets the Public Key from the key data.
+
+Returns NULL if the key data is not an NSS PKI key data object. 
 
 **Parameters:**
 
@@ -53,9 +57,11 @@ Gets the Public Key from the key data.
 SECKEYPrivateKey * xmlSecNssPKIKeyDataGetPrivKey(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/nss/pkikeys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/pkikeys.h#L28)
+*Source:* [include/xmlsec/nss/pkikeys.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/nss/pkikeys.h#L27)
 
 Gets the Private Key from the key data.
+
+Returns NULL if the key data is not an NSS PKI key data object. 
 
 **Parameters:**
 
@@ -72,7 +78,7 @@ Gets the Private Key from the key data.
 KeyType xmlSecNssPKIKeyDataGetKeyType(xmlSecKeyDataPtr data);
 ```
 
-*Source:* [include/xmlsec/nss/pkikeys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/pkikeys.h#L30)
+*Source:* [include/xmlsec/nss/pkikeys.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/nss/pkikeys.h#L29)
 
 Gets the Key Type from the key data.
 
@@ -91,7 +97,7 @@ Gets the Key Type from the key data.
 int xmlSecNssPKIKeyDataDuplicate(xmlSecKeyDataPtr dst, xmlSecKeyDataPtr src);
 ```
 
-*Source:* [include/xmlsec/nss/pkikeys.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/nss/pkikeys.h#L32)
+*Source:* [include/xmlsec/nss/pkikeys.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/nss/pkikeys.h#L31)
 
 Duplicates the keydata from src to dst.
 

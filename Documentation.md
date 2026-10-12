@@ -8,6 +8,6 @@
     * [OpenSSL](https://github.com/lsh123/xmlsec/wiki/API-XMLSec-OpenSSL)
     * [GnuTLS](https://github.com/lsh123/xmlsec/wiki/API-XMLSec-GnuTLS)
     * [NSS](https://github.com/lsh123/xmlsec/wiki/API-XMLSec-NSS)
-- [XMLSec Command Line utility man page](XMLSec-Man)
+- [XMLSec command line utility man page](XMLSec-Man)
 - [XMLSec GitHub Discussions](https://github.com/lsh123/xmlsec/discussions)
-- [Books](Related)
+- [Related Resources](Related)

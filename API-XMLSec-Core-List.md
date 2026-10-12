@@ -2,7 +2,7 @@
 
 **API Group:** `xmlsec_core_list`
 
-Generic doubly-linked list implementation.
+Generic dynamic array (vector) of pointers.
 
 Generic list structure functions.
 
@@ -12,13 +12,13 @@ Generic list structure functions.
 
 *Defined as:* `(((list) != NULL) ? xmlSecPtrListKlassGetName((list)->id) : NULL)`
 
-*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/list.h#L82)
+*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/list.h#L98)
 
-Macro. Returns lists's name.
+Macro. Returns list's name.
 
 **Parameters:**
 
-- `list` — the ponter to list.
+- `list` — the pointer to list.
 
 ---
 
@@ -26,11 +26,11 @@ Macro. Returns lists's name.
 
 *Defined as:* `((( list ) != NULL) && ((( list )->id) != NULL))`
 
-*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/list.h#L90)
+*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/list.h#L107)
 
-Macro. Returns 1 if list is not NULL and list->id is not NULL.
+Macro. Returns 1 if `list` is valid.
 
-Macro. Returns 1 if `list` is not NULL and `list->id` is not NULL or 0 otherwise. 
+Macro. Returns 1 if `list` is not NULL and `list->id` is not NULL, or 0 otherwise. 
 
 **Parameters:**
 
@@ -41,18 +41,18 @@ Macro. Returns 1 if `list` is not NULL and `list->id` is not NULL or 0 otherwise
 ### `xmlSecPtrListCheckId`
 
 *Defined as:* `(xmlSecPtrListIsValid(( list )) && \
-        ((( list )->id) == ( dataId )))`
+        ((( list )->id) == ( listId )))`
 
-*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/list.h#L98)
+*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/list.h#L115)
 
-Macro. Returns 1 if list is valid and list's id matches dataId.
+Macro. Returns 1 if `list's` id equals `listId`.
 
-Macro. Returns 1 if `list` is valid and `list's` id is equal to `dataId`. 
+Macro. Returns 1 if `list` is valid and `list's` id is equal to `listId`. 
 
 **Parameters:**
 
 - `list` — the pointer to list.
-- `dataId` — the list Id.
+- `listId` — the list Id.
 
 ---
 
@@ -60,7 +60,7 @@ Macro. Returns 1 if `list` is valid and `list's` id is equal to `dataId`.
 
 *Defined as:* `NULL`
 
-*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/list.h#L111)
+*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/list.h#L128)
 
 The "unknown" id.
 
@@ -70,7 +70,7 @@ The "unknown" id.
 
 *Defined as:* `(((klass) != NULL) ? ((klass)->name) : NULL)`
 
-*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/list.h#L149)
+*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/list.h#L173)
 
 Macro. Returns the list klass name.
 
@@ -84,7 +84,7 @@ Macro. Returns the list klass name.
 
 *Defined as:* `xmlSecStringListGetKlass()`
 
-*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/list.h#L160)
+*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/list.h#L184)
 
 Strings list klass.
 
@@ -98,7 +98,7 @@ Strings list klass.
 typedef const struct _xmlSecPtrListKlass xmlSecPtrListKlass;
 ```
 
-*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/list.h#L22)
+*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/list.h#L24)
 
 The pointer list klass.
 
@@ -110,9 +110,31 @@ The pointer list klass.
 typedef const struct _xmlSecPtrListKlass* xmlSecPtrListId;
 ```
 
-*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/list.h#L26)
+*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/list.h#L28)
 
 Pointer to `xmlSecPtrListKlass`.
+
+---
+
+### `xmlSecPtrListCompareMethod`
+
+```c
+typedef int(* xmlSecPtrListCompareMethod) (xmlSecPtr item1, xmlSecPtr item2))(xmlSecPtr item1, xmlSecPtr item2);
+```
+
+*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/list.h#L41)
+
+Compares two list items.
+
+A comparison function used by `xmlSecPtrListSort`. 
+
+**Parameters:**
+
+- `item1` — the first list item.
+- `item2` — the second list item.
+
+
+**Returns:** a value less than zero, zero, or greater than zero depending on whether `item1` should sort before, is equal to, or should sort after `item2`, respectively.
 
 ---
 
@@ -122,13 +144,15 @@ Pointer to `xmlSecPtrListKlass`.
 typedef xmlSecPtr(* xmlSecPtrDuplicateItemMethod) (xmlSecPtr ptr))(xmlSecPtr ptr);
 ```
 
-*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/list.h#L118)
+*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/list.h#L138)
 
 Duplicates item `ptr`.
 
+If this method is not NULL then the list klass must also provide `xmlSecPtrDestroyItemMethod` to release items duplicated by this method, including partial copies rolled back after an error. 
+
 **Parameters:**
 
-- `ptr` — the poinetr to list item.
+- `ptr` — the pointer to list item.
 
 
 **Returns:** pointer to new item copy or NULL if an error occurs.
@@ -141,13 +165,13 @@ Duplicates item `ptr`.
 typedef void(* xmlSecPtrDestroyItemMethod) (xmlSecPtr ptr))(xmlSecPtr ptr);
 ```
 
-*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/list.h#L124)
+*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/list.h#L144)
 
 Destroys list item `ptr`.
 
 **Parameters:**
 
-- `ptr` — the poinetr to list item.
+- `ptr` — the pointer to list item.
 
 ---
 
@@ -157,13 +181,13 @@ Destroys list item `ptr`.
 typedef void(* xmlSecPtrDebugDumpItemMethod) (xmlSecPtr ptr, FILE *output))(xmlSecPtr ptr, FILE *output);
 ```
 
-*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/list.h#L131)
+*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/list.h#L151)
 
-Prints debug information about `item` to `output`.
+Prints debug information about `ptr` to `output`.
 
 **Parameters:**
 
-- `ptr` — the poinetr to list item.
+- `ptr` — the pointer to list item.
 - `output` — the output FILE.
 
 ---
@@ -176,11 +200,11 @@ Prints debug information about `item` to `output`.
 void xmlSecPtrListSetDefaultAllocMode(xmlSecAllocMode defAllocMode, xmlSecSize defInitialSize);
 ```
 
-*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/list.h#L42)
+*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/list.h#L56)
 
 Sets the default allocation mode and initial list size.
 
-Sets new default allocation mode and minimal initial list size. 
+Sets new default allocation mode and minimal initial list size. Note: `defAllocMode` is not validated here (consistent with `xmlSecBufferSetDefaultAllocMode`); an invalid value is rejected with an error when a list actually grows (the allocation mode is validated at use time). 
 
 **Parameters:**
 
@@ -195,7 +219,7 @@ Sets new default allocation mode and minimal initial list size.
 int xmlSecPtrListInitialize(xmlSecPtrListPtr list, xmlSecPtrListId id);
 ```
 
-*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/list.h#L46)
+*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/list.h#L60)
 
 Initializes a list object.
 
@@ -217,7 +241,7 @@ Initializes the list of given klass. Caller is responsible for cleaning up by ca
 void xmlSecPtrListFinalize(xmlSecPtrListPtr list);
 ```
 
-*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/list.h#L48)
+*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/list.h#L62)
 
 Cleans up a list object.
 
@@ -235,7 +259,7 @@ Cleans up the list initialized with `xmlSecPtrListInitialize` function.
 xmlSecPtrListPtr xmlSecPtrListCreate(xmlSecPtrListId id);
 ```
 
-*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/list.h#L49)
+*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/list.h#L63)
 
 Creates a new list object.
 
@@ -256,7 +280,7 @@ Creates new list object. Caller is responsible for freeing returned list by call
 void xmlSecPtrListDestroy(xmlSecPtrListPtr list);
 ```
 
-*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/list.h#L50)
+*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/list.h#L64)
 
 Destroys a list object.
 
@@ -274,9 +298,9 @@ Destroys `list` created with `xmlSecPtrListCreate` function.
 void xmlSecPtrListEmpty(xmlSecPtrListPtr list);
 ```
 
-*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/list.h#L51)
+*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/list.h#L65)
 
-Remove all items from `list` (if any).
+Removes all items from `list` (if any).
 
 **Parameters:**
 
@@ -290,11 +314,11 @@ Remove all items from `list` (if any).
 int xmlSecPtrListCopy(xmlSecPtrListPtr dst, xmlSecPtrListPtr src);
 ```
 
-*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/list.h#L53)
+*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/list.h#L67)
 
 Copies items from one list to another.
 
-Copies `src` list items to `dst` list using duplicateItem method of the list klass. If duplicateItem method is NULL then we jsut copy pointers to items. 
+Copies `src` list items to `dst` list using duplicateItem method of the list klass. If duplicateItem is provided then the list klass must also provide destroyItem so partially copied items can be released on errors. If duplicateItem method is NULL then we just copy pointers to items, unless destroyItem is also provided, in which case the copy is rejected because finalizing both lists would free each shared item twice. 
 
 **Parameters:**
 
@@ -312,7 +336,7 @@ Copies `src` list items to `dst` list using duplicateItem method of the list kla
 xmlSecPtrListPtr xmlSecPtrListDuplicate(xmlSecPtrListPtr list);
 ```
 
-*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/list.h#L55)
+*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/list.h#L69)
 
 Creates a new copy of `list` and all its items.
 
@@ -331,7 +355,7 @@ Creates a new copy of `list` and all its items.
 xmlSecSize xmlSecPtrListGetSize(xmlSecPtrListPtr list);
 ```
 
-*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/list.h#L57)
+*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/list.h#L71)
 
 Gets list size.
 
@@ -350,7 +374,7 @@ Gets list size.
 xmlSecPtr xmlSecPtrListGetItem(xmlSecPtrListPtr list, xmlSecSize pos);
 ```
 
-*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/list.h#L58)
+*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/list.h#L72)
 
 Gets item from the list.
 
@@ -360,7 +384,7 @@ Gets item from the list.
 - `pos` — the item position.
 
 
-**Returns:** the list item at position `pos` or NULL if `pos` is greater than the number of items in the list or an error occurs.
+**Returns:** the list item at position `pos` or NULL if `pos` is greater than or equal to the number of items in the list or an error occurs.
 
 ---
 
@@ -370,7 +394,7 @@ Gets item from the list.
 int xmlSecPtrListAdd(xmlSecPtrListPtr list, xmlSecPtr item);
 ```
 
-*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/list.h#L60)
+*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/list.h#L74)
 
 Adds `item` to the end of the `list`.
 
@@ -390,11 +414,11 @@ Adds `item` to the end of the `list`.
 int xmlSecPtrListInsert(xmlSecPtrListPtr list, xmlSecPtr item, xmlSecSize pos);
 ```
 
-*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/list.h#L62)
+*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/list.h#L76)
 
 Inserts an item at the given position.
 
-Inserts `item` at the position `pos` in the `list`. 
+Inserts `item` at the position `pos` in the `list`. If `pos` is greater than or equal to the number of items in the `list`, the item is appended at the end of the list. 
 
 **Parameters:**
 
@@ -413,7 +437,7 @@ Inserts `item` at the position `pos` in the `list`.
 int xmlSecPtrListSet(xmlSecPtrListPtr list, xmlSecPtr item, xmlSecSize pos);
 ```
 
-*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/list.h#L65)
+*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/list.h#L79)
 
 Sets a list item at the given position.
 
@@ -423,7 +447,7 @@ Sets the value of list item at position `pos`. The old value is destroyed.
 
 - `list` — the pointer to list.
 - `item` — the item.
-- `pos` — the pos.
+- `pos` — the position.
 
 
 **Returns:** 0 on success or a negative value if an error occurs.
@@ -436,7 +460,7 @@ Sets the value of list item at position `pos`. The old value is destroyed.
 int xmlSecPtrListRemove(xmlSecPtrListPtr list, xmlSecSize pos);
 ```
 
-*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/list.h#L68)
+*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/list.h#L82)
 
 Destroys a list item at the given position.
 
@@ -458,7 +482,7 @@ Destroys list item at the position `pos` and shifts all following items towards 
 xmlSecPtr xmlSecPtrListRemoveAndReturn(xmlSecPtrListPtr list, xmlSecSize pos);
 ```
 
-*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/list.h#L70)
+*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/list.h#L84)
 
 Removes and returns a list item.
 
@@ -470,7 +494,7 @@ Remove the list item at the position `pos`, shift all following items towards th
 - `pos` — the position.
 
 
-**Returns:** the pointer to the list item.
+**Returns:** the pointer to the list item. The caller is responsible for destroying the returned item.
 
 ---
 
@@ -480,7 +504,7 @@ Remove the list item at the position `pos`, shift all following items towards th
 xmlSecPtr xmlSecPtrListPopLast(xmlSecPtrListPtr list);
 ```
 
-*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/list.h#L72)
+*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/list.h#L86)
 
 Removes and returns the last item from the list.
 
@@ -489,7 +513,29 @@ Removes and returns the last item from the list.
 - `list` — the pointer to list.
 
 
-**Returns:** the pointer to the last list item, or NULL if the list is empty.
+**Returns:** the pointer to the last list item, or NULL if the list is empty. The caller is responsible for destroying the returned item.
+
+---
+
+### `xmlSecPtrListSort`
+
+```c
+int xmlSecPtrListSort(xmlSecPtrListPtr list, xmlSecPtrListCompareMethod compare);
+```
+
+*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/list.h#L87)
+
+Sorts the items of a list in place.
+
+Sorts the items of `list` in place using the heapsort algorithm. The items are compared with the `compare` function, which must return a value less than zero, zero, or greater than zero depending on whether the first item should sort before, is equal to, or should sort after the second item, respectively. 
+
+**Parameters:**
+
+- `list` — the pointer to list.
+- `compare` — the comparison function (see `xmlSecPtrListCompareMethod`).
+
+
+**Returns:** 0 on success or a negative value if an error occurs.
 
 ---
 
@@ -499,7 +545,7 @@ Removes and returns the last item from the list.
 void xmlSecPtrListDebugDump(xmlSecPtrListPtr list, FILE *output);
 ```
 
-*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/list.h#L73)
+*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/list.h#L89)
 
 Prints debug info about a list.
 
@@ -518,7 +564,7 @@ Prints debug information about `list` to the `output`.
 void xmlSecPtrListDebugXmlDump(xmlSecPtrListPtr list, FILE *output);
 ```
 
-*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/list.h#L75)
+*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/list.h#L91)
 
 Prints debug info about a list in XML format.
 
@@ -537,7 +583,7 @@ Prints debug information about `list` to the `output` in XML format.
 xmlSecPtrListId xmlSecStringListGetKlass(void);
 ```
 
-*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/list.h#L162)
+*Source:* [include/xmlsec/list.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/list.h#L186)
 
 The strings list class.
 

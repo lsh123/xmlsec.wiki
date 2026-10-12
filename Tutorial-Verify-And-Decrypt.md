@@ -18,27 +18,27 @@ A typical signature verification process includes the following steps:
   [dsig:Signature](http://www.w3.org/TR/xmldsig-core/#sec-Signature)
   node.
 - Create a signature context using the
-  [xmlSecDSigCtxCreate](API-XMLSec-Core-Xmldsig#xmlsecdsigctxcreate)
+  [xmlSecDSigCtxCreate](API-XMLSec-Core-XMLDSig#xmlsecdsigctxcreate)
   function.
 - Load the verification key(s), X509 certificates, etc. into the
   [keys manager](API-XMLSec-Core-KeysMngr#xmlseckeysmngrcreate)
   or set the key in the signature context (the `signKey` member of the
-  [xmlSecDSigCtx](API-XMLSec-Core-Xmldsig#xmlsecdsigctxcreate)
+  [xmlSecDSigCtx](API-XMLSec-Core-XMLDSig#xmlsecdsigctxcreate)
   structure).
 - Verify the signature by calling the
-  [xmlSecDSigCtxVerify](API-XMLSec-Core-Xmldsig#xmlsecdsigctxverify)
+  [xmlSecDSigCtxVerify](API-XMLSec-Core-XMLDSig#xmlsecdsigctxverify)
   function.
 - Check the returned value and the verification status (the `status`
   member of the
-  [xmlSecDSigCtx](API-XMLSec-Core-Xmldsig#xmlsecdsigctxcreate)
+  [xmlSecDSigCtx](API-XMLSec-Core-XMLDSig#xmlsecdsigctxcreate)
   structure).
 - Perform additional checks to ensure the signature is valid (for
-    example, validate References and Transforms to ensure that the
-    expected data was actually signed).
-    See [XML Signature Best Practices] (https://www.w3.org/TR/xmldsig-bestpractices/)
-    for more details.
+  example, validate References and Transforms to ensure that the
+  expected data was actually signed).
+  See [XML Signature Best Practices](https://www.w3.org/TR/xmldsig-bestpractices/)
+  for more details.
 - Destroy the signature context using the
-  [xmlSecDSigCtxDestroy](API-XMLSec-Core-Xmldsig#xmlsecdsigctxdestroy)
+  [xmlSecDSigCtxDestroy](API-XMLSec-Core-XMLDSig#xmlsecdsigctxdestroy)
   function.
 
 
@@ -50,10 +50,11 @@ A typical signature verification process includes the following steps:
  * @details Verifies XML signature in #xml_file using public key from #key_file.
  * @param xml_file the signed XML file name.
  * @param key_file the PEM public key file name.
+ * @param key_name the name to assign to the key (used to match the signature KeyName).
  * @return 0 on success or a negative value if an error occurs.
  */
 int
-verify_file(const char* xml_file, const char* key_file) {
+verify_file(const char* xml_file, const char* key_file, const char* key_name) {
     xmlDocPtr doc = NULL;
     xmlNodePtr node = NULL;
     xmlSecDSigCtxPtr dsigCtx = NULL;
@@ -61,9 +62,15 @@ verify_file(const char* xml_file, const char* key_file) {
 
     assert(xml_file);
     assert(key_file);
+    assert(key_name);
 
-    /* load file */
+    /* load file: LIBXML_VERSION encodes major*10000+minor*100+micro,
+     * so 21300 is libxml2 2.13.0, where XML_PARSE_NO_XXE was introduced. */
+#if LIBXML_VERSION >= 21300
+    doc = xmlReadFile(xml_file, NULL, XML_PARSE_PEDANTIC | XML_PARSE_NONET | XML_PARSE_NOENT | XML_PARSE_NO_XXE);
+#else /* LIBXML_VERSION >= 21300 */
     doc = xmlReadFile(xml_file, NULL, XML_PARSE_PEDANTIC | XML_PARSE_NONET | XML_PARSE_NOENT);
+#endif /* LIBXML_VERSION >= 21300 */
     if ((doc == NULL) || (xmlDocGetRootElement(doc) == NULL)){
         fprintf(stderr, "Error: unable to parse file \"%s\"\n", xml_file);
         goto done;
@@ -90,8 +97,8 @@ verify_file(const char* xml_file, const char* key_file) {
         goto done;
     }
 
-    /* set the key name to the file name; this is only an example */
-    if(xmlSecKeySetName(dsigCtx->signKey, BAD_CAST key_file) < 0) {
+    /* set the key name */
+    if(xmlSecKeySetName(dsigCtx->signKey, BAD_CAST key_name) < 0) {
         fprintf(stderr,"Error: failed to set key name for key from \"%s\"\n", key_file);
         goto done;
     }
@@ -107,6 +114,7 @@ verify_file(const char* xml_file, const char* key_file) {
         fprintf(stdout, "Signature is OK\n");
     } else {
         fprintf(stdout, "Signature is INVALID\n");
+        goto done;
     }
 
     /* success */
@@ -156,8 +164,9 @@ verify_signature_results(xmlSecDSigCtxPtr dsigCtx) {
         return(-1);
     }
 
-    /* check URI */
-    if(!xmlStrEqual(dsigRefCtx->uri, BAD_CAST "")) {
+    /* check URI: a NULL URI (Reference without a URI attribute) means the whole document,
+     * which xmlsec treats the same as an empty URI */
+    if((dsigRefCtx->uri != NULL) && (!xmlStrEqual(dsigRefCtx->uri, BAD_CAST ""))) {
         fprintf(stderr,"Error: Reference URI value doesn't match expected one\n");
         return(-1);
     }
@@ -194,19 +203,19 @@ A typical decryption process includes the following steps:
     [enc:EncryptedData](http://www.w3.org/TR/xmlenc-core/#sec-EncryptedData)
   node.
 - Create an encryption context using the
-  [xmlSecEncCtxCreate](API-XMLSec-Core-Xmlenc#xmlsecencctxcreate)
+  [xmlSecEncCtxCreate](API-XMLSec-Core-XMLEnc#xmlsecencctxcreate)
   function.
 - Load the decryption key(s), X509 certificates, etc. into the
   [keys manager](API-XMLSec-Core-KeysMngr#xmlseckeysmngrcreate)
   or set the key in the encryption context (the `encKey` member of
-  [xmlSecEncCtx](API-XMLSec-Core-Xmlenc#xmlsecencctxcreate)
+  the [xmlSecEncCtx](API-XMLSec-Core-XMLEnc#xmlsecencctxcreate)
   structure).
 - Decrypt the data by calling the
-    [xmlSecEncCtxDecrypt](API-XMLSec-Core-Xmlenc#xmlsecencctxdecrypt)
+    [xmlSecEncCtxDecrypt](API-XMLSec-Core-XMLEnc#xmlsecencctxdecrypt)
     function.
 - Check the returned value to make sure there are no errors.
 - Destroy the encryption context using the
-  [xmlSecEncCtxDestroy](API-XMLSec-Core-Xmlenc#xmlsecencctxdestroy)
+  [xmlSecEncCtxDestroy](API-XMLSec-Core-XMLEnc#xmlsecencctxdestroy)
   function.
 
 
@@ -215,10 +224,10 @@ A typical decryption process includes the following steps:
 ```c
 
 /**
- * @brief Decrypts an encrypted XML file using a DES key.
- * @details Decrypts the XML file #enc_file using DES key from #key_file and
+ * @brief Decrypts an encrypted XML file using a Triple DES key.
+ * @details Decrypts the XML file #enc_file using Triple DES key from #key_file and
  * prints results to stdout.
- * @param enc_file the encrypted XML  file name.
+ * @param enc_file the encrypted XML file name.
  * @param key_file the Triple DES key file.
  * @return 0 on success or a negative value if an error occurs.
  */
@@ -232,8 +241,13 @@ decrypt_file(const char* enc_file, const char* key_file) {
     assert(enc_file);
     assert(key_file);
 
-    /* load template */
+    /* load template: LIBXML_VERSION encodes major*10000+minor*100+micro,
+     * so 21300 is libxml2 2.13.0, where XML_PARSE_NO_XXE was introduced. */
+#if LIBXML_VERSION >= 21300
+    doc = xmlReadFile(enc_file, NULL, XML_PARSE_PEDANTIC | XML_PARSE_NONET | XML_PARSE_NOENT | XML_PARSE_NO_XXE);
+#else /* LIBXML_VERSION >= 21300 */
     doc = xmlReadFile(enc_file, NULL, XML_PARSE_PEDANTIC | XML_PARSE_NONET | XML_PARSE_NOENT);
+#endif /* LIBXML_VERSION >= 21300 */
     if ((doc == NULL) || (xmlDocGetRootElement(doc) == NULL)){
         fprintf(stderr, "Error: unable to parse file \"%s\"\n", enc_file);
         goto done;

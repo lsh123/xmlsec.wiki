@@ -1,8 +1,8 @@
-# MsCrypto Application Helpers
+# (DEPRECATED) MSCrypto Application Helpers
 
 **API Group:** `xmlsec_mscrypto_app`
 
-High-level application helpers for the MsCrypto back-end.
+High-level application helpers for the MSCrypto back-end.
 
 Application support functions for MSCrypto.
 
@@ -16,7 +16,7 @@ Common functions for the xmlsec1 command-line utility for MSCrypto.
 int xmlSecMSCryptoAppInit(const char *config);
 ```
 
-*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/app.h#L29)
+*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/app.h#L28)
 
 Initializes the MSCrypto crypto engine.
 
@@ -37,7 +37,7 @@ General crypto engine initialization. This function is used by the XMLSec comman
 int xmlSecMSCryptoAppShutdown(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/app.h#L30)
+*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/app.h#L29)
 
 Shuts down the MSCrypto crypto engine.
 
@@ -50,16 +50,14 @@ General crypto engine shutdown. This function is used by the XMLSec command-line
 ### `xmlSecMSCryptoAppGetCertStoreName`
 
 ```c
-const char * xmlSecMSCryptoAppGetCertStoreName(void);
+LPCTSTR xmlSecMSCryptoAppGetCertStoreName(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/app.h#L31)
+*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/app.h#L39)
 
-Gets the MSCrypto certs store name.
+Gets the MSCrypto cert store name.
 
-Gets the MS Crypto certs store name set by `xmlSecMSCryptoAppInit` function.
-
-**Returns:** the MS Crypto certs name used by xmlsec-mscrypto.
+**Returns:** the cert store name set by `xmlSecMSCryptoAppInit` or NULL if it was not set. The returned string is owned by the library and is freed by `xmlSecMSCryptoAppShutdown`; do not free it. Copy it before shutdown if it is needed afterwards.
 
 ---
 
@@ -69,11 +67,11 @@ Gets the MS Crypto certs store name set by `xmlSecMSCryptoAppInit` function.
 int xmlSecMSCryptoAppDefaultKeysMngrInit(xmlSecKeysMngrPtr mngr);
 ```
 
-*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/app.h#L38)
+*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/app.h#L46)
 
 Initializes the default key manager for MSCrypto.
 
-Initializes `mngr` with simple keys store `xmlSecSimpleKeysStoreId` and a default MSCrypto crypto key data stores.
+Initializes `mngr` with keys store `xmlSecMSCryptoKeysStoreId` and a default MSCrypto crypto key data stores.
 
 **Parameters:**
 
@@ -90,7 +88,7 @@ Initializes `mngr` with simple keys store `xmlSecSimpleKeysStoreId` and a defaul
 int xmlSecMSCryptoAppDefaultKeysMngrAdoptKey(xmlSecKeysMngrPtr mngr, xmlSecKeyPtr key);
 ```
 
-*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/app.h#L39)
+*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/app.h#L47)
 
 Adds `key` to the keys manager.
 
@@ -112,16 +110,14 @@ Adds `key` to the keys manager `mngr` created with `xmlSecMSCryptoAppDefaultKeys
 int xmlSecMSCryptoAppDefaultKeysMngrVerifyKey(xmlSecKeysMngrPtr mngr, xmlSecKeyPtr key, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/app.h#L41)
+*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/app.h#L49)
 
 Verifies `key` using the keys manager.
 
-Verifies `key` with the keys manager `mngr` created with `xmlSecCryptoAppDefaultKeysMngrInit` function:
+Verifies `key` with the keys manager `mngr` created with `xmlSecMSCryptoAppDefaultKeysMngrInit` function:
 
 - Checks that key certificate is present
 - Checks that key certificate is valid
-
-Adds `key` to the keys manager `mngr` created with `xmlSecCryptoAppDefaultKeysMngrInit` function.
 
 **Parameters:**
 
@@ -140,7 +136,7 @@ Adds `key` to the keys manager `mngr` created with `xmlSecCryptoAppDefaultKeysMn
 int xmlSecMSCryptoAppDefaultKeysMngrLoad(xmlSecKeysMngrPtr mngr, const char *uri);
 ```
 
-*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/app.h#L44)
+*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/app.h#L52)
 
 Loads the XML keys file into the keys manager.
 
@@ -162,7 +158,7 @@ Loads XML keys file from `uri` to the keys manager `mngr` created with `xmlSecMS
 int xmlSecMSCryptoAppDefaultKeysMngrSave(xmlSecKeysMngrPtr mngr, const char *filename, xmlSecKeyDataType type);
 ```
 
-*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/app.h#L46)
+*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/app.h#L54)
 
 Saves keys from `mngr` to XML keys file.
 
@@ -180,10 +176,10 @@ Saves keys from `mngr` to XML keys file.
 ### `xmlSecMSCryptoAppDefaultKeysMngrPrivateKeyLoad`
 
 ```c
-int xmlSecMSCryptoAppDefaultKeysMngrPrivateKeyLoad(xmlSecKeysMngrPtr mngr, void *hKey);
+int xmlSecMSCryptoAppDefaultKeysMngrPrivateKeyLoad(xmlSecKeysMngrPtr mngr, HCRYPTKEY hKey);
 ```
 
-*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/app.h#L49)
+*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/app.h#L57)
 
 Adds private key `hKey` to the keys manager.
 
@@ -202,10 +198,10 @@ Adds private key `hKey` to the keys manager `mngr`.
 ### `xmlSecMSCryptoAppDefaultKeysMngrPublicKeyLoad`
 
 ```c
-int xmlSecMSCryptoAppDefaultKeysMngrPublicKeyLoad(xmlSecKeysMngrPtr mngr, void *hKey);
+int xmlSecMSCryptoAppDefaultKeysMngrPublicKeyLoad(xmlSecKeysMngrPtr mngr, HCRYPTKEY hKey);
 ```
 
-*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/app.h#L51)
+*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/app.h#L59)
 
 Adds public key `hKey` to the keys manager.
 
@@ -224,10 +220,10 @@ Adds public key `hKey` to the keys manager `mngr`.
 ### `xmlSecMSCryptoAppDefaultKeysMngrSymKeyLoad`
 
 ```c
-int xmlSecMSCryptoAppDefaultKeysMngrSymKeyLoad(xmlSecKeysMngrPtr mngr, void *hKey);
+int xmlSecMSCryptoAppDefaultKeysMngrSymKeyLoad(xmlSecKeysMngrPtr mngr, HCRYPTKEY hKey);
 ```
 
-*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/app.h#L53)
+*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/app.h#L61)
 
 Adds symmetric key `hKey` to the keys manager.
 
@@ -246,10 +242,10 @@ Adds symmetric key `hKey` to the keys manager `mngr`.
 ### `xmlSecMSCryptoAppDefaultKeysMngrAdoptKeyStore`
 
 ```c
-int xmlSecMSCryptoAppDefaultKeysMngrAdoptKeyStore(xmlSecKeysMngrPtr mngr, void *keyStore);
+int xmlSecMSCryptoAppDefaultKeysMngrAdoptKeyStore(xmlSecKeysMngrPtr mngr, HCERTSTORE keyStore);
 ```
 
-*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/app.h#L56)
+*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/app.h#L64)
 
 Adds `keyStore` to the keys manager.
 
@@ -268,10 +264,10 @@ Adds `keyStore` to the list of key stores in the keys manager `mngr`.
 ### `xmlSecMSCryptoAppDefaultKeysMngrAdoptTrustedStore`
 
 ```c
-int xmlSecMSCryptoAppDefaultKeysMngrAdoptTrustedStore(xmlSecKeysMngrPtr mngr, void *trustedStore);
+int xmlSecMSCryptoAppDefaultKeysMngrAdoptTrustedStore(xmlSecKeysMngrPtr mngr, HCERTSTORE trustedStore);
 ```
 
-*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/app.h#L59)
+*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/app.h#L67)
 
 Adds `trustedStore` to the trusted cert stores.
 
@@ -290,10 +286,10 @@ Adds `trustedStore` to the list of trusted cert stores in the keys manager `mngr
 ### `xmlSecMSCryptoAppDefaultKeysMngrAdoptUntrustedStore`
 
 ```c
-int xmlSecMSCryptoAppDefaultKeysMngrAdoptUntrustedStore(xmlSecKeysMngrPtr mngr, void *untrustedStore);
+int xmlSecMSCryptoAppDefaultKeysMngrAdoptUntrustedStore(xmlSecKeysMngrPtr mngr, HCERTSTORE untrustedStore);
 ```
 
-*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/app.h#L62)
+*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/app.h#L70)
 
 Adds `untrustedStore` to the untrusted cert stores.
 
@@ -315,7 +311,7 @@ Adds `untrustedStore` to the list of un-trusted cert stores in the keys manager 
 int xmlSecMSCryptoAppKeysMngrCertLoad(xmlSecKeysMngrPtr mngr, const char *filename, xmlSecKeyDataFormat format, xmlSecKeyDataType type);
 ```
 
-*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/app.h#L65)
+*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/app.h#L73)
 
 Reads a cert from a file and adds to the key store.
 
@@ -326,7 +322,7 @@ Reads cert from `filename` and adds to the list of trusted or known untrusted ce
 - `mngr` — the keys manager.
 - `filename` — the certificate file.
 - `format` — the certificate file format.
-- `type` — the flag that indicates is the certificate in `filename` trusted or not.
+- `type` — the flag that indicates if the certificate in `filename` is trusted or not.
 
 
 **Returns:** 0 on success or a negative value otherwise.
@@ -339,7 +335,7 @@ Reads cert from `filename` and adds to the list of trusted or known untrusted ce
 int xmlSecMSCryptoAppKeysMngrCertLoadMemory(xmlSecKeysMngrPtr mngr, const xmlSecByte *data, xmlSecSize dataSize, xmlSecKeyDataFormat format, xmlSecKeyDataType type);
 ```
 
-*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/app.h#L69)
+*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/app.h#L77)
 
 Reads cert from buffer and adds to the key store.
 
@@ -351,7 +347,7 @@ Reads cert from `data` and adds to the list of trusted or known untrusted certs 
 - `data` — the binary certificate.
 - `dataSize` — size of binary certificate (data)
 - `format` — the certificate file format.
-- `type` — the flag that indicates is the certificate in `filename` trusted or not.
+- `type` — the flag that indicates if the certificate in `data` trusted or not.
 
 
 **Returns:** 0 on success or a negative value otherwise.
@@ -364,7 +360,7 @@ Reads cert from `data` and adds to the list of trusted or known untrusted certs 
 int xmlSecMSCryptoAppKeysMngrCrlLoad(xmlSecKeysMngrPtr mngr, const char *filename, xmlSecKeyDataFormat format);
 ```
 
-*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/app.h#L75)
+*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/app.h#L83)
 
 Reads CRLs from a file and adds to the store.
 
@@ -387,7 +383,7 @@ Reads crl from `filename` and adds to the list of crls in `store`.
 int xmlSecMSCryptoAppKeysMngrCrlLoadMemory(xmlSecKeysMngrPtr mngr, const xmlSecByte *data, xmlSecSize dataSize, xmlSecKeyDataFormat format);
 ```
 
-*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/app.h#L78)
+*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/app.h#L86)
 
 Reads CRLs from memory and adds to the store.
 
@@ -411,7 +407,7 @@ Reads crl from `data` and adds to the list of crls in `store`.
 int xmlSecMSCryptoAppKeysMngrCrlLoadAndVerify(xmlSecKeysMngrPtr mngr, const char *filename, xmlSecKeyDataFormat format, xmlSecKeyInfoCtxPtr keyInfoCtx);
 ```
 
-*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/app.h#L82)
+*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/app.h#L90)
 
 Loads and verifies a CRL from a file.
 
@@ -435,7 +431,7 @@ Atomically loads and verifies a CRL from `filename`.
 xmlSecKeyPtr xmlSecMSCryptoAppKeyLoadEx(const char *filename, xmlSecKeyDataType type, xmlSecKeyDataFormat format, const char *pwd, void *pwdCallback, void *pwdCallbackCtx);
 ```
 
-*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/app.h#L94)
+*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/app.h#L102)
 
 Reads a key from a file.
 
@@ -459,7 +455,7 @@ Reads a key from a file.
 xmlSecKeyPtr xmlSecMSCryptoAppKeyLoadMemory(const xmlSecByte *data, xmlSecSize dataSize, xmlSecKeyDataFormat format, const char *pwd, void *pwdCallback, void *pwdCallbackCtx);
 ```
 
-*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/app.h#L100)
+*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/app.h#L108)
 
 Reads a key from the binary `data`.
 
@@ -483,7 +479,7 @@ Reads a key from the binary `data`.
 xmlSecKeyPtr xmlSecMSCryptoAppPkcs12Load(const char *filename, const char *pwd, void *pwdCallback, void *pwdCallbackCtx);
 ```
 
-*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/app.h#L107)
+*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/app.h#L115)
 
 Reads key and certificates from PKCS12 file.
 
@@ -507,7 +503,7 @@ Reads a key and all associated certificates from the PKCS12 file.
 xmlSecKeyPtr xmlSecMSCryptoAppPkcs12LoadMemory(const xmlSecByte *data, xmlSecSize dataSize, const char *pwd, void *pwdCallback, void *pwdCallbackCtx);
 ```
 
-*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/app.h#L111)
+*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/app.h#L119)
 
 Reads key and certificates from PKCS12 binary.
 
@@ -532,7 +528,7 @@ Reads a key and all associated certificates from the PKCS12 binary.
 int xmlSecMSCryptoAppKeyCertLoad(xmlSecKeyPtr key, const char *filename, xmlSecKeyDataFormat format);
 ```
 
-*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/app.h#L116)
+*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/app.h#L124)
 
 Reads the certificate from a file and adds to key.
 
@@ -555,7 +551,7 @@ Reads the certificate from `filename` and adds it to key.
 int xmlSecMSCryptoAppKeyCertLoadMemory(xmlSecKeyPtr key, const xmlSecByte *data, xmlSecSize dataSize, xmlSecKeyDataFormat format);
 ```
 
-*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/app.h#L119)
+*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/app.h#L127)
 
 Reads the certificate from memory and adds to key.
 
@@ -579,7 +575,7 @@ Reads the certificate from `data` and adds it to key.
 void * xmlSecMSCryptoAppGetDefaultPwdCallback(void);
 ```
 
-*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.12/include/xmlsec/mscrypto/app.h#L124)
+*Source:* [include/xmlsec/mscrypto/app.h](https://github.com/lsh123/xmlsec/blob/1.3.13/include/xmlsec/mscrypto/app.h#L132)
 
 Gets default password callback.
 
